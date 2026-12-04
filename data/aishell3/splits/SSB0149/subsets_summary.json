@@ -1,0 +1,87 @@
+{
+ "speaker": "SSB0149",
+ "source": "AISHELL-3 (Apache-2.0), OpenSLR SLR93; full mirror shenyunhang/AISHELL-3",
+ "qc_rule": "1.5s<=dur<=12s, peak<0.999, text non-empty",
+ "total_utts": 439,
+ "total_min": 36.04,
+ "qc_pass": 439,
+ "sample_rates": [
+  44100
+ ],
+ "refs": [
+  "SSB01490001.wav",
+  "SSB01490003.wav",
+  "SSB01490005.wav"
+ ],
+ "test": {
+  "n": 50,
+  "sec": 248.0,
+  "chars": 607,
+  "ids": [
+   "SSB01490424.wav",
+   "SSB01490426.wav",
+   "SSB01490427.wav",
+   "SSB01490428.wav",
+   "SSB01490429.wav",
+   "SSB01490430.wav",
+   "SSB01490431.wav",
+   "SSB01490432.wav",
+   "SSB01490433.wav",
+   "SSB01490434.wav",
+   "SSB01490435.wav",
+   "SSB01490436.wav",
+   "SSB01490437.wav",
+   "SSB01490438.wav",
+   "SSB01490439.wav",
+   "SSB01490441.wav",
+   "SSB01490442.wav",
+   "SSB01490443.wav",
+   "SSB01490444.wav",
+   "SSB01490445.wav",
+   "SSB01490446.wav",
+   "SSB01490447.wav",
+   "SSB01490449.wav",
+   "SSB01490450.wav",
+   "SSB01490451.wav",
+   "SSB01490452.wav",
+   "SSB01490453.wav",
+   "SSB01490454.wav",
+   "SSB01490455.wav",
+   "SSB01490456.wav",
+   "SSB01490457.wav",
+   "SSB01490458.wav",
+   "SSB01490459.wav",
+   "SSB01490460.wav",
+   "SSB01490461.wav",
+   "SSB01490462.wav",
+   "SSB01490463.wav",
+   "SSB01490464.wav",
+   "SSB01490465.wav",
+   "SSB01490466.wav",
+   "SSB01490467.wav",
+   "SSB01490468.wav",
+   "SSB01490469.wav",
+   "SSB01490470.wav",
+   "SSB01490471.wav",
+   "SSB01490472.wav",
+   "SSB01490473.wav",
+   "SSB01490474.wav",
+   "SSB01490475.wav",
+   "SSB01490476.wav"
+  ]
+ },
+ "subsets": {
+  "1min": {
+   "n": 12,
+   "sec": 63.4
+  },
+  "5min": {
+   "n": 66,
+   "sec": 305.8
+  },
+  "30min": {
+   "n": 367,
+   "sec": 1802.2
+  }
+ }
+}

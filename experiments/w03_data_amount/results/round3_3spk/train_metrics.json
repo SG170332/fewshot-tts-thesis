@@ -1,0 +1,158 @@
+{
+  "SSB0609_1a": {
+    "elapsed_sec": 21.94,
+    "peak_vram_mib": 2212
+  },
+  "SSB0609_1b": {
+    "elapsed_sec": 62.98,
+    "peak_vram_mib": 1186
+  },
+  "SSB0609_1c": {
+    "elapsed_sec": 11.85,
+    "peak_vram_mib": 1294
+  },
+  "SSB0609_s1_1min": {
+    "elapsed_sec": 31.4,
+    "peak_vram_mib": 5890,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0609_1min-e15.ckpt"
+  },
+  "SSB0609_s2_1min": {
+    "elapsed_sec": 238.21,
+    "peak_vram_mib": 4618,
+    "n_utts": 15,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_1min_e2_s180_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_1min_e4_s360_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_1min_e6_s540_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_1min_e8_s720_l32.pth"
+    ]
+  },
+  "SSB0609_s1_5min": {
+    "elapsed_sec": 35.93,
+    "peak_vram_mib": 6258,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0609_5min-e15.ckpt"
+  },
+  "SSB0609_s2_5min": {
+    "elapsed_sec": 351.44,
+    "peak_vram_mib": 5690,
+    "n_utts": 65,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_5min_e2_s260_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_5min_e4_s520_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_5min_e6_s780_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_5min_e8_s1040_l32.pth"
+    ]
+  },
+  "SSB0609_s1_30min": {
+    "elapsed_sec": 83.97,
+    "peak_vram_mib": 6460,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0609_30min-e15.ckpt"
+  },
+  "SSB0609_s2_30min": {
+    "elapsed_sec": 974.83,
+    "peak_vram_mib": 5802,
+    "n_utts": 374,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_30min_e2_s748_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_30min_e4_s1496_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_30min_e6_s2244_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0609_30min_e8_s2992_l32.pth"
+    ]
+  },
+  "SSB0149_1a": {
+    "elapsed_sec": 22.24,
+    "peak_vram_mib": 2212
+  },
+  "SSB0149_1b": {
+    "elapsed_sec": 47.12,
+    "peak_vram_mib": 1252
+  },
+  "SSB0149_1c": {
+    "elapsed_sec": 11.79,
+    "peak_vram_mib": 1294
+  },
+  "SSB0149_s1_1min": {
+    "elapsed_sec": 30.41,
+    "peak_vram_mib": 6214,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0149_1min-e15.ckpt"
+  },
+  "SSB0149_s2_1min": {
+    "elapsed_sec": 246.1,
+    "peak_vram_mib": 5022,
+    "n_utts": 12,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_1min_e2_s192_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_1min_e4_s384_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_1min_e6_s576_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_1min_e8_s768_l32.pth"
+    ]
+  },
+  "SSB0149_s1_5min": {
+    "elapsed_sec": 37.63,
+    "peak_vram_mib": 6322,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0149_5min-e15.ckpt"
+  },
+  "SSB0149_s2_5min": {
+    "elapsed_sec": 357.54,
+    "peak_vram_mib": 6104,
+    "n_utts": 66,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e2_s264_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e4_s528_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e6_s792_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e8_s1056_l32.pth"
+    ]
+  },
+  "SSB0149_s1_30min": {
+    "elapsed_sec": 81.43,
+    "peak_vram_mib": 6740,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0149_30min-e15.ckpt"
+  },
+  "SSB0149_s2_30min": {
+    "elapsed_sec": 996.13,
+    "peak_vram_mib": 7794,
+    "n_utts": 367,
+    "batch_size": 1,
+    "epochs": 8,
+    "save_every": 2,
+    "lora_rank": 32,
+    "weights": [
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_30min_e2_s734_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_30min_e4_s1468_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_30min_e6_s2202_l32.pth",
+      "/content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_30min_e8_s2936_l32.pth"
+    ]
+  }
+}

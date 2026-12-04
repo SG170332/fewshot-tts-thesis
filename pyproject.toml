@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fewshot-tts"
+version = "0.1.0"
+description = "毕业设计：基于少样本学习的个性化语音合成，可复用的数据划分、评测结果读取、统计与作图代码"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "soundfile>=0.12",
+  "kaldialign==0.12.0",
+  "cn2an==0.5.24",
+  "opencc-python-reimplemented==0.1.7",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+asr = ["funasr>=1.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

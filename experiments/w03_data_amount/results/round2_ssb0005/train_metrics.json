@@ -1,0 +1,89 @@
+{
+  "1a_get_text": {
+    "elapsed_sec": 21.78,
+    "peak_vram_mib": 2276
+  },
+  "1b_get_hubert": {
+    "elapsed_sec": 61.7,
+    "peak_vram_mib": 1322
+  },
+  "1c_get_semantic": {
+    "elapsed_sec": 11.84,
+    "peak_vram_mib": 1294
+  },
+  "s1_1min": {
+    "elapsed_sec": 30.59,
+    "peak_vram_mib": 6100,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3b_ssb0005_1min-e15.ckpt"
+  },
+  "s2_1min_ep2": {
+    "elapsed_sec": 82.76,
+    "peak_vram_mib": 4876,
+    "n_utts": 13,
+    "batch_size": 1,
+    "epochs": 2,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_1min_ep2_e2_s182_l32.pth"
+  },
+  "s2_1min_ep8": {
+    "elapsed_sec": 231.48,
+    "peak_vram_mib": 4878,
+    "n_utts": 13,
+    "batch_size": 1,
+    "epochs": 8,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_1min_ep8_e8_s728_l32.pth"
+  },
+  "s1_5min": {
+    "elapsed_sec": 35.22,
+    "peak_vram_mib": 6172,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3b_ssb0005_5min-e15.ckpt"
+  },
+  "s2_5min_ep2": {
+    "elapsed_sec": 122.81,
+    "peak_vram_mib": 4874,
+    "n_utts": 59,
+    "batch_size": 1,
+    "epochs": 2,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_5min_ep2_e2_s236_l32.pth"
+  },
+  "s2_5min_ep8": {
+    "elapsed_sec": 317.7,
+    "peak_vram_mib": 5284,
+    "n_utts": 59,
+    "batch_size": 1,
+    "epochs": 8,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_5min_ep8_e8_s944_l32.pth"
+  },
+  "s1_30min": {
+    "elapsed_sec": 79.16,
+    "peak_vram_mib": 6432,
+    "batch_size": 8,
+    "epochs": 15,
+    "weights": "/content/GPT-SoVITS/GPT_weights_v4/w3b_ssb0005_30min-e15.ckpt"
+  },
+  "s2_30min_ep2": {
+    "elapsed_sec": 333.14,
+    "peak_vram_mib": 6088,
+    "n_utts": 346,
+    "batch_size": 1,
+    "epochs": 2,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_30min_ep2_e2_s692_l32.pth"
+  },
+  "s2_30min_ep8": {
+    "elapsed_sec": 946.23,
+    "peak_vram_mib": 6114,
+    "n_utts": 346,
+    "batch_size": 1,
+    "epochs": 8,
+    "lora_rank": 32,
+    "weights": "/content/GPT-SoVITS/SoVITS_weights_v4/w3b_ssb0005_30min_ep8_e8_s2768_l32.pth"
+  }
+}

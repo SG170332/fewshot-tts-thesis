@@ -1,0 +1,66 @@
+{
+ "speaker": "SSB0005",
+ "source": "AISHELL-3 (Apache-2.0), OpenSLR SLR93",
+ "qc_rule": "1.5s<=dur<=12s, peak<0.999, text non-empty",
+ "total_utts": 468,
+ "qc_pass": 468,
+ "w2_text_mismatch": [],
+ "refs": [
+  "SSB00050065.wav",
+  "SSB00050067.wav",
+  "SSB00050068.wav"
+ ],
+ "test": {
+  "n": 30,
+  "sec": 140.5,
+  "ids": [
+   "SSB00050459.wav",
+   "SSB00050460.wav",
+   "SSB00050461.wav",
+   "SSB00050462.wav",
+   "SSB00050463.wav",
+   "SSB00050464.wav",
+   "SSB00050465.wav",
+   "SSB00050466.wav",
+   "SSB00050467.wav",
+   "SSB00050468.wav",
+   "SSB00050469.wav",
+   "SSB00050470.wav",
+   "SSB00050471.wav",
+   "SSB00050473.wav",
+   "SSB00050474.wav",
+   "SSB00050475.wav",
+   "SSB00050476.wav",
+   "SSB00050477.wav",
+   "SSB00050479.wav",
+   "SSB00050480.wav",
+   "SSB00050481.wav",
+   "SSB00050482.wav",
+   "SSB00050483.wav",
+   "SSB00050484.wav",
+   "SSB00050485.wav",
+   "SSB00050486.wav",
+   "SSB00050487.wav",
+   "SSB00050488.wav",
+   "SSB00050489.wav",
+   "SSB00050490.wav"
+  ]
+ },
+ "subsets": {
+  "1min": {
+   "n": 13,
+   "sec": 63.3,
+   "min": 1.05
+  },
+  "5min": {
+   "n": 59,
+   "sec": 302.1,
+   "min": 5.04
+  },
+  "30min": {
+   "n": 346,
+   "sec": 1802.4,
+   "min": 30.04
+  }
+ }
+}

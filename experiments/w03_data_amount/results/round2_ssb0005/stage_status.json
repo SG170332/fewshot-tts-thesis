@@ -1,0 +1,102 @@
+{
+  "0_gpu": {
+    "ok": true,
+    "sec": 0.0
+  },
+  "1_env": {
+    "ok": true,
+    "sec": 412.5
+  },
+  "2_data": {
+    "ok": true,
+    "sec": 1.3
+  },
+  "3_preprocess": {
+    "ok": true,
+    "sec": 97.0
+  },
+  "4_s1_1min": {
+    "ok": true,
+    "sec": 30.7
+  },
+  "4_s2_1min_ep2": {
+    "ok": true,
+    "sec": 83.8
+  },
+  "4_s2_1min_ep8": {
+    "ok": true,
+    "sec": 231.8
+  },
+  "4_s1_5min": {
+    "ok": true,
+    "sec": 35.7
+  },
+  "4_s2_5min_ep2": {
+    "ok": true,
+    "sec": 123.5
+  },
+  "4_s2_5min_ep8": {
+    "ok": true,
+    "sec": 318.6
+  },
+  "4_s1_30min": {
+    "ok": true,
+    "sec": 79.7
+  },
+  "4_s2_30min_ep2": {
+    "ok": true,
+    "sec": 333.9
+  },
+  "4_s2_30min_ep8": {
+    "ok": true,
+    "sec": 946.6
+  },
+  "5a_items": {
+    "ok": true,
+    "sec": 0.1
+  },
+  "5b_infer_v4_zs": {
+    "ok": true,
+    "sec": 90.9
+  },
+  "5d_infer_lora_1min_ep2": {
+    "ok": true,
+    "sec": 91.9
+  },
+  "5d_infer_lora_1min_ep8": {
+    "ok": true,
+    "sec": 91.9
+  },
+  "5d_infer_lora_5min_ep2": {
+    "ok": true,
+    "sec": 89.8
+  },
+  "5d_infer_lora_5min_ep8": {
+    "ok": true,
+    "sec": 91.9
+  },
+  "5d_infer_lora_30min_ep2": {
+    "ok": true,
+    "sec": 89.9
+  },
+  "5d_infer_lora_30min_ep8": {
+    "ok": true,
+    "sec": 89.8
+  },
+  "5e_w2_weights": {
+    "ok": true,
+    "sec": 1.5
+  },
+  "5e_infer_v2_ft5min": {
+    "ok": true,
+    "sec": 57.2
+  },
+  "6_eval_env": {
+    "ok": true,
+    "sec": 31.9
+  },
+  "6a_leaderboard_metrics": {
+    "ok": true,
+    "sec": 372.4
+  }
+}

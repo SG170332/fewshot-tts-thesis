@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# 数据包、权重、合成音频不入库
+*.zip
+*.wav
+*.pth
+*.ckpt
+week3*_outputs_*/
+open-tts-leaderboard/
+*.egg-info/

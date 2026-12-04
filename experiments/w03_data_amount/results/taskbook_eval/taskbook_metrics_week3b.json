@@ -1,0 +1,2222 @@
+{
+ "_backend": "faster-whisper large-v3 cuda fp16",
+ "MODEL_gsv-v2_ft5min-w2_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1326,
+   "secs_prompt": 0.7663,
+   "secs_gt": 0.7851
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "第二页",
+    "errors": 3,
+    "n_chars": 2,
+    "secs_prompt": 0.6007,
+    "secs_gt": 0.6958
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7149,
+    "secs_gt": 0.742
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "安宁",
+    "errors": 1,
+    "n_chars": 2,
+    "secs_prompt": 0.4578,
+    "secs_gt": 0.5515
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7374,
+    "secs_gt": 0.7432
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7513,
+    "secs_gt": 0.745
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给言笑哥。",
+    "errors": 3,
+    "n_chars": 20,
+    "secs_prompt": 0.7976,
+    "secs_gt": 0.787
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "附近物联网云计算的研究应用",
+    "errors": 2,
+    "n_chars": 13,
+    "secs_prompt": 0.7767,
+    "secs_gt": 0.8127
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7796,
+    "secs_gt": 0.8095
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.7105,
+    "secs_gt": 0.7781
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆已符合新国标的规定。",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.8358,
+    "secs_gt": 0.7614
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是岛中央国务院做出的一项重大决策",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8396,
+    "secs_gt": 0.8639
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的。",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7159,
+    "secs_gt": 0.8203
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5471468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.806,
+    "secs_gt": 0.8423
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7402,
+    "secs_gt": 0.7011
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关电",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.7046,
+    "secs_gt": 0.723
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8564,
+    "secs_gt": 0.8739
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心坛中",
+    "errors": 7,
+    "n_chars": 16,
+    "secs_prompt": 0.8537,
+    "secs_gt": 0.8488
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首皇家曲的真的爱你",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7898,
+    "secs_gt": 0.7902
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身体",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.7827,
+    "secs_gt": 0.8474
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7856,
+    "secs_gt": 0.8918
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7682,
+    "secs_gt": 0.8293
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7816,
+    "secs_gt": 0.797
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手首开8亿拿下孙和地块",
+    "errors": 2,
+    "n_chars": 14,
+    "secs_prompt": 0.8362,
+    "secs_gt": 0.7933
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7673,
+    "secs_gt": 0.8255
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7846,
+    "secs_gt": 0.8134
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服饰流花狐嫌疑犯被抓",
+    "errors": 3,
+    "n_chars": 18,
+    "secs_prompt": 0.8572,
+    "secs_gt": 0.8116
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "获得该奖最多的女演员",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7648,
+    "secs_gt": 0.7308
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38路无人售票",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.8087,
+    "secs_gt": 0.7646
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人正母外号阿狗。",
+    "errors": 2,
+    "n_chars": 15,
+    "secs_prompt": 0.7961,
+    "secs_gt": 0.7741
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7876,
+    "secs_gt": 0.7855
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min-ep2_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1066,
+   "secs_prompt": 0.7774,
+   "secs_gt": 0.7751
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "电烟",
+    "errors": 1,
+    "n_chars": 2,
+    "secs_prompt": 0.5466,
+    "secs_gt": 0.6428
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7712,
+    "secs_gt": 0.7218
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4676,
+    "secs_gt": 0.4501
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7783,
+    "secs_gt": 0.6837
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7547,
+    "secs_gt": 0.7593
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给也笑个",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.8098,
+    "secs_gt": 0.8273
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7768,
+    "secs_gt": 0.8266
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7527,
+    "secs_gt": 0.7877
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6618,
+    "secs_gt": 0.6824
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆以符合新国标的规定。",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.8723,
+    "secs_gt": 0.8226
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策。",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8769,
+    "secs_gt": 0.8727
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "大量者目的是一样的",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7491,
+    "secs_gt": 0.7735
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5471468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.8326,
+    "secs_gt": 0.8851
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7535,
+    "secs_gt": 0.6463
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5882,
+    "secs_gt": 0.6021
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置。",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8879,
+    "secs_gt": 0.8908
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入市的纯新盘中",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.8436,
+    "secs_gt": 0.8345
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家鞠的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.8177,
+    "secs_gt": 0.8082
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身形",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8182,
+    "secs_gt": 0.847
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员。",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8399,
+    "secs_gt": 0.9023
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7985,
+    "secs_gt": 0.8314
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7994,
+    "secs_gt": 0.8745
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手首开8亿拿下孙和计款",
+    "errors": 4,
+    "n_chars": 14,
+    "secs_prompt": 0.8381,
+    "secs_gt": 0.8188
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8336,
+    "secs_gt": 0.8307
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7558,
+    "secs_gt": 0.7461
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服侍刘花胡嫌疑犯被抓",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.8859,
+    "secs_gt": 0.7999
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该奖最多的女演员",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7874,
+    "secs_gt": 0.7816
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38路无人售票",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.787,
+    "secs_gt": 0.7144
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8279,
+    "secs_gt": 0.7918
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8087,
+    "secs_gt": 0.7983
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1153,
+   "secs_prompt": 0.7819,
+   "secs_gt": 0.7858
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "电烟",
+    "errors": 1,
+    "n_chars": 2,
+    "secs_prompt": 0.5884,
+    "secs_gt": 0.6858
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人手票",
+    "errors": 1,
+    "n_chars": 6,
+    "secs_prompt": 0.7668,
+    "secs_gt": 0.7386
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4366,
+    "secs_gt": 0.4235
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7522,
+    "secs_gt": 0.7053
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7378,
+    "secs_gt": 0.7593
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给也笑个",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.8093,
+    "secs_gt": 0.8437
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7759,
+    "secs_gt": 0.8523
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7814,
+    "secs_gt": 0.8056
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6544,
+    "secs_gt": 0.6569
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆以符合新国标的规定。",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.8857,
+    "secs_gt": 0.8267
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8808,
+    "secs_gt": 0.8884
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "大量者目的是一样的",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7547,
+    "secs_gt": 0.748
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5471468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.8315,
+    "secs_gt": 0.8752
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7819,
+    "secs_gt": 0.684
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.634,
+    "secs_gt": 0.6079
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置。",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.9015,
+    "secs_gt": 0.8979
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心盘中",
+    "errors": 6,
+    "n_chars": 16,
+    "secs_prompt": 0.8381,
+    "secs_gt": 0.836
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家鞠的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7942,
+    "secs_gt": 0.7991
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身形",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8275,
+    "secs_gt": 0.8642
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "克斯拉充电团队将安排专业的电工技术人员。",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8362,
+    "secs_gt": 0.9034
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7991,
+    "secs_gt": 0.8499
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "吉安特南大街自行车专卖店",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7801,
+    "secs_gt": 0.8563
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手首开8亿拿下孙和计块",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8246,
+    "secs_gt": 0.8135
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8331,
+    "secs_gt": 0.862
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7799,
+    "secs_gt": 0.7963
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服尸刘花虎嫌疑犯被抓",
+    "errors": 3,
+    "n_chars": 18,
+    "secs_prompt": 0.9059,
+    "secs_gt": 0.8364
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该奖最多的女演员",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.809,
+    "secs_gt": 0.8008
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38路无人售票",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7856,
+    "secs_gt": 0.722
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8406,
+    "secs_gt": 0.8092
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8316,
+    "secs_gt": 0.8257
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep2_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.098,
+   "secs_prompt": 0.7566,
+   "secs_gt": 0.7749
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "戒烟",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.5748,
+    "secs_gt": 0.655
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7731,
+    "secs_gt": 0.7425
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4448,
+    "secs_gt": 0.3774
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领。",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7552,
+    "secs_gt": 0.6901
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.6465,
+    "secs_gt": 0.6452
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友,给也笑个。",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.8212,
+    "secs_gt": 0.85
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7503,
+    "secs_gt": 0.806
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7522,
+    "secs_gt": 0.7906
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6749,
+    "secs_gt": 0.7417
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆以符合新国标的规定",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.8418,
+    "secs_gt": 0.8338
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策。",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.878,
+    "secs_gt": 0.8777
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7123,
+    "secs_gt": 0.7344
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5,471,468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.8144,
+    "secs_gt": 0.8354
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6811,
+    "secs_gt": 0.7367
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5952,
+    "secs_gt": 0.645
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8949,
+    "secs_gt": 0.8865
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入市的纯新盘中",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.8195,
+    "secs_gt": 0.8794
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家鞠的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7756,
+    "secs_gt": 0.7912
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼肾血",
+    "errors": 2,
+    "n_chars": 15,
+    "secs_prompt": 0.8061,
+    "secs_gt": 0.8613
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8126,
+    "secs_gt": 0.8812
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7502,
+    "secs_gt": 0.8277
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7597,
+    "secs_gt": 0.8535
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保烈联手首开8亿拿下孙和的款",
+    "errors": 5,
+    "n_chars": 14,
+    "secs_prompt": 0.8567,
+    "secs_gt": 0.7944
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.812,
+    "secs_gt": 0.8665
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7288,
+    "secs_gt": 0.7698
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生浮尸流花湖嫌疑犯被抓",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8396,
+    "secs_gt": 0.7992
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该奖最多的女演员",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.8119,
+    "secs_gt": 0.7689
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38路无人售票",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7444,
+    "secs_gt": 0.6818
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8286,
+    "secs_gt": 0.8188
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7412,
+    "secs_gt": 0.8063
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1268,
+   "secs_prompt": 0.754,
+   "secs_gt": 0.7732
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "戒烟",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.5829,
+    "secs_gt": 0.6531
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "乳露无人售票",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.7725,
+    "secs_gt": 0.7407
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.433,
+    "secs_gt": 0.3546
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领。",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7685,
+    "secs_gt": 0.6984
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.6303,
+    "secs_gt": 0.6316
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给也笑个。",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.8206,
+    "secs_gt": 0.8579
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网源计算的研究应用",
+    "errors": 1,
+    "n_chars": 13,
+    "secs_prompt": 0.7487,
+    "secs_gt": 0.8145
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7508,
+    "secs_gt": 0.7786
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.659,
+    "secs_gt": 0.7357
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆以符合新国标的规定",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.8224,
+    "secs_gt": 0.8003
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推荐三毛融合是党中央国务院做出的一项重大决策。",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8679,
+    "secs_gt": 0.8745
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "大两转目的是一样的",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7259,
+    "secs_gt": 0.7733
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5,471,468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.7978,
+    "secs_gt": 0.8283
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6991,
+    "secs_gt": 0.7203
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6073,
+    "secs_gt": 0.6657
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8954,
+    "secs_gt": 0.8807
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入市的纯新盘中",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.8075,
+    "secs_gt": 0.8504
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首皇家局的《真的爱你》",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7598,
+    "secs_gt": 0.7715
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身血",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.7982,
+    "secs_gt": 0.8553
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8073,
+    "secs_gt": 0.8888
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7308,
+    "secs_gt": 0.8211
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.759,
+    "secs_gt": 0.8424
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手首开8亿拿下孙和的款",
+    "errors": 4,
+    "n_chars": 14,
+    "secs_prompt": 0.8524,
+    "secs_gt": 0.7984
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7922,
+    "secs_gt": 0.8451
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7248,
+    "secs_gt": 0.7661
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服尸刘花胡嫌疑犯被抓",
+    "errors": 3,
+    "n_chars": 18,
+    "secs_prompt": 0.8654,
+    "secs_gt": 0.8113
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该奖最多的女演员",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.8064,
+    "secs_gt": 0.7749
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38路无人售票",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7489,
+    "secs_gt": 0.715
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某,外号阿耿。",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8272,
+    "secs_gt": 0.8293
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7573,
+    "secs_gt": 0.8181
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep2_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1326,
+   "secs_prompt": 0.7639,
+   "secs_gt": 0.7639
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "第二頁",
+    "errors": 3,
+    "n_chars": 2,
+    "secs_prompt": 0.586,
+    "secs_gt": 0.5388
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7455,
+    "secs_gt": 0.6232
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4512,
+    "secs_gt": 0.3618
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7359,
+    "secs_gt": 0.6836
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7448,
+    "secs_gt": 0.7657
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给也笑过。",
+    "errors": 3,
+    "n_chars": 20,
+    "secs_prompt": 0.8027,
+    "secs_gt": 0.8484
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7711,
+    "secs_gt": 0.8491
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7394,
+    "secs_gt": 0.8461
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.7129,
+    "secs_gt": 0.6879
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆已符合新国标的规定。",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.849,
+    "secs_gt": 0.8359
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8811,
+    "secs_gt": 0.8564
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.6661,
+    "secs_gt": 0.7136
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5,471,468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.7948,
+    "secs_gt": 0.8182
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.5951,
+    "secs_gt": 0.6531
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "设置电源关闭",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6561,
+    "secs_gt": 0.5997
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8592,
+    "secs_gt": 0.8898
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心盘中",
+    "errors": 6,
+    "n_chars": 16,
+    "secs_prompt": 0.8532,
+    "secs_gt": 0.8461
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家举的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.8436,
+    "secs_gt": 0.8346
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身形",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8152,
+    "secs_gt": 0.848
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员。",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7984,
+    "secs_gt": 0.8714
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7931,
+    "secs_gt": 0.8325
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7801,
+    "secs_gt": 0.8077
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保烈联手首开8亿拿下孙和的款",
+    "errors": 5,
+    "n_chars": 14,
+    "secs_prompt": 0.7847,
+    "secs_gt": 0.7925
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8256,
+    "secs_gt": 0.8637
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有个条线的行政命令",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.7607,
+    "secs_gt": 0.7657
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服饰刘花胡嫌疑犯被抓",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.866,
+    "secs_gt": 0.795
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "获得该奖最多的女演员",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7324,
+    "secs_gt": 0.722
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "三十八路无人手票",
+    "errors": 1,
+    "n_chars": 8,
+    "secs_prompt": 0.8146,
+    "secs_gt": 0.68
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗。",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8346,
+    "secs_gt": 0.8302
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了。",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8236,
+    "secs_gt": 0.8558
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1182,
+   "secs_prompt": 0.7535,
+   "secs_gt": 0.7733
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "电烟",
+    "errors": 1,
+    "n_chars": 2,
+    "secs_prompt": 0.5886,
+    "secs_gt": 0.6172
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7813,
+    "secs_gt": 0.7209
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4072,
+    "secs_gt": 0.3427
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7165,
+    "secs_gt": 0.7202
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7273,
+    "secs_gt": 0.7531
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给也笑个。",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.7965,
+    "secs_gt": 0.8298
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7377,
+    "secs_gt": 0.8358
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.747,
+    "secs_gt": 0.8426
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.7081,
+    "secs_gt": 0.6953
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆已符合新国标的规定。",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.8638,
+    "secs_gt": 0.8339
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.862,
+    "secs_gt": 0.8757
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.6595,
+    "secs_gt": 0.7047
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5,471,468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.7942,
+    "secs_gt": 0.8283
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6192,
+    "secs_gt": 0.6548
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确认关闭",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.5244,
+    "secs_gt": 0.5262
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置。",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8497,
+    "secs_gt": 0.8968
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心盘中",
+    "errors": 6,
+    "n_chars": 16,
+    "secs_prompt": 0.8567,
+    "secs_gt": 0.8696
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首皇家曲的真的爱你",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.8382,
+    "secs_gt": 0.8356
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身血",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8039,
+    "secs_gt": 0.8556
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员。",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7861,
+    "secs_gt": 0.8975
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8117,
+    "secs_gt": 0.8505
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7336,
+    "secs_gt": 0.8103
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保烈联手首开8亿拿下孙和的款",
+    "errors": 5,
+    "n_chars": 14,
+    "secs_prompt": 0.7957,
+    "secs_gt": 0.7948
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8208,
+    "secs_gt": 0.8695
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有个条线的行政命令",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.7353,
+    "secs_gt": 0.7777
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服饰刘花胡嫌疑犯被抓",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.8607,
+    "secs_gt": 0.8027
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "获得该奖最多的女演员",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.725,
+    "secs_gt": 0.7341
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "三十八路无人手票",
+    "errors": 1,
+    "n_chars": 8,
+    "secs_prompt": 0.8119,
+    "secs_gt": 0.7228
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.816,
+    "secs_gt": 0.8417
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了。",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8264,
+    "secs_gt": 0.8593
+   }
+  ]
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1095,
+   "secs_prompt": 0.7527,
+   "secs_gt": 0.7505
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "这样一样",
+    "errors": 4,
+    "n_chars": 2,
+    "secs_prompt": 0.5756,
+    "secs_gt": 0.457
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6213,
+    "secs_gt": 0.6079
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4117,
+    "secs_gt": 0.4342
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7044,
+    "secs_gt": 0.7121
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.6727,
+    "secs_gt": 0.6803
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给爷笑个",
+    "errors": 1,
+    "n_chars": 20,
+    "secs_prompt": 0.7696,
+    "secs_gt": 0.8078
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7879,
+    "secs_gt": 0.83
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7378,
+    "secs_gt": 0.7783
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6788,
+    "secs_gt": 0.726
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆已符合新国标的规定",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.8349,
+    "secs_gt": 0.8314
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8459,
+    "secs_gt": 0.8454
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7982,
+    "secs_gt": 0.762
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5,471,468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.8375,
+    "secs_gt": 0.829
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7035,
+    "secs_gt": 0.6254
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6469,
+    "secs_gt": 0.6462
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8742,
+    "secs_gt": 0.8853
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心盘中",
+    "errors": 6,
+    "n_chars": 16,
+    "secs_prompt": 0.8573,
+    "secs_gt": 0.8343
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家鞠的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7511,
+    "secs_gt": 0.775
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身心",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8202,
+    "secs_gt": 0.8345
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8311,
+    "secs_gt": 0.8859
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7813,
+    "secs_gt": 0.8352
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7601,
+    "secs_gt": 0.8232
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手首开8亿拿下孙和地块",
+    "errors": 2,
+    "n_chars": 14,
+    "secs_prompt": 0.8461,
+    "secs_gt": 0.793
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.715,
+    "secs_gt": 0.8059
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有各条线的行政命令",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7419,
+    "secs_gt": 0.7567
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服尸刘花胡嫌疑犯被抓",
+    "errors": 3,
+    "n_chars": 18,
+    "secs_prompt": 0.8623,
+    "secs_gt": 0.808
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该奖最多的女演员",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7815,
+    "secs_gt": 0.7294
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "38落无人售票",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.7682,
+    "secs_gt": 0.7
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿哥",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.8145,
+    "secs_gt": 0.7526
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7503,
+    "secs_gt": 0.7219
+   }
+  ]
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.0922,
+   "secs_prompt": 0.758
+  },
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "whisper_large_v3": "电音",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.5679
+   },
+   {
+    "id": "SSB00050460",
+    "whisper_large_v3": "五路无人售票",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6851
+   },
+   {
+    "id": "SSB00050461",
+    "whisper_large_v3": "阿们",
+    "errors": 2,
+    "n_chars": 2,
+    "secs_prompt": 0.4576
+   },
+   {
+    "id": "SSB00050462",
+    "whisper_large_v3": "他拿出幽默的本领",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.672
+   },
+   {
+    "id": "SSB00050463",
+    "whisper_large_v3": "我好喜欢你",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.7179
+   },
+   {
+    "id": "SSB00050464",
+    "whisper_large_v3": "他被匿名开另一个微博账号安慰女友给爷笑个。",
+    "errors": 1,
+    "n_chars": 20,
+    "secs_prompt": 0.7736
+   },
+   {
+    "id": "SSB00050465",
+    "whisper_large_v3": "促进物联网云计算的研究应用",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8049
+   },
+   {
+    "id": "SSB00050466",
+    "whisper_large_v3": "也都打出了豪宅的旗号",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7818
+   },
+   {
+    "id": "SSB00050467",
+    "whisper_large_v3": "草原歌曲",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6672
+   },
+   {
+    "id": "SSB00050468",
+    "whisper_large_v3": "修改新生产车辆已符合新国标的规定。",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.816
+   },
+   {
+    "id": "SSB00050469",
+    "whisper_large_v3": "推进三网融合是党中央国务院做出的一项重大决策。",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8308
+   },
+   {
+    "id": "SSB00050470",
+    "whisper_large_v3": "但两者目的是一样的",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.7662
+   },
+   {
+    "id": "SSB00050471",
+    "whisper_large_v3": "5471468",
+    "errors": 13,
+    "n_chars": 13,
+    "secs_prompt": 0.8171
+   },
+   {
+    "id": "SSB00050473",
+    "whisper_large_v3": "获得不少好评",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7681
+   },
+   {
+    "id": "SSB00050474",
+    "whisper_large_v3": "确定关闭",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6163
+   },
+   {
+    "id": "SSB00050475",
+    "whisper_large_v3": "要加快建设宽带融合安全的信息网络基础设置",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8389
+   },
+   {
+    "id": "SSB00050476",
+    "whisper_large_v3": "2015年北京四个入世的纯心盘中",
+    "errors": 6,
+    "n_chars": 16,
+    "secs_prompt": 0.8394
+   },
+   {
+    "id": "SSB00050477",
+    "whisper_large_v3": "来一首黄家鞠的真的爱你",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7638
+   },
+   {
+    "id": "SSB00050479",
+    "whisper_large_v3": "才能在保证安全的前提下锻炼身心",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8064
+   },
+   {
+    "id": "SSB00050480",
+    "whisper_large_v3": "特斯拉充电团队将安排专业的电工技术人员。",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8336
+   },
+   {
+    "id": "SSB00050481",
+    "whisper_large_v3": "创业板要支持这类企业发展",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8193
+   },
+   {
+    "id": "SSB00050482",
+    "whisper_large_v3": "捷安特南大街自行车专卖店",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7657
+   },
+   {
+    "id": "SSB00050483",
+    "whisper_large_v3": "保利联手手开八亿拿下孙和地块",
+    "errors": 2,
+    "n_chars": 14,
+    "secs_prompt": 0.7981
+   },
+   {
+    "id": "SSB00050484",
+    "whisper_large_v3": "这些习惯也会成为我们的性格",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8194
+   },
+   {
+    "id": "SSB00050485",
+    "whisper_large_v3": "有个条线的行政命令",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.7616
+   },
+   {
+    "id": "SSB00050486",
+    "whisper_large_v3": "广州失踪女大学生服侍刘花胡嫌疑犯被抓",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.8335
+   },
+   {
+    "id": "SSB00050487",
+    "whisper_large_v3": "是获得该项最多的女演员",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7963
+   },
+   {
+    "id": "SSB00050488",
+    "whisper_large_v3": "三十八路无人售票",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.757
+   },
+   {
+    "id": "SSB00050489",
+    "whisper_large_v3": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7811
+   },
+   {
+    "id": "SSB00050490",
+    "whisper_large_v3": "特斯拉官方网站也被黑客攻击了",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7834
+   }
+  ]
+ }
+}

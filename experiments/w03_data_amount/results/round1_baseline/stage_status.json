@@ -1,0 +1,76 @@
+{
+  "0_gpu": {
+    "ok": true,
+    "sec": 0.0
+  },
+  "1_env": {
+    "ok": true,
+    "sec": 514.5
+  },
+  "2_data": {
+    "ok": true,
+    "sec": 1.7
+  },
+  "3_preprocess": {
+    "ok": true,
+    "sec": 101.1
+  },
+  "4_train_1min": {
+    "ok": true,
+    "sec": 81.9
+  },
+  "4_train_5min": {
+    "ok": true,
+    "sec": 97.1
+  },
+  "4_train_30min": {
+    "ok": true,
+    "sec": 202.3
+  },
+  "5a_items": {
+    "ok": true,
+    "sec": 0.1
+  },
+  "5b_infer_v4_zs": {
+    "ok": true,
+    "sec": 1859.1
+  },
+  "5c_infer_v2_zs": {
+    "ok": true,
+    "sec": 728.2
+  },
+  "5d_infer_v4_lora_1min": {
+    "ok": true,
+    "sec": 95.0
+  },
+  "5d_infer_v4_lora_5min": {
+    "ok": true,
+    "sec": 94.1
+  },
+  "5d_infer_v4_lora_30min": {
+    "ok": true,
+    "sec": 91.9
+  },
+  "6_eval_env": {
+    "ok": true,
+    "sec": 33.2
+  },
+  "6a_leaderboard_metrics": {
+    "ok": true,
+    "sec": 640.2
+  },
+  "6b_taskbook_metrics": {
+    "ok": false,
+    "sec": 118.8,
+    "error": "RuntimeError: command failed (1): python /content/taskbook_eval.py /content/outputs/eval"
+  },
+  "6c_paraformer": {
+    "ok": true,
+    "sec": 252.4
+  },
+  "6d_score": {
+    "ok": true,
+    "sec": 0.5
+  },
+  "total_min": 81.9
+}

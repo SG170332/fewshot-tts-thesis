@@ -1,0 +1,944 @@
+{
+ "MODEL_gsv-v2_zeroshot_DATASET_seedtts-zh-hard100.jsonl": {
+  "cer_paraformer_micro": 0.1192
+ },
+ "MODEL_gsv-v2_zeroshot_DATASET_seedtts-zh-meta200.jsonl": {
+  "cer_paraformer_micro": 0.0376
+ },
+ "MODEL_gsv-v2_zeroshot_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0519,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "电烟",
+    "cer": 0.5
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "五入木人售票",
+    "cer": 0.3333
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "安联",
+    "cer": 0.5
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被聂苗开另一个微博账号安慰女友给也笑个",
+    "cer": 0.2
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆已符合新国标的规定",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进三网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0455
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的唇新盘中",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身心",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大捷自行车专卖店",
+    "cer": 0.0833
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "宝烈联手手开巴夜拿下孙河地块",
+    "cer": 0.3571
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条县的行政命令",
+    "cer": 0.1111
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生浮尸流花湖嫌疑犯被抓",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "是获得该奖最多的女演员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0375,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "电音",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "五路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "阿敏",
+    "cer": 1.0
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被匿名开另一个微博账号安慰女友给爷笑个",
+    "cer": 0.05
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆亦符合新国标的规定",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进三网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0455
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的纯新盘中",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身形",
+    "cer": 0.0667
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大街自行车专卖店",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "保利联手首开八亿拿下孙河地块",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条线的行政命令",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生服尸刘花湖嫌疑犯被抓",
+    "cer": 0.1111
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "是获得该奖最多的女演员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号argue",
+    "cer": 0.3333
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0231,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "电音",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "无路无人售票",
+    "cer": 0.1667
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "安眠",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被匿名开另一个微博账号安慰女友给也笑个",
+    "cer": 0.1
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆亦符合新国标的规定",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进撒网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0909
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的纯芯盘中",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身心",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大街自行车专卖店",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "保烈联手首开八亿拿下孙河地块",
+    "cer": 0.0714
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条线的行政命令",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生浮尸流花湖嫌疑犯被抓",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "是获得该奖最多的女演员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0259,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "电音",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "五路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "安眠",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被匿名开另一个微博账号安慰女友给爷笑个",
+    "cer": 0.05
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆已符合新国标的规定",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进三网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0455
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的纯新盘种",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身心",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大街自行车专卖店",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "保猎联手首开八一拿下孙河地块",
+    "cer": 0.1429
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条线的行政命令",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生服士流花湖嫌疑犯被抓",
+    "cer": 0.1111
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "获得该奖最多的女演员",
+    "cer": 0.0909
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_seedtts-zh-hard100.jsonl": {
+  "cer_paraformer_micro": 0.1104
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_seedtts-zh-meta200.jsonl": {
+  "cer_paraformer_micro": 0.0292
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0259,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "证言",
+    "cer": 1.0
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "五路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "安眠",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被匿名开另一个微博账号安慰女友给闫笑个",
+    "cer": 0.1
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆已符合新国标的规定",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进三网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0455
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的纯新盘中",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身心",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大街自行车专卖店",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "保利联手手开巴易拿下孙河地块",
+    "cer": 0.2143
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条线的行政命令",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生浮尸流花湖嫌疑犯被抓",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "是获得该奖最多的女演员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号阿狗",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30.jsonl": {
+  "cer_paraformer_micro": 0.0202,
+  "rows": [
+   {
+    "id": "SSB00050459",
+    "paraformer": "电音",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050460",
+    "paraformer": "五路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050461",
+    "paraformer": "安眠",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050462",
+    "paraformer": "他拿出幽默的本领",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050463",
+    "paraformer": "我好喜欢你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050464",
+    "paraformer": "他被匿名开另一个微博账号安慰女友给爷笑g",
+    "cer": 0.1
+   },
+   {
+    "id": "SSB00050465",
+    "paraformer": "促进物联网云计算的研究应用",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050466",
+    "paraformer": "也都打出了豪宅的旗号",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050467",
+    "paraformer": "草原歌曲",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050468",
+    "paraformer": "修改新生产车辆以符合新国标的规定",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050469",
+    "paraformer": "推进三网融合是党中央国务院作出的一项重大决策",
+    "cer": 0.0455
+   },
+   {
+    "id": "SSB00050470",
+    "paraformer": "但两者目的是一样的",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050471",
+    "paraformer": "五百四十七万一千四百六十八",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050473",
+    "paraformer": "获得不少好评",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050474",
+    "paraformer": "确定关闭",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050475",
+    "paraformer": "要加快建设宽带融合安全的信息网络基础设置",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050476",
+    "paraformer": "二零一五年北京四个入市的全新盘中",
+    "cer": 0.0625
+   },
+   {
+    "id": "SSB00050477",
+    "paraformer": "来一首黄家驹的真的爱你",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050479",
+    "paraformer": "才能在保证安全的前提下锻炼身心",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050480",
+    "paraformer": "特斯拉充电团队将安排专业的电工技术人员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050481",
+    "paraformer": "创业板要支持这类企业发展",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050482",
+    "paraformer": "捷安特南大街自行车专卖店",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050483",
+    "paraformer": "保利联手首开八e拿下孙河地块",
+    "cer": 0.0714
+   },
+   {
+    "id": "SSB00050484",
+    "paraformer": "这些习惯也会成为我们的性格",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050485",
+    "paraformer": "有各条线的行政命令",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050486",
+    "paraformer": "广州失踪女大学生浮尸流花湖嫌疑犯被抓",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050487",
+    "paraformer": "是获得该奖最多的女演员",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050488",
+    "paraformer": "三十八路无人售票",
+    "cer": 0.0
+   },
+   {
+    "id": "SSB00050489",
+    "paraformer": "警方抓获犯罪嫌疑人郑某外号阿go",
+    "cer": 0.1333
+   },
+   {
+    "id": "SSB00050490",
+    "paraformer": "特斯拉官方网站也被黑客攻击了",
+    "cer": 0.0
+   }
+  ]
+ }
+}

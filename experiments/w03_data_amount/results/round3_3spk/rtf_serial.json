@@ -1,0 +1,26 @@
+{
+  "SSB0609": {
+    "gsv-v4_zeroshot": {
+      "n": 20,
+      "rtf_total": 0.608,
+      "rtf_mean": 0.6844
+    },
+    "gsv-v4_lora30min-ep8": {
+      "n": 20,
+      "rtf_total": 0.5977,
+      "rtf_mean": 0.6519
+    }
+  },
+  "SSB0149": {
+    "gsv-v4_zeroshot": {
+      "n": 20,
+      "rtf_total": 0.6632,
+      "rtf_mean": 0.771
+    },
+    "gsv-v4_lora30min-ep8": {
+      "n": 20,
+      "rtf_total": 0.6424,
+      "rtf_mean": 0.7456
+    }
+  }
+}

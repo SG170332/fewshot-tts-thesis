@@ -1,0 +1,6524 @@
+{
+ "_backend": "faster-whisper large-v3 cuda fp16",
+ "MODEL_gsv-v4_lora1min-ep2_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1614,
+   "secs_prompt": 0.731,
+   "secs_gt": 0.7702
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置实感摄像头的平板也将在2015年上市",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8398,
+    "secs_gt": 0.8794
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7786,
+    "secs_gt": 0.8629
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一步",
+    "errors": 5,
+    "n_chars": 10,
+    "secs_prompt": 0.6544,
+    "secs_gt": 0.6096
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8234,
+    "secs_gt": 0.8979
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7163,
+    "secs_gt": 0.7162
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "郑媛的歌",
+    "errors": 2,
+    "n_chars": 5,
+    "secs_prompt": 0.7041,
+    "secs_gt": 0.6737
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "密音涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.786,
+    "secs_gt": 0.8236
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.297,
+    "secs_gt": 0.4389
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "优优独播剧场——YoYo Television Series Exclusive",
+    "errors": 35,
+    "n_chars": 2,
+    "secs_prompt": 0.012,
+    "secs_gt": 0.1256
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.7233,
+    "secs_gt": 0.6924
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7611,
+    "secs_gt": 0.808
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事。",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8032,
+    "secs_gt": 0.8505
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地四城市开始",
+    "errors": 4,
+    "n_chars": 17,
+    "secs_prompt": 0.804,
+    "secs_gt": 0.8792
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的《冰雨》",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6923,
+    "secs_gt": 0.7267
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7861,
+    "secs_gt": 0.8611
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6949,
+    "secs_gt": 0.5697
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来守在树上唱歌",
+    "errors": 2,
+    "n_chars": 8,
+    "secs_prompt": 0.7364,
+    "secs_gt": 0.7543
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7045,
+    "secs_gt": 0.7323
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江苏义钢肠科医生在诊室侵犯女患者被拘留",
+    "errors": 2,
+    "n_chars": 19,
+    "secs_prompt": 0.7696,
+    "secs_gt": 0.8094
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全赛之都的目光更加长远",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.6985,
+    "secs_gt": 0.7907
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在门诊诊示侵犯女患者",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.7442,
+    "secs_gt": 0.7608
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北段",
+    "errors": 5,
+    "n_chars": 8,
+    "secs_prompt": 0.6765,
+    "secs_gt": 0.7528
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7917,
+    "secs_gt": 0.8497
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会馆",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.793,
+    "secs_gt": 0.7207
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "据假装饰即刻了解",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7492,
+    "secs_gt": 0.8216
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8344,
+    "secs_gt": 0.9025
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出在提高市场流动性时,",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.847,
+    "secs_gt": 0.8961
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些赛事质量参差不齐",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7293,
+    "secs_gt": 0.7779
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.34是",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.6933,
+    "secs_gt": 0.7041
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7766,
+    "secs_gt": 0.8411
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说很享受目前的状态",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7346,
+    "secs_gt": 0.7762
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这让一度平淡的通州楼市再度火热起来",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7878,
+    "secs_gt": 0.9076
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5352,
+    "secs_gt": 0.552
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校两副校长被免职因子女报考他校。",
+    "errors": 0,
+    "n_chars": 21,
+    "secs_prompt": 0.8164,
+    "secs_gt": 0.8164
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7681,
+    "secs_gt": 0.7838
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称权威渠道向本报证实",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8164,
+    "secs_gt": 0.8732
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7253,
+    "secs_gt": 0.8245
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7803,
+    "secs_gt": 0.7964
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8251,
+    "secs_gt": 0.871
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8039,
+    "secs_gt": 0.8311
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7633,
+    "secs_gt": 0.7934
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7813,
+    "secs_gt": 0.8315
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首章鱼的给你们",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7646,
+    "secs_gt": 0.8226
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛支督组委会的强大显而易见",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.7508,
+    "secs_gt": 0.8103
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7499,
+    "secs_gt": 0.8303
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7906,
+    "secs_gt": 0.832
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6866,
+    "secs_gt": 0.7309
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7643,
+    "secs_gt": 0.7636
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7238,
+    "secs_gt": 0.7854
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政诉讼。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7615,
+    "secs_gt": 0.7475
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min-ep2_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0644,
+   "secs_prompt": 0.689,
+   "secs_gt": 0.6877
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.7582,
+    "secs_gt": 0.7264
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水,一人逆往小伙伴,将其物品扔掉,隐瞒。",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.8167,
+    "secs_gt": 0.6617
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映三公消费",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7596,
+    "secs_gt": 0.6955
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌晒菜单,把宝宝养大,大娱乐频道",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7042,
+    "secs_gt": 0.7744
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "金华时报记者魏张宁昨日下午两点左右",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.7847,
+    "secs_gt": 0.7007
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6323,
+    "secs_gt": 0.6837
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6291,
+    "secs_gt": 0.6467
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7898,
+    "secs_gt": 0.7287
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6679,
+    "secs_gt": 0.6958
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "还我情真",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4782,
+    "secs_gt": 0.5213
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被菸七次一楼居民怒告,楼上六家赔钱。",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.822,
+    "secs_gt": 0.8305
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6591,
+    "secs_gt": 0.6901
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7509,
+    "secs_gt": 0.6831
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.698,
+    "secs_gt": 0.7656
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7219,
+    "secs_gt": 0.7858
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7193,
+    "secs_gt": 0.6209
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开辟双11购房专区",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.754,
+    "secs_gt": 0.7478
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8328,
+    "secs_gt": 0.7776
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5528,
+    "secs_gt": 0.6031
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8249,
+    "secs_gt": 0.8236
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅,北京望京殿",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6814,
+    "secs_gt": 0.6586
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7112,
+    "secs_gt": 0.7725
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.379,
+    "secs_gt": 0.461
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7829,
+    "secs_gt": 0.753
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6786,
+    "secs_gt": 0.7139
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.452,
+    "secs_gt": 0.6044
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7197,
+    "secs_gt": 0.7567
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7917,
+    "secs_gt": 0.7807
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6522,
+    "secs_gt": 0.5671
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8252,
+    "secs_gt": 0.8375
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方便了解之用",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7316,
+    "secs_gt": 0.6787
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖房",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5881,
+    "secs_gt": 0.6578
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公经费方面会比较多",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7968,
+    "secs_gt": 0.8261
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8336,
+    "secs_gt": 0.8175
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5587,
+    "secs_gt": 0.5796
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7662,
+    "secs_gt": 0.7411
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌 陌生人",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.6015,
+    "secs_gt": 0.4351
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4772,
+    "secs_gt": 0.5551
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻的告诉你",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6058,
+    "secs_gt": 0.6322
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双11和双12来了",
+    "errors": 4,
+    "n_chars": 9,
+    "secs_prompt": 0.4558,
+    "secs_gt": 0.6391
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学距科幻还有多远",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.73,
+    "secs_gt": 0.7063
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7035,
+    "secs_gt": 0.8202
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里藤酒吧一条街",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.5851,
+    "secs_gt": 0.4917
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7709,
+    "secs_gt": 0.7525
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7213,
+    "secs_gt": 0.7267
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.7856,
+    "secs_gt": 0.8598
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6796,
+    "secs_gt": 0.627
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6702,
+    "secs_gt": 0.5373
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如大歌",
+    "errors": 2,
+    "n_chars": 5,
+    "secs_prompt": 0.5311,
+    "secs_gt": 0.4434
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8289,
+    "secs_gt": 0.7917
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1203,
+   "secs_prompt": 0.7389,
+   "secs_gt": 0.7751
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置实感摄像头的平板也将在2015年上市",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8308,
+    "secs_gt": 0.8792
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.811,
+    "secs_gt": 0.8708
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一步",
+    "errors": 5,
+    "n_chars": 10,
+    "secs_prompt": 0.6568,
+    "secs_gt": 0.5794
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8433,
+    "secs_gt": 0.9064
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7112,
+    "secs_gt": 0.6955
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "正圆的高",
+    "errors": 4,
+    "n_chars": 5,
+    "secs_prompt": 0.703,
+    "secs_gt": 0.6832
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "命因涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.811,
+    "secs_gt": 0.8313
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.3029,
+    "secs_gt": 0.4488
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "字幕志愿者 杨茜茜",
+    "errors": 8,
+    "n_chars": 2,
+    "secs_prompt": -0.0059,
+    "secs_gt": 0.1151
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.6654,
+    "secs_gt": 0.669
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7769,
+    "secs_gt": 0.8133
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事。",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8283,
+    "secs_gt": 0.8676
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地四城市开始",
+    "errors": 4,
+    "n_chars": 17,
+    "secs_prompt": 0.812,
+    "secs_gt": 0.8938
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的《冰雨》",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6872,
+    "secs_gt": 0.7254
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7934,
+    "secs_gt": 0.842
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6837,
+    "secs_gt": 0.5963
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7525,
+    "secs_gt": 0.7711
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7198,
+    "secs_gt": 0.744
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江苏义肛肠科医生在诊室侵犯女患者被拘留",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.7826,
+    "secs_gt": 0.8321
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全帅之都的目光更加长远",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7228,
+    "secs_gt": 0.7656
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "带门诊诊示侵犯女患者",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7557,
+    "secs_gt": 0.768
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北站",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.7136,
+    "secs_gt": 0.7674
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市场竞争非常激烈",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7798,
+    "secs_gt": 0.8255
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会广",
+    "errors": 4,
+    "n_chars": 14,
+    "secs_prompt": 0.7701,
+    "secs_gt": 0.7212
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "据假装饰即刻了解",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7542,
+    "secs_gt": 0.829
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8503,
+    "secs_gt": 0.9071
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出在提高市场流动性时,",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8504,
+    "secs_gt": 0.9115
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些赛事质量参差不齐",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7596,
+    "secs_gt": 0.7907
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.6959,
+    "secs_gt": 0.7005
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7907,
+    "secs_gt": 0.8498
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说很享受目前的状态",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7773,
+    "secs_gt": 0.8069
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这让一度平淡的通州楼市再度火热起来",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7925,
+    "secs_gt": 0.9164
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5643,
+    "secs_gt": 0.6129
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校两副校长被免职因子女报考他校。",
+    "errors": 0,
+    "n_chars": 21,
+    "secs_prompt": 0.8489,
+    "secs_gt": 0.8426
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7814,
+    "secs_gt": 0.825
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称权威渠道向本报证实",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8281,
+    "secs_gt": 0.8815
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7414,
+    "secs_gt": 0.822
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7893,
+    "secs_gt": 0.7846
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8056,
+    "secs_gt": 0.856
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7936,
+    "secs_gt": 0.8158
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.8074,
+    "secs_gt": 0.8072
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7888,
+    "secs_gt": 0.7946
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首章语的给你们",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7653,
+    "secs_gt": 0.8383
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛支督组委会的强大显而易见",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.7472,
+    "secs_gt": 0.8032
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7516,
+    "secs_gt": 0.829
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8042,
+    "secs_gt": 0.8493
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7178,
+    "secs_gt": 0.7827
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7609,
+    "secs_gt": 0.7632
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7252,
+    "secs_gt": 0.784
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政诉讼。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7429,
+    "secs_gt": 0.7367
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0644,
+   "secs_prompt": 0.6937,
+   "secs_gt": 0.6956
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7505,
+    "secs_gt": 0.7685
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水,一人逆往小伙伴,将其物品扔掉,隐瞒。",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.843,
+    "secs_gt": 0.6755
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映三共消费",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.7691,
+    "secs_gt": 0.6985
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌帅菜单,把宝宝养大,大娱乐频道",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.6861,
+    "secs_gt": 0.7897
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "金华时报记者魏张宁昨日下午2点左右",
+    "errors": 3,
+    "n_chars": 17,
+    "secs_prompt": 0.7643,
+    "secs_gt": 0.7306
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6112,
+    "secs_gt": 0.624
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6116,
+    "secs_gt": 0.6247
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7699,
+    "secs_gt": 0.7364
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6437,
+    "secs_gt": 0.6437
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "还我情真",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5133,
+    "secs_gt": 0.5925
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被菸七次一楼居民怒告,楼上六家赔钱。",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.8068,
+    "secs_gt": 0.8046
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.662,
+    "secs_gt": 0.7031
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7763,
+    "secs_gt": 0.7343
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6365,
+    "secs_gt": 0.7331
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7149,
+    "secs_gt": 0.7806
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7098,
+    "secs_gt": 0.6288
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开辟双11购房专区",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.732,
+    "secs_gt": 0.7472
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8603,
+    "secs_gt": 0.7882
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5979,
+    "secs_gt": 0.5947
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.801,
+    "secs_gt": 0.832
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅,北京旺京店",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7332,
+    "secs_gt": 0.6724
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7263,
+    "secs_gt": 0.784
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5293,
+    "secs_gt": 0.5546
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7533,
+    "secs_gt": 0.7925
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6883,
+    "secs_gt": 0.7744
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.4701,
+    "secs_gt": 0.5828
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7144,
+    "secs_gt": 0.7467
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7706,
+    "secs_gt": 0.8188
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6508,
+    "secs_gt": 0.5538
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8033,
+    "secs_gt": 0.8072
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方便了解之用",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7433,
+    "secs_gt": 0.701
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖房",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6113,
+    "secs_gt": 0.687
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公经费方面会比较多",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8256,
+    "secs_gt": 0.8288
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8337,
+    "secs_gt": 0.8228
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.571,
+    "secs_gt": 0.6073
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7579,
+    "secs_gt": 0.7339
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌 陌生人",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.6611,
+    "secs_gt": 0.512
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4554,
+    "secs_gt": 0.5602
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻的告诉你",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6205,
+    "secs_gt": 0.6261
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双11和双12来了",
+    "errors": 4,
+    "n_chars": 9,
+    "secs_prompt": 0.5406,
+    "secs_gt": 0.622
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学距科幻还有多远",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7576,
+    "secs_gt": 0.718
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6558,
+    "secs_gt": 0.7863
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里藤酒吧一条街",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.5884,
+    "secs_gt": 0.4548
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7781,
+    "secs_gt": 0.8055
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7375,
+    "secs_gt": 0.7172
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.7971,
+    "secs_gt": 0.8796
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6713,
+    "secs_gt": 0.6215
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7034,
+    "secs_gt": 0.5748
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀割",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4802,
+    "secs_gt": 0.4265
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7979,
+    "secs_gt": 0.7745
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep2_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1269,
+   "secs_prompt": 0.7405,
+   "secs_gt": 0.7831
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "备制实感摄像头的平板也将在2015年上市",
+    "errors": 6,
+    "n_chars": 20,
+    "secs_prompt": 0.7885,
+    "secs_gt": 0.8515
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8235,
+    "secs_gt": 0.8552
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一步九层腰塔",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7791,
+    "secs_gt": 0.6349
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8036,
+    "secs_gt": 0.885
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6723,
+    "secs_gt": 0.6157
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "正圆的高",
+    "errors": 4,
+    "n_chars": 5,
+    "secs_prompt": 0.6517,
+    "secs_gt": 0.7402
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "密疑涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.7726,
+    "secs_gt": 0.814
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4275,
+    "secs_gt": 0.5802
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "樱花",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.3159,
+    "secs_gt": 0.587
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.6967,
+    "secs_gt": 0.7797
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7327,
+    "secs_gt": 0.8295
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8322,
+    "secs_gt": 0.8298
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地市城市开始",
+    "errors": 5,
+    "n_chars": 17,
+    "secs_prompt": 0.8341,
+    "secs_gt": 0.8741
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6173,
+    "secs_gt": 0.74
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的总体收入能够相对稳定",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.7554,
+    "secs_gt": 0.8029
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.671,
+    "secs_gt": 0.6462
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7043,
+    "secs_gt": 0.7696
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6806,
+    "secs_gt": 0.7565
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江淑毅刚才和医生在诊室侵犯女患者被拘留",
+    "errors": 5,
+    "n_chars": 19,
+    "secs_prompt": 0.8363,
+    "secs_gt": 0.8496
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全赛之都的目光更加长远",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7253,
+    "secs_gt": 0.7959
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在門診診室侵犯女患者",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.8167,
+    "secs_gt": 0.8207
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路 虹桥北站",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7401,
+    "secs_gt": 0.7707
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7722,
+    "secs_gt": 0.8371
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会馆",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8156,
+    "secs_gt": 0.787
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "去假装是即刻了解",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7231,
+    "secs_gt": 0.7428
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8273,
+    "secs_gt": 0.8813
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出在提高市场流动性时",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8083,
+    "secs_gt": 0.9183
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些是质量参差不齐",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.6813,
+    "secs_gt": 0.7366
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.6962,
+    "secs_gt": 0.7242
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7289,
+    "secs_gt": 0.8538
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "道佑琴说很享受目前的状态",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7274,
+    "secs_gt": 0.7204
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但正让一度平淡的通周融释再度活了起来",
+    "errors": 6,
+    "n_chars": 18,
+    "secs_prompt": 0.8077,
+    "secs_gt": 0.9246
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6703,
+    "secs_gt": 0.6219
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校,两副校长被免职,因子女抱好他校。",
+    "errors": 2,
+    "n_chars": 21,
+    "secs_prompt": 0.8511,
+    "secs_gt": 0.8482
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7394,
+    "secs_gt": 0.8178
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道 称权威渠道向本报证实",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8409,
+    "secs_gt": 0.8839
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7665,
+    "secs_gt": 0.8426
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7258,
+    "secs_gt": 0.7544
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8251,
+    "secs_gt": 0.8648
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7652,
+    "secs_gt": 0.8157
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.805,
+    "secs_gt": 0.7961
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7198,
+    "secs_gt": 0.7811
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你们",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.795,
+    "secs_gt": 0.833
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛支督组委会的强大显而易见",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.797,
+    "secs_gt": 0.7495
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7658,
+    "secs_gt": 0.8342
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7807,
+    "secs_gt": 0.8468
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6728,
+    "secs_gt": 0.7243
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7773,
+    "secs_gt": 0.7256
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6444,
+    "secs_gt": 0.7002
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政输送。",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.8175,
+    "secs_gt": 0.7603
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep2_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0798,
+   "secs_prompt": 0.7019,
+   "secs_gt": 0.7056
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6966,
+    "secs_gt": 0.7224
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水,一人溺亡,小伙伴将其物品扔掉隐瞒。",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8163,
+    "secs_gt": 0.7912
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映分工消费",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8296,
+    "secs_gt": 0.788
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌帅菜单,把宝宝养大,大娱乐频道",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.6534,
+    "secs_gt": 0.6821
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "京华时报记者魏章宁昨日下午两点左右",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.7767,
+    "secs_gt": 0.7756
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7398,
+    "secs_gt": 0.7123
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7047,
+    "secs_gt": 0.6664
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7587,
+    "secs_gt": 0.7769
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7027,
+    "secs_gt": 0.6687
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "还我情真",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5304,
+    "secs_gt": 0.5718
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被延安七次一楼居民怒告楼上六家赔钱",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8286,
+    "secs_gt": 0.8177
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7556,
+    "secs_gt": 0.806
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7653,
+    "secs_gt": 0.7068
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7133,
+    "secs_gt": 0.7332
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7639,
+    "secs_gt": 0.791
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6972,
+    "secs_gt": 0.6822
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫KP21购房专区",
+    "errors": 5,
+    "n_chars": 12,
+    "secs_prompt": 0.7725,
+    "secs_gt": 0.6439
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8217,
+    "secs_gt": 0.8037
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5069,
+    "secs_gt": 0.5392
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8216,
+    "secs_gt": 0.8342
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅北京旺京店",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7428,
+    "secs_gt": 0.6839
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.702,
+    "secs_gt": 0.6615
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "阿特莱斯",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.3508,
+    "secs_gt": 0.3861
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7246,
+    "secs_gt": 0.7382
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7321,
+    "secs_gt": 0.8242
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.484,
+    "secs_gt": 0.5071
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7973,
+    "secs_gt": 0.7799
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展清面积又扩大了近10%",
+    "errors": 5,
+    "n_chars": 16,
+    "secs_prompt": 0.7286,
+    "secs_gt": 0.7609
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6504,
+    "secs_gt": 0.5563
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区域人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 3,
+    "n_chars": 23,
+    "secs_prompt": 0.817,
+    "secs_gt": 0.8585
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方便了解之用",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7317,
+    "secs_gt": 0.7607
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖房",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6251,
+    "secs_gt": 0.6586
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公斤位方面会比较多",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.829,
+    "secs_gt": 0.8516
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8372,
+    "secs_gt": 0.8284
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7483,
+    "secs_gt": 0.7486
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7848,
+    "secs_gt": 0.8011
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌《陌生人》",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.5593,
+    "secs_gt": 0.5617
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4464,
+    "secs_gt": 0.5148
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻的告诉你",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7082,
+    "secs_gt": 0.7122
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双十一和双十二来了",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.5032,
+    "secs_gt": 0.6321
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学具科幻还有多远",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7468,
+    "secs_gt": 0.6972
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6458,
+    "secs_gt": 0.7589
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.5017,
+    "secs_gt": 0.4826
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经位",
+    "errors": 1,
+    "n_chars": 20,
+    "secs_prompt": 0.8038,
+    "secs_gt": 0.7829
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公斤位公开需要制毒啊",
+    "errors": 4,
+    "n_chars": 11,
+    "secs_prompt": 0.711,
+    "secs_gt": 0.6611
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8411,
+    "secs_gt": 0.8655
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6722,
+    "secs_gt": 0.7101
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6848,
+    "secs_gt": 0.56
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀歌",
+    "errors": 1,
+    "n_chars": 5,
+    "secs_prompt": 0.6081,
+    "secs_gt": 0.6305
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗蛋年龄",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7225,
+    "secs_gt": 0.7893
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1725,
+   "secs_prompt": 0.8351
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1932,
+   "secs_prompt": 0.8224
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1137,
+   "secs_prompt": 0.7401,
+   "secs_gt": 0.7848
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "备制实感摄像头的平板也将在2015年上市",
+    "errors": 6,
+    "n_chars": 20,
+    "secs_prompt": 0.8024,
+    "secs_gt": 0.8688
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8225,
+    "secs_gt": 0.8678
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一步九层腰塔",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7669,
+    "secs_gt": 0.6438
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8189,
+    "secs_gt": 0.8848
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6498,
+    "secs_gt": 0.6199
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "正圆的钩",
+    "errors": 4,
+    "n_chars": 5,
+    "secs_prompt": 0.702,
+    "secs_gt": 0.7567
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "密因涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8107,
+    "secs_gt": 0.8027
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4179,
+    "secs_gt": 0.5752
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "冰花",
+    "errors": 1,
+    "n_chars": 2,
+    "secs_prompt": 0.2891,
+    "secs_gt": 0.5979
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.6535,
+    "secs_gt": 0.776
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7424,
+    "secs_gt": 0.8447
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8075,
+    "secs_gt": 0.8195
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地市城市开始。",
+    "errors": 5,
+    "n_chars": 17,
+    "secs_prompt": 0.8306,
+    "secs_gt": 0.8772
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.604,
+    "secs_gt": 0.7509
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的总体收入能够相对稳定",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.7443,
+    "secs_gt": 0.8045
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6579,
+    "secs_gt": 0.6649
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7253,
+    "secs_gt": 0.7815
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7055,
+    "secs_gt": 0.7581
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江苏易肛肠科医生在诊室侵犯女患者被拘留。",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8322,
+    "secs_gt": 0.838
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全赛之都的目光更加长远",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7513,
+    "secs_gt": 0.8213
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在門診診室侵犯女患者",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.807,
+    "secs_gt": 0.833
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北站",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.7633,
+    "secs_gt": 0.8252
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7831,
+    "secs_gt": 0.8529
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会馆",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8198,
+    "secs_gt": 0.8013
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "去假装是即刻了解",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7399,
+    "secs_gt": 0.759
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8154,
+    "secs_gt": 0.8679
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出在提高市场流动性时,",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.8121,
+    "secs_gt": 0.9277
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些是质量参差不齐",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.6774,
+    "secs_gt": 0.7301
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.6578,
+    "secs_gt": 0.7039
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7326,
+    "secs_gt": 0.8462
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "道佑琴说很享受目前的状态",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7238,
+    "secs_gt": 0.7325
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这让一度平淡的通州楼市再度火热起来",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7897,
+    "secs_gt": 0.9148
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6617,
+    "secs_gt": 0.5866
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校两副校长被免职因子女抱好他校。",
+    "errors": 2,
+    "n_chars": 21,
+    "secs_prompt": 0.8456,
+    "secs_gt": 0.8384
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7348,
+    "secs_gt": 0.8261
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道 曾权威渠道向本报证实",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.8298,
+    "secs_gt": 0.8667
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7597,
+    "secs_gt": 0.8373
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7169,
+    "secs_gt": 0.7282
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8132,
+    "secs_gt": 0.8464
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7714,
+    "secs_gt": 0.8289
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.803,
+    "secs_gt": 0.7879
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7587,
+    "secs_gt": 0.8395
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你们",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7864,
+    "secs_gt": 0.8141
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛支督组委会的强大显而易见",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8086,
+    "secs_gt": 0.7285
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7686,
+    "secs_gt": 0.8218
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7922,
+    "secs_gt": 0.8506
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6802,
+    "secs_gt": 0.7052
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7678,
+    "secs_gt": 0.738
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6535,
+    "secs_gt": 0.7171
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政输送。",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7946,
+    "secs_gt": 0.7284
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1718,
+   "secs_prompt": 0.7613
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0936,
+   "secs_prompt": 0.6864,
+   "secs_gt": 0.7152
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.699,
+    "secs_gt": 0.7173
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水,一人溺亡,小伙伴将其物品扔掉隐瞒。",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8083,
+    "secs_gt": 0.8032
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映分工消费",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8356,
+    "secs_gt": 0.7927
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌晒菜单把宝宝养大大娱乐频道",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.6367,
+    "secs_gt": 0.7091
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "金华时报记者 魏张宁昨日下午两点左右",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.7702,
+    "secs_gt": 0.8039
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7162,
+    "secs_gt": 0.7143
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度大24",
+    "errors": 4,
+    "n_chars": 12,
+    "secs_prompt": 0.7008,
+    "secs_gt": 0.6868
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7593,
+    "secs_gt": 0.7575
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6784,
+    "secs_gt": 0.6726
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "还我情真",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4424,
+    "secs_gt": 0.5639
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被延安七次一楼居民怒告楼上六家赔钱",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8263,
+    "secs_gt": 0.8099
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.724,
+    "secs_gt": 0.8074
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7604,
+    "secs_gt": 0.6922
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7123,
+    "secs_gt": 0.7344
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7552,
+    "secs_gt": 0.8006
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6377,
+    "secs_gt": 0.6479
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫KP21购房专区",
+    "errors": 5,
+    "n_chars": 12,
+    "secs_prompt": 0.7605,
+    "secs_gt": 0.6474
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8132,
+    "secs_gt": 0.8152
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5333,
+    "secs_gt": 0.5875
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.7972,
+    "secs_gt": 0.8648
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅北京望静殿",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.7397,
+    "secs_gt": 0.7011
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度大26",
+    "errors": 4,
+    "n_chars": 12,
+    "secs_prompt": 0.7232,
+    "secs_gt": 0.6777
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "阿特莱斯",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.3578,
+    "secs_gt": 0.4305
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7374,
+    "secs_gt": 0.7494
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7037,
+    "secs_gt": 0.8292
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.4289,
+    "secs_gt": 0.5584
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.802,
+    "secs_gt": 0.7994
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展倾面积又扩大了近10%",
+    "errors": 5,
+    "n_chars": 16,
+    "secs_prompt": 0.7359,
+    "secs_gt": 0.7756
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6746,
+    "secs_gt": 0.5781
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区域人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 3,
+    "n_chars": 23,
+    "secs_prompt": 0.8143,
+    "secs_gt": 0.8544
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文简共方便了解之用",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7094,
+    "secs_gt": 0.7695
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖榜",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.6356,
+    "secs_gt": 0.6751
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公斤费方面会比较多",
+    "errors": 1,
+    "n_chars": 17,
+    "secs_prompt": 0.8052,
+    "secs_gt": 0.8532
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8296,
+    "secs_gt": 0.8415
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6858,
+    "secs_gt": 0.7335
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7573,
+    "secs_gt": 0.785
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌 陌生人",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.5302,
+    "secs_gt": 0.5969
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.369,
+    "secs_gt": 0.4797
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻地告诉你",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.6863,
+    "secs_gt": 0.7017
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双十一和双十二来了",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.4578,
+    "secs_gt": 0.683
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学具科幻还有多远",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.75,
+    "secs_gt": 0.7051
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6447,
+    "secs_gt": 0.7774
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.4702,
+    "secs_gt": 0.4994
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公斤位",
+    "errors": 2,
+    "n_chars": 20,
+    "secs_prompt": 0.773,
+    "secs_gt": 0.812
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公斤位公开需要制毒啊",
+    "errors": 4,
+    "n_chars": 11,
+    "secs_prompt": 0.6914,
+    "secs_gt": 0.6852
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8449,
+    "secs_gt": 0.8885
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6103,
+    "secs_gt": 0.681
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6743,
+    "secs_gt": 0.5806
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听新乳刀歌",
+    "errors": 3,
+    "n_chars": 5,
+    "secs_prompt": 0.6251,
+    "secs_gt": 0.6345
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗蛋年龄",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.6849,
+    "secs_gt": 0.7951
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep2_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1236,
+   "secs_prompt": 0.739,
+   "secs_gt": 0.7807
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置时感摄像头的平板也将在2015年上市",
+    "errors": 5,
+    "n_chars": 20,
+    "secs_prompt": 0.7953,
+    "secs_gt": 0.8422
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8608,
+    "secs_gt": 0.8673
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来一部九层腰塔",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7734,
+    "secs_gt": 0.6916
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8003,
+    "secs_gt": 0.8831
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6657,
+    "secs_gt": 0.6513
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "重圆豆疙瘩",
+    "errors": 5,
+    "n_chars": 5,
+    "secs_prompt": 0.6694,
+    "secs_gt": 0.745
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "命因涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8173,
+    "secs_gt": 0.8325
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.3465,
+    "secs_gt": 0.5477
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "樱花",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.414,
+    "secs_gt": 0.5515
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.5775,
+    "secs_gt": 0.7122
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.744,
+    "secs_gt": 0.8587
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8143,
+    "secs_gt": 0.8459
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地式城市开始。",
+    "errors": 5,
+    "n_chars": 17,
+    "secs_prompt": 0.7784,
+    "secs_gt": 0.8285
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6091,
+    "secs_gt": 0.7005
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7508,
+    "secs_gt": 0.7746
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开浓淋卫视",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.662,
+    "secs_gt": 0.7166
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "來一首在樹上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7411,
+    "secs_gt": 0.7527
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6058,
+    "secs_gt": 0.6956
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江淑义肛肠科医生在诊室侵犯女患者被拘留。",
+    "errors": 2,
+    "n_chars": 19,
+    "secs_prompt": 0.7718,
+    "secs_gt": 0.7964
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全赛之都的目光更加长远",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.7053,
+    "secs_gt": 0.7411
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在门诊诊室侵犯女患者",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7282,
+    "secs_gt": 0.785
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北站",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.6926,
+    "secs_gt": 0.7331
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是浙哥市长竞争非常激烈",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.8188,
+    "secs_gt": 0.8218
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会馆",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8416,
+    "secs_gt": 0.7561
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "具甲装饰即刻了解",
+    "errors": 5,
+    "n_chars": 8,
+    "secs_prompt": 0.7487,
+    "secs_gt": 0.8041
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8085,
+    "secs_gt": 0.8738
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出再提高市场流动性时,",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8057,
+    "secs_gt": 0.9005
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些膳食质量称师不齐",
+    "errors": 4,
+    "n_chars": 10,
+    "secs_prompt": 0.7816,
+    "secs_gt": 0.7831
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.664,
+    "secs_gt": 0.728
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.6674,
+    "secs_gt": 0.8056
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说,很享受目前的状态。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7934,
+    "secs_gt": 0.7497
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这样一度平淡的通周楼市再度活跃起来",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.7789,
+    "secs_gt": 0.8825
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6043,
+    "secs_gt": 0.6777
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校,两副校长被免职,因子女报考他校。",
+    "errors": 0,
+    "n_chars": 21,
+    "secs_prompt": 0.8631,
+    "secs_gt": 0.8256
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7645,
+    "secs_gt": 0.8569
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称求V渠道向本报证实",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8419,
+    "secs_gt": 0.9106
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7333,
+    "secs_gt": 0.8522
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7747,
+    "secs_gt": 0.7273
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7747,
+    "secs_gt": 0.8514
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8262,
+    "secs_gt": 0.8314
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有受",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7998,
+    "secs_gt": 0.8001
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7573,
+    "secs_gt": 0.8522
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你们",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7732,
+    "secs_gt": 0.7886
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛之都组委会的强大显而易见",
+    "errors": 1,
+    "n_chars": 14,
+    "secs_prompt": 0.7985,
+    "secs_gt": 0.7913
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7478,
+    "secs_gt": 0.8356
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8165,
+    "secs_gt": 0.8306
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7579,
+    "secs_gt": 0.727
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8089,
+    "secs_gt": 0.7423
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6622,
+    "secs_gt": 0.6999
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政诉讼。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8136,
+    "secs_gt": 0.7743
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep2_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0767,
+   "secs_prompt": 0.6964,
+   "secs_gt": 0.6989
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.6939,
+    "secs_gt": 0.6853
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水一人逆王小伙伴将其物品扔掉隐瞒",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.8262,
+    "secs_gt": 0.7627
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映三公消费",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8246,
+    "secs_gt": 0.6954
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌晒菜单把宝宝养大大娱乐频道",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7466,
+    "secs_gt": 0.7548
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "京华时报记者魏章宁昨日下午两点左右",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.7379,
+    "secs_gt": 0.7741
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7373,
+    "secs_gt": 0.7141
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6078,
+    "secs_gt": 0.6072
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8291,
+    "secs_gt": 0.7225
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7103,
+    "secs_gt": 0.727
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "和我情真",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.4712,
+    "secs_gt": 0.4118
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被延安七次一楼居民怒告楼上六家赔钱",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.7711,
+    "secs_gt": 0.7981
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7559,
+    "secs_gt": 0.771
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7414,
+    "secs_gt": 0.7177
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.5558,
+    "secs_gt": 0.7009
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7607,
+    "secs_gt": 0.8142
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6717,
+    "secs_gt": 0.7017
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开辟双11各房专区",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7125,
+    "secs_gt": 0.683
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8019,
+    "secs_gt": 0.8143
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5446,
+    "secs_gt": 0.5082
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8129,
+    "secs_gt": 0.8499
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底拉火锅,北京万经店",
+    "errors": 4,
+    "n_chars": 11,
+    "secs_prompt": 0.7374,
+    "secs_gt": 0.6468
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7463,
+    "secs_gt": 0.7083
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5138,
+    "secs_gt": 0.5105
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比强国的数字要大出一两万亿",
+    "errors": 1,
+    "n_chars": 16,
+    "secs_prompt": 0.7791,
+    "secs_gt": 0.744
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7796,
+    "secs_gt": 0.7823
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得啊",
+    "errors": 1,
+    "n_chars": 6,
+    "secs_prompt": 0.4794,
+    "secs_gt": 0.6392
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7795,
+    "secs_gt": 0.7236
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7296,
+    "secs_gt": 0.7563
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5861,
+    "secs_gt": 0.5124
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区人民法院公布了这起民事纠纷案件的判决结果。",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8421,
+    "secs_gt": 0.8542
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方便了解之用",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7577,
+    "secs_gt": 0.7161
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科他把合作卖房",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.5937,
+    "secs_gt": 0.6598
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公经费方面会比较多",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7576,
+    "secs_gt": 0.7601
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开。",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8338,
+    "secs_gt": 0.8003
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6975,
+    "secs_gt": 0.7404
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7522,
+    "secs_gt": 0.7193
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌 陌生人",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.5926,
+    "secs_gt": 0.6266
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.5837,
+    "secs_gt": 0.5429
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻的告诉你",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6099,
+    "secs_gt": 0.6936
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双11和双12来了",
+    "errors": 4,
+    "n_chars": 9,
+    "secs_prompt": 0.5551,
+    "secs_gt": 0.6709
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学据科幻还有多远",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7315,
+    "secs_gt": 0.6374
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6497,
+    "secs_gt": 0.7905
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.5895,
+    "secs_gt": 0.5937
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7242,
+    "secs_gt": 0.7707
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7019,
+    "secs_gt": 0.6332
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.7717,
+    "secs_gt": 0.8539
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6444,
+    "secs_gt": 0.6675
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6532,
+    "secs_gt": 0.6222
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀割",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.6033,
+    "secs_gt": 0.6005
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.732,
+    "secs_gt": 0.7517
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1511,
+   "secs_prompt": 0.8253
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.2422,
+   "secs_prompt": 0.8058
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1071,
+   "secs_prompt": 0.7402,
+   "secs_gt": 0.7914
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置实感摄像头的平板也将在2015年上市",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8057,
+    "secs_gt": 0.8698
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8399,
+    "secs_gt": 0.8657
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来一部九层腰塔",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.778,
+    "secs_gt": 0.7097
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.8075,
+    "secs_gt": 0.8974
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6674,
+    "secs_gt": 0.6887
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "正圆的歌",
+    "errors": 3,
+    "n_chars": 5,
+    "secs_prompt": 0.6577,
+    "secs_gt": 0.6971
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "命因涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8225,
+    "secs_gt": 0.8354
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4123,
+    "secs_gt": 0.603
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "樱花",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.3709,
+    "secs_gt": 0.5793
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.5475,
+    "secs_gt": 0.7236
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7375,
+    "secs_gt": 0.8605
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.8216,
+    "secs_gt": 0.8537
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地式城市开始",
+    "errors": 5,
+    "n_chars": 17,
+    "secs_prompt": 0.7697,
+    "secs_gt": 0.8495
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.5574,
+    "secs_gt": 0.684
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7714,
+    "secs_gt": 0.837
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6223,
+    "secs_gt": 0.6952
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7409,
+    "secs_gt": 0.7714
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6177,
+    "secs_gt": 0.705
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江淑义肛肠科医生在诊室侵犯女患者被拘留。",
+    "errors": 2,
+    "n_chars": 19,
+    "secs_prompt": 0.769,
+    "secs_gt": 0.8242
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全塞之都的目光更加长远",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.733,
+    "secs_gt": 0.7655
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在门诊诊室侵犯女患者",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7218,
+    "secs_gt": 0.8
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北站",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.7111,
+    "secs_gt": 0.7817
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8078,
+    "secs_gt": 0.8278
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳路易芬妮减肥美容会馆",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.852,
+    "secs_gt": 0.7599
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "据假装饰即刻了解",
+    "errors": 3,
+    "n_chars": 8,
+    "secs_prompt": 0.7645,
+    "secs_gt": 0.7979
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大搏击强国的竞敌的对决中",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8327,
+    "secs_gt": 0.8963
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出再提高市场流动性时,",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8189,
+    "secs_gt": 0.9205
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些膳食质量称师不齐",
+    "errors": 4,
+    "n_chars": 10,
+    "secs_prompt": 0.7713,
+    "secs_gt": 0.7964
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.6851,
+    "secs_gt": 0.7407
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.6769,
+    "secs_gt": 0.8182
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说,很享受目前的状态。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7923,
+    "secs_gt": 0.7533
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这样一度平淡的通州楼市再度火热起来",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.7847,
+    "secs_gt": 0.891
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6163,
+    "secs_gt": 0.6611
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校,两副校长被免职,因子女报考他校。",
+    "errors": 0,
+    "n_chars": 21,
+    "secs_prompt": 0.861,
+    "secs_gt": 0.843
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7902,
+    "secs_gt": 0.8775
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称求于渠道向本报证实",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8417,
+    "secs_gt": 0.9099
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7584,
+    "secs_gt": 0.8622
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7875,
+    "secs_gt": 0.7464
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7879,
+    "secs_gt": 0.8677
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.792,
+    "secs_gt": 0.8018
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7954,
+    "secs_gt": 0.8075
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7495,
+    "secs_gt": 0.8436
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你们",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.8008,
+    "secs_gt": 0.8012
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛制度组委会的强大显而易见",
+    "errors": 3,
+    "n_chars": 14,
+    "secs_prompt": 0.8059,
+    "secs_gt": 0.7959
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7559,
+    "secs_gt": 0.8396
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8161,
+    "secs_gt": 0.8325
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7471,
+    "secs_gt": 0.7439
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.801,
+    "secs_gt": 0.7435
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6302,
+    "secs_gt": 0.7028
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误引起行政诉讼",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8059,
+    "secs_gt": 0.7911
+   }
+  ]
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1629,
+   "secs_prompt": 0.772
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.069,
+   "secs_prompt": 0.6947,
+   "secs_gt": 0.7007
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.6983,
+    "secs_gt": 0.7183
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水一人逆王小伙伴将其物品扔掉隐瞒",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.827,
+    "secs_gt": 0.7371
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映三公消费",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8251,
+    "secs_gt": 0.72
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌晒菜单把宝宝养大的娱乐频道",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.733,
+    "secs_gt": 0.7612
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "金华时报记者魏张宁昨日下午两年左右",
+    "errors": 3,
+    "n_chars": 17,
+    "secs_prompt": 0.7542,
+    "secs_gt": 0.7463
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7043,
+    "secs_gt": 0.6732
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6049,
+    "secs_gt": 0.6053
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.81,
+    "secs_gt": 0.7426
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6891,
+    "secs_gt": 0.7042
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "和我情真",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.4765,
+    "secs_gt": 0.4253
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被延七次一楼居民怒告楼上六家赔钱",
+    "errors": 1,
+    "n_chars": 18,
+    "secs_prompt": 0.7817,
+    "secs_gt": 0.7948
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7346,
+    "secs_gt": 0.7775
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7264,
+    "secs_gt": 0.6986
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度大20",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.5374,
+    "secs_gt": 0.7068
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7554,
+    "secs_gt": 0.8325
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.667,
+    "secs_gt": 0.6592
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开辟双11购房专区",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6643,
+    "secs_gt": 0.6632
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8056,
+    "secs_gt": 0.8023
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.5565,
+    "secs_gt": 0.5766
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8011,
+    "secs_gt": 0.8348
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅,北京万经店",
+    "errors": 3,
+    "n_chars": 11,
+    "secs_prompt": 0.7054,
+    "secs_gt": 0.6328
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.728,
+    "secs_gt": 0.7005
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4357,
+    "secs_gt": 0.5058
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7835,
+    "secs_gt": 0.7597
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7793,
+    "secs_gt": 0.8198
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得啊",
+    "errors": 1,
+    "n_chars": 6,
+    "secs_prompt": 0.4943,
+    "secs_gt": 0.6183
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7811,
+    "secs_gt": 0.7242
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7294,
+    "secs_gt": 0.7525
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.583,
+    "secs_gt": 0.4814
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8438,
+    "secs_gt": 0.843
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方面了解之用",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.7734,
+    "secs_gt": 0.763
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科塔瓦合作卖房",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.6488,
+    "secs_gt": 0.6826
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公经费方面会比较多",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7853,
+    "secs_gt": 0.8085
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8473,
+    "secs_gt": 0.8203
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6819,
+    "secs_gt": 0.7068
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7458,
+    "secs_gt": 0.715
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌 陌生人",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.5929,
+    "secs_gt": 0.5978
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.5509,
+    "secs_gt": 0.551
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻的告诉你",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6371,
+    "secs_gt": 0.6871
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双十一和双十二来了",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.5331,
+    "secs_gt": 0.7342
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学据科幻还有多远",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7306,
+    "secs_gt": 0.6633
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6823,
+    "secs_gt": 0.8343
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.6308,
+    "secs_gt": 0.5965
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7617,
+    "secs_gt": 0.769
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6746,
+    "secs_gt": 0.62
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8042,
+    "secs_gt": 0.8742
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6604,
+    "secs_gt": 0.6638
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6872,
+    "secs_gt": 0.6416
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀割",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.5904,
+    "secs_gt": 0.5807
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.702,
+    "secs_gt": 0.7071
+   }
+  ]
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1553,
+   "secs_prompt": 0.8204
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1422,
+   "secs_prompt": 0.8027
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0956,
+   "secs_prompt": 0.7286,
+   "secs_gt": 0.7399
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置实感摄像头的平板也将在2015年上市",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8189,
+    "secs_gt": 0.862
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8307,
+    "secs_gt": 0.8457
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一部九层腰塔",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.7054,
+    "secs_gt": 0.7491
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在群雄割据的搏击市场站稳脚跟",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.758,
+    "secs_gt": 0.8246
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来听听",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.5512,
+    "secs_gt": 0.5435
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "正圆的歌",
+    "errors": 3,
+    "n_chars": 5,
+    "secs_prompt": 0.62,
+    "secs_gt": 0.5254
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "密因涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7841,
+    "secs_gt": 0.7773
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.433,
+    "secs_gt": 0.4302
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "樱花",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.5317,
+    "secs_gt": 0.5153
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.1",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.7295,
+    "secs_gt": 0.6745
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.6399,
+    "secs_gt": 0.7496
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个全赛大联盟以自己独特的本质吸引了众多赛事。",
+    "errors": 1,
+    "n_chars": 22,
+    "secs_prompt": 0.7819,
+    "secs_gt": 0.7815
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地四城市开始",
+    "errors": 4,
+    "n_chars": 17,
+    "secs_prompt": 0.8132,
+    "secs_gt": 0.8384
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6817,
+    "secs_gt": 0.6201
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7598,
+    "secs_gt": 0.7899
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6423,
+    "secs_gt": 0.5744
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7308,
+    "secs_gt": 0.7415
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7165,
+    "secs_gt": 0.7163
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "江苏一肛肠科医生在诊室侵犯女患者被拘留",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7867,
+    "secs_gt": 0.7638
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而全赛之都的目光更加长远",
+    "errors": 1,
+    "n_chars": 12,
+    "secs_prompt": 0.8011,
+    "secs_gt": 0.7215
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在门诊诊示侵犯女患者",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.6828,
+    "secs_gt": 0.7375
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214路红桥北站",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.6637,
+    "secs_gt": 0.6772
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7453,
+    "secs_gt": 0.8091
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "魅力多纳,路易分你,减肥美容会馆。",
+    "errors": 5,
+    "n_chars": 14,
+    "secs_prompt": 0.7726,
+    "secs_gt": 0.763
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "据甲装饰即刻了解",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.7544,
+    "secs_gt": 0.7756
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国和俄拉两大搏击强国的竞敌的对决中",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.8305,
+    "secs_gt": 0.8987
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提出在提高市场流动性时",
+    "errors": 0,
+    "n_chars": 19,
+    "secs_prompt": 0.7859,
+    "secs_gt": 0.8669
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "這些賽事質量參差不齊",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5779,
+    "secs_gt": 0.686
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.7499,
+    "secs_gt": 0.7334
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7716,
+    "secs_gt": 0.7999
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说,很享受目前的状态。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7552,
+    "secs_gt": 0.7055
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这让一度平淡的通州楼市再度火热起来",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7349,
+    "secs_gt": 0.83
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6906,
+    "secs_gt": 0.6074
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏义民办学校两副校长被免职,因子女报考他校。",
+    "errors": 1,
+    "n_chars": 21,
+    "secs_prompt": 0.832,
+    "secs_gt": 0.8302
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "亚豪地产提供的新房数据显示",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7022,
+    "secs_gt": 0.7587
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称权威渠道向本报证实",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8181,
+    "secs_gt": 0.8709
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7579,
+    "secs_gt": 0.7939
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7488,
+    "secs_gt": 0.6864
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7902,
+    "secs_gt": 0.8495
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7597,
+    "secs_gt": 0.8019
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7688,
+    "secs_gt": 0.7212
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在智能硬件领域的合作外",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8122,
+    "secs_gt": 0.7813
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你妈",
+    "errors": 1,
+    "n_chars": 11,
+    "secs_prompt": 0.7831,
+    "secs_gt": 0.7831
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "全赛之都组委会的强大显而易见",
+    "errors": 1,
+    "n_chars": 14,
+    "secs_prompt": 0.756,
+    "secs_gt": 0.7367
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.6833,
+    "secs_gt": 0.7725
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8154,
+    "secs_gt": 0.8451
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最愛的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.627,
+    "secs_gt": 0.6154
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7384,
+    "secs_gt": 0.7786
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.6273,
+    "secs_gt": 0.6845
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政诉讼。",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.78,
+    "secs_gt": 0.7521
+   }
+  ]
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-hard30.jsonl": {
+  "summary": {
+   "n": 30,
+   "cer_whisper_raw": 0.1228,
+   "secs_prompt": 0.7701
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0706,
+   "secs_prompt": 0.663,
+   "secs_gt": 0.646
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.5735,
+    "secs_gt": 0.5398
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水毅然溺亡,小伙伴将其物品扔掉隐瞒。",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.8115,
+    "secs_gt": 0.702
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报,这些数字并不能真实反映三公消费",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.708,
+    "secs_gt": 0.6609
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌晒菜单,把宝宝养大,大娱乐频道",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7284,
+    "secs_gt": 0.7596
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "京华时报记者魏章宁昨日下午2点左右",
+    "errors": 3,
+    "n_chars": 17,
+    "secs_prompt": 0.7475,
+    "secs_gt": 0.6327
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6202,
+    "secs_gt": 0.6258
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.5527,
+    "secs_gt": 0.516
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7953,
+    "secs_gt": 0.6811
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6798,
+    "secs_gt": 0.6692
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "华我情真",
+    "errors": 1,
+    "n_chars": 4,
+    "secs_prompt": 0.483,
+    "secs_gt": 0.4498
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被淹,七次一楼居民,怒告楼上六家赔钱。",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8235,
+    "secs_gt": 0.8192
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6472,
+    "secs_gt": 0.7257
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.702,
+    "secs_gt": 0.6445
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.4948,
+    "secs_gt": 0.6912
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7526,
+    "secs_gt": 0.7652
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6826,
+    "secs_gt": 0.6256
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开聘双11购房专区",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6979,
+    "secs_gt": 0.6804
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8241,
+    "secs_gt": 0.7278
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.3895,
+    "secs_gt": 0.4457
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.7873,
+    "secs_gt": 0.8316
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅北京旺京店",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6651,
+    "secs_gt": 0.6094
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "干净开启空调温度到20",
+    "errors": 5,
+    "n_chars": 12,
+    "secs_prompt": 0.8203,
+    "secs_gt": 0.764
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.4249,
+    "secs_gt": 0.4821
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.801,
+    "secs_gt": 0.658
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7519,
+    "secs_gt": 0.7423
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.5592,
+    "secs_gt": 0.4984
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.6964,
+    "secs_gt": 0.6681
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7713,
+    "secs_gt": 0.8129
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5234,
+    "secs_gt": 0.493
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "皇孤区人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 1,
+    "n_chars": 23,
+    "secs_prompt": 0.8072,
+    "secs_gt": 0.8238
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "一文仅供方便了解之用",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.7163,
+    "secs_gt": 0.7275
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖房",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5673,
+    "secs_gt": 0.6152
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "群力部门在转嫁三公经费方面会比较多",
+    "errors": 1,
+    "n_chars": 17,
+    "secs_prompt": 0.8328,
+    "secs_gt": 0.7857
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8029,
+    "secs_gt": 0.7574
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.5647,
+    "secs_gt": 0.6332
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7357,
+    "secs_gt": 0.7039
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌《陌生人》",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.5722,
+    "secs_gt": 0.6434
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4051,
+    "secs_gt": 0.3975
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌,轻轻地告诉你。",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.6552,
+    "secs_gt": 0.5038
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双11和双12来了",
+    "errors": 4,
+    "n_chars": 9,
+    "secs_prompt": 0.3659,
+    "secs_gt": 0.5988
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学具科幻还有多元",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7438,
+    "secs_gt": 0.6476
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.6304,
+    "secs_gt": 0.7408
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.5606,
+    "secs_gt": 0.4893
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7023,
+    "secs_gt": 0.7459
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.5999,
+    "secs_gt": 0.5379
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8278,
+    "secs_gt": 0.865
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌 让我欢喜 让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.6469,
+    "secs_gt": 0.59
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌,滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.6339,
+    "secs_gt": 0.5093
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀割",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.6011,
+    "secs_gt": 0.4465
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6645,
+    "secs_gt": 0.6179
+   }
+  ]
+ },
+ "MODEL_real-recording_DATASET_ssb0149-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.1466,
+   "secs_prompt": 0.7561
+  },
+  "rows": [
+   {
+    "id": "SSB01490424",
+    "whisper_large_v3": "配置实感摄像头的平板也将在2015年上市。",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8511
+   },
+   {
+    "id": "SSB01490426",
+    "whisper_large_v3": "还需要具备配置实感技术的电脑或平板",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.8537
+   },
+   {
+    "id": "SSB01490427",
+    "whisper_large_v3": "只带来了一部九层腰塔",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.664
+   },
+   {
+    "id": "SSB01490428",
+    "whisper_large_v3": "但短短半年就在纯熟割据的搏击式站稳脚跟",
+    "errors": 4,
+    "n_chars": 20,
+    "secs_prompt": 0.8392
+   },
+   {
+    "id": "SSB01490429",
+    "whisper_large_v3": "放首歌来倾听",
+    "errors": 1,
+    "n_chars": 6,
+    "secs_prompt": 0.6782
+   },
+   {
+    "id": "SSB01490430",
+    "whisper_large_v3": "郑元的歌",
+    "errors": 2,
+    "n_chars": 5,
+    "secs_prompt": 0.6998
+   },
+   {
+    "id": "SSB01490431",
+    "whisper_large_v3": "密疑涉嫌以其他危险方法危害公共安全犯罪",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.7789
+   },
+   {
+    "id": "SSB01490432",
+    "whisper_large_v3": "不怕 不怕",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.3474
+   },
+   {
+    "id": "SSB01490433",
+    "whisper_large_v3": "樱花",
+    "errors": 0,
+    "n_chars": 2,
+    "secs_prompt": 0.4383
+   },
+   {
+    "id": "SSB01490434",
+    "whisper_large_v3": "98.11",
+    "errors": 6,
+    "n_chars": 6,
+    "secs_prompt": 0.6869
+   },
+   {
+    "id": "SSB01490435",
+    "whisper_large_v3": "这并不意味着游侠能走这条路",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7312
+   },
+   {
+    "id": "SSB01490436",
+    "whisper_large_v3": "这个船赛大联盟以自己图的本质吸引了众多赛事",
+    "errors": 3,
+    "n_chars": 22,
+    "secs_prompt": 0.7983
+   },
+   {
+    "id": "SSB01490437",
+    "whisper_large_v3": "该业务于2009年从内地四城市开始",
+    "errors": 4,
+    "n_chars": 17,
+    "secs_prompt": 0.8429
+   },
+   {
+    "id": "SSB01490438",
+    "whisper_large_v3": "刘德华的冰雨",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6154
+   },
+   {
+    "id": "SSB01490439",
+    "whisper_large_v3": "让英特尔的整体收入能够相对稳定",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.8557
+   },
+   {
+    "id": "SSB01490441",
+    "whisper_large_v3": "打开农林卫视",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.6249
+   },
+   {
+    "id": "SSB01490442",
+    "whisper_large_v3": "来一首在树上唱歌",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.7509
+   },
+   {
+    "id": "SSB01490443",
+    "whisper_large_v3": "90.9",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.7301
+   },
+   {
+    "id": "SSB01490444",
+    "whisper_large_v3": "姜树易肝肠喝医生在诊室侵犯女患者被拘留",
+    "errors": 5,
+    "n_chars": 19,
+    "secs_prompt": 0.8021
+   },
+   {
+    "id": "SSB01490445",
+    "whisper_large_v3": "而船塞之都的目光更加长远",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.715
+   },
+   {
+    "id": "SSB01490446",
+    "whisper_large_v3": "在门诊试侵犯女患者",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.7641
+   },
+   {
+    "id": "SSB01490447",
+    "whisper_large_v3": "214鹿鸿桥北站",
+    "errors": 5,
+    "n_chars": 8,
+    "secs_prompt": 0.7539
+   },
+   {
+    "id": "SSB01490449",
+    "whisper_large_v3": "但是这个市长竞争非常激烈",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8353
+   },
+   {
+    "id": "SSB01490450",
+    "whisper_large_v3": "梅利多纳路易分离减肥美容会馆",
+    "errors": 5,
+    "n_chars": 14,
+    "secs_prompt": 0.7425
+   },
+   {
+    "id": "SSB01490451",
+    "whisper_large_v3": "据甲装饰即刻了解",
+    "errors": 4,
+    "n_chars": 8,
+    "secs_prompt": 0.8355
+   },
+   {
+    "id": "SSB01490452",
+    "whisper_large_v3": "分别在同来自德国荷兰两大博弈强国的竞体的对决中",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.8365
+   },
+   {
+    "id": "SSB01490453",
+    "whisper_large_v3": "当彭博新闻社记者提租在提高市场流动性时",
+    "errors": 1,
+    "n_chars": 19,
+    "secs_prompt": 0.8313
+   },
+   {
+    "id": "SSB01490454",
+    "whisper_large_v3": "这些赛事质量称之不齐",
+    "errors": 2,
+    "n_chars": 10,
+    "secs_prompt": 0.781
+   },
+   {
+    "id": "SSB01490455",
+    "whisper_large_v3": "92.344",
+    "errors": 7,
+    "n_chars": 7,
+    "secs_prompt": 0.7627
+   },
+   {
+    "id": "SSB01490456",
+    "whisper_large_v3": "可能会对市场形成一个新的拉动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7816
+   },
+   {
+    "id": "SSB01490457",
+    "whisper_large_v3": "赵又廷说很享受目前的状态",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.6723
+   },
+   {
+    "id": "SSB01490458",
+    "whisper_large_v3": "但这样一度平淡的通周螺丝再度火热起来",
+    "errors": 4,
+    "n_chars": 18,
+    "secs_prompt": 0.8257
+   },
+   {
+    "id": "SSB01490459",
+    "whisper_large_v3": "公用电话",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6266
+   },
+   {
+    "id": "SSB01490460",
+    "whisper_large_v3": "江苏一民办学校两副校长被免职因子女报考大校。",
+    "errors": 1,
+    "n_chars": 21,
+    "secs_prompt": 0.8245
+   },
+   {
+    "id": "SSB01490461",
+    "whisper_large_v3": "央行地产提供的新房数据显示",
+    "errors": 2,
+    "n_chars": 13,
+    "secs_prompt": 0.7912
+   },
+   {
+    "id": "SSB01490462",
+    "whisper_large_v3": "香港一家媒体报道称传媒渠道向本报证实",
+    "errors": 2,
+    "n_chars": 18,
+    "secs_prompt": 0.8547
+   },
+   {
+    "id": "SSB01490463",
+    "whisper_large_v3": "在鼓励金融业务多元化的同时",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.8462
+   },
+   {
+    "id": "SSB01490464",
+    "whisper_large_v3": "让上午精神发扬光大",
+    "errors": 2,
+    "n_chars": 9,
+    "secs_prompt": 0.7322
+   },
+   {
+    "id": "SSB01490465",
+    "whisper_large_v3": "通常认为是那种短期的投机性的资本流动",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.8279
+   },
+   {
+    "id": "SSB01490466",
+    "whisper_large_v3": "明星竟穿珍稀皮草参加慈善活动",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.7414
+   },
+   {
+    "id": "SSB01490467",
+    "whisper_large_v3": "将会在各大在线商城有售",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7747
+   },
+   {
+    "id": "SSB01490468",
+    "whisper_large_v3": "除了在技能硬件领域的合作外",
+    "errors": 1,
+    "n_chars": 13,
+    "secs_prompt": 0.8026
+   },
+   {
+    "id": "SSB01490469",
+    "whisper_large_v3": "给我点一首张宇的给你们",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7961
+   },
+   {
+    "id": "SSB01490470",
+    "whisper_large_v3": "传晒支督组委会的强大显而易见",
+    "errors": 4,
+    "n_chars": 14,
+    "secs_prompt": 0.787
+   },
+   {
+    "id": "SSB01490471",
+    "whisper_large_v3": "掀起了现场高分贝的欢呼巨浪",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7996
+   },
+   {
+    "id": "SSB01490472",
+    "whisper_large_v3": "在去年百货业普遍困难的情况下",
+    "errors": 0,
+    "n_chars": 14,
+    "secs_prompt": 0.8476
+   },
+   {
+    "id": "SSB01490473",
+    "whisper_large_v3": "一生最爱的人",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.7175
+   },
+   {
+    "id": "SSB01490474",
+    "whisper_large_v3": "只有有了一个基本的生态法则",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7278
+   },
+   {
+    "id": "SSB01490475",
+    "whisper_large_v3": "90.5",
+    "errors": 4,
+    "n_chars": 4,
+    "secs_prompt": 0.8042
+   },
+   {
+    "id": "SSB01490476",
+    "whisper_large_v3": "避免登记错误,引起行政输涉。",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7751
+   }
+  ]
+ },
+ "MODEL_real-recording_DATASET_ssb0609-test50.jsonl": {
+  "summary": {
+   "n": 50,
+   "cer_whisper_raw": 0.0598,
+   "secs_prompt": 0.693
+  },
+  "rows": [
+   {
+    "id": "SSB06090428",
+    "whisper_large_v3": "给我开启空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7221
+   },
+   {
+    "id": "SSB06090429",
+    "whisper_large_v3": "五男孩去玩水一人女王小伙伴将其物品扔掉隐瞒",
+    "errors": 4,
+    "n_chars": 23,
+    "secs_prompt": 0.7094
+   },
+   {
+    "id": "SSB06090430",
+    "whisper_large_v3": "新京报这些数字并不能真实反映三公消费",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7442
+   },
+   {
+    "id": "SSB06090431",
+    "whisper_large_v3": "昆凌帅菜单把宝宝养大大娱乐频道",
+    "errors": 1,
+    "n_chars": 15,
+    "secs_prompt": 0.7381
+   },
+   {
+    "id": "SSB06090432",
+    "whisper_large_v3": "京华时报记者魏张宁昨日下午2点左右",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.7274
+   },
+   {
+    "id": "SSB06090433",
+    "whisper_large_v3": "因为此前公布的一些数据",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7343
+   },
+   {
+    "id": "SSB06090434",
+    "whisper_large_v3": "帮我打开空调温度到24",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.6082
+   },
+   {
+    "id": "SSB06090435",
+    "whisper_large_v3": "在展馆内展示了大量的工业用途机器人",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7255
+   },
+   {
+    "id": "SSB06090436",
+    "whisper_large_v3": "那么你既有的竞争优势",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7348
+   },
+   {
+    "id": "SSB06090437",
+    "whisper_large_v3": "还我情真",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.6414
+   },
+   {
+    "id": "SSB06090438",
+    "whisper_large_v3": "五年被淹七次一楼居民怒告楼上六家赔钱",
+    "errors": 0,
+    "n_chars": 18,
+    "secs_prompt": 0.7918
+   },
+   {
+    "id": "SSB06090439",
+    "whisper_large_v3": "在之前发布的第一张剧照中",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.8024
+   },
+   {
+    "id": "SSB06090440",
+    "whisper_large_v3": "北京的冰球比赛曾经非常火爆",
+    "errors": 0,
+    "n_chars": 13,
+    "secs_prompt": 0.7379
+   },
+   {
+    "id": "SSB06090441",
+    "whisper_large_v3": "帮我调到空调温度到20",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6921
+   },
+   {
+    "id": "SSB06090442",
+    "whisper_large_v3": "比如乒乓球机器人可以发出各种角度刁钻的球",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7567
+   },
+   {
+    "id": "SSB06090443",
+    "whisper_large_v3": "被称为房地产行业的互联网",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7246
+   },
+   {
+    "id": "SSB06090444",
+    "whisper_large_v3": "在天猫开辟双11购房专区",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7303
+   },
+   {
+    "id": "SSB06090445",
+    "whisper_large_v3": "他们项目锁定的主要客户群就是有海外置业需求的华人",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.762
+   },
+   {
+    "id": "SSB06090446",
+    "whisper_large_v3": "而非为了道歉",
+    "errors": 2,
+    "n_chars": 6,
+    "secs_prompt": 0.6162
+   },
+   {
+    "id": "SSB06090447",
+    "whisper_large_v3": "一名内地男子4月3日涉嫌企图闯入李嘉诚的豪宅",
+    "errors": 2,
+    "n_chars": 22,
+    "secs_prompt": 0.8059
+   },
+   {
+    "id": "SSB06090448",
+    "whisper_large_v3": "海底捞火锅北京望京殿",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.6909
+   },
+   {
+    "id": "SSB06090449",
+    "whisper_large_v3": "赶紧开启空调温度到26",
+    "errors": 3,
+    "n_chars": 12,
+    "secs_prompt": 0.7551
+   },
+   {
+    "id": "SSB06090450",
+    "whisper_large_v3": "奥特莱斯",
+    "errors": 0,
+    "n_chars": 4,
+    "secs_prompt": 0.5268
+   },
+   {
+    "id": "SSB06090451",
+    "whisper_large_v3": "有时候比全国的数字要大出一两万亿",
+    "errors": 0,
+    "n_chars": 16,
+    "secs_prompt": 0.7373
+   },
+   {
+    "id": "SSB06090452",
+    "whisper_large_v3": "已经有近十个部门公布了",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.72
+   },
+   {
+    "id": "SSB06090453",
+    "whisper_large_v3": "放一首歌记得",
+    "errors": 0,
+    "n_chars": 6,
+    "secs_prompt": 0.5069
+   },
+   {
+    "id": "SSB06090454",
+    "whisper_large_v3": "也希望能够早日实现举办世界杯的愿望",
+    "errors": 0,
+    "n_chars": 17,
+    "secs_prompt": 0.7145
+   },
+   {
+    "id": "SSB06090455",
+    "whisper_large_v3": "而最近展区面积又扩大了近10%",
+    "errors": 4,
+    "n_chars": 16,
+    "secs_prompt": 0.7577
+   },
+   {
+    "id": "SSB06090456",
+    "whisper_large_v3": "三公数字更加清晰易懂",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6006
+   },
+   {
+    "id": "SSB06090457",
+    "whisper_large_v3": "黄沽区人民法院公布了这起民事纠纷案件的判决结果",
+    "errors": 2,
+    "n_chars": 23,
+    "secs_prompt": 0.8327
+   },
+   {
+    "id": "SSB06090458",
+    "whisper_large_v3": "译文仅供方便了解之用",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7532
+   },
+   {
+    "id": "SSB06090459",
+    "whisper_large_v3": "后有万科淘宝合作卖房",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.6523
+   },
+   {
+    "id": "SSB06090460",
+    "whisper_large_v3": "权力部门在转嫁三公斤位方面会比较多",
+    "errors": 2,
+    "n_chars": 17,
+    "secs_prompt": 0.8381
+   },
+   {
+    "id": "SSB06090461",
+    "whisper_large_v3": "卫生行政主管部门要进一步强化食品安全标准公开",
+    "errors": 0,
+    "n_chars": 22,
+    "secs_prompt": 0.8355
+   },
+   {
+    "id": "SSB06090462",
+    "whisper_large_v3": "一楼居民家中漏水受损",
+    "errors": 0,
+    "n_chars": 10,
+    "secs_prompt": 0.7665
+   },
+   {
+    "id": "SSB06090463",
+    "whisper_large_v3": "现场提供同声传译服务英语普通话",
+    "errors": 0,
+    "n_chars": 15,
+    "secs_prompt": 0.7041
+   },
+   {
+    "id": "SSB06090464",
+    "whisper_large_v3": "放一首歌《陌生人》",
+    "errors": 0,
+    "n_chars": 7,
+    "secs_prompt": 0.4388
+   },
+   {
+    "id": "SSB06090465",
+    "whisper_large_v3": "听往事随风",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.5254
+   },
+   {
+    "id": "SSB06090466",
+    "whisper_large_v3": "放一首歌轻轻地告诉你",
+    "errors": 1,
+    "n_chars": 10,
+    "secs_prompt": 0.5602
+   },
+   {
+    "id": "SSB06090467",
+    "whisper_large_v3": "双十一和双十二来了",
+    "errors": 0,
+    "n_chars": 9,
+    "secs_prompt": 0.5014
+   },
+   {
+    "id": "SSB06090468",
+    "whisper_large_v3": "现代医学具科幻还有多元",
+    "errors": 2,
+    "n_chars": 11,
+    "secs_prompt": 0.7586
+   },
+   {
+    "id": "SSB06090469",
+    "whisper_large_v3": "请你打开空调温度到17度",
+    "errors": 2,
+    "n_chars": 12,
+    "secs_prompt": 0.7283
+   },
+   {
+    "id": "SSB06090470",
+    "whisper_large_v3": "三里屯酒吧一条街",
+    "errors": 1,
+    "n_chars": 9,
+    "secs_prompt": 0.5836
+   },
+   {
+    "id": "SSB06090471",
+    "whisper_large_v3": "今年北京、四川、河南等省市率先公布了三公经费",
+    "errors": 0,
+    "n_chars": 20,
+    "secs_prompt": 0.7468
+   },
+   {
+    "id": "SSB06090472",
+    "whisper_large_v3": "三公经费公开需要制度化",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.7387
+   },
+   {
+    "id": "SSB06090473",
+    "whisper_large_v3": "判处周新宝等五名村干部两年半至三年不等的有期徒刑",
+    "errors": 0,
+    "n_chars": 24,
+    "secs_prompt": 0.8666
+   },
+   {
+    "id": "SSB06090474",
+    "whisper_large_v3": "放一首歌 让我欢喜让我忧",
+    "errors": 0,
+    "n_chars": 11,
+    "secs_prompt": 0.5954
+   },
+   {
+    "id": "SSB06090475",
+    "whisper_large_v3": "放一首歌滚滚红尘",
+    "errors": 0,
+    "n_chars": 8,
+    "secs_prompt": 0.4858
+   },
+   {
+    "id": "SSB06090476",
+    "whisper_large_v3": "听心如刀割",
+    "errors": 0,
+    "n_chars": 5,
+    "secs_prompt": 0.4329
+   },
+   {
+    "id": "SSB06090477",
+    "whisper_large_v3": "用户还可以设置狗狗的年龄",
+    "errors": 0,
+    "n_chars": 12,
+    "secs_prompt": 0.7915
+   }
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+  "commit": "6d51ffc",
+  "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+  "hyperparams": {
+    "version": "v2",
+    "seed": 1234,
+    "fp16": true,
+    "s2_epochs": 8,
+    "s2_batch_size": 8,
+    "s1_epochs": 15,
+    "s1_batch_size": 8
+  },
+  "train": {
+    "1a_get_text": {
+      "elapsed_sec": 24.79,
+      "peak_vram_mib": 1827
+    },
+    "1b_get_hubert": {
+      "elapsed_sec": 42.19,
+      "peak_vram_mib": 793
+    },
+    "1c_get_semantic": {
+      "elapsed_sec": 10.37,
+      "peak_vram_mib": 271
+    },
+    "s2_train": {
+      "elapsed_sec": 171.16,
+      "peak_vram_mib": 5999
+    },
+    "s1_train": {
+      "elapsed_sec": 87.46,
+      "peak_vram_mib": 5799
+    }
+  },
+  "eval_zero_shot": {
+    "s1": "GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s1bert25hz-5kh-longer-epoch=12-step=369668.ckpt",
+    "s2": "GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s2G2333k.pth",
+    "avg_rtf": 0.648,
+    "steady_rtf": 0.343,
+    "avg_cer_paraformer": 0.0,
+    "samples": [
+      {
+        "idx": 1,
+        "text": "今天天气不错，我们准备在实验室完成语音合成模型的微调测试。",
+        "hyp_paraformer": "今 天 天 气 不 错 我 们 准 备 在 实 验 室 完 成 语 音 合 成 模 型 的 微 调 测 试",
+        "dur_sec": 11.16,
+        "infer_sec": 14.03,
+        "rtf": 1.257,
+        "cer_paraformer": 0.0
+      },
+      {
+        "idx": 2,
+        "text": "基于少样本学习的个性化语音合成技术能够用极少数据克隆目标音色。",
+        "hyp_paraformer": "基 于 少 样 本 学 习 的 个 性 化 语 音 合 成 技 术 能 够 用 极 少 数 据 克 隆 目 标 音 色",
+        "dur_sec": 9.62,
+        "infer_sec": 3.11,
+        "rtf": 0.323,
+        "cer_paraformer": 0.0
+      },
+      {
+        "idx": 3,
+        "text": "请在保持自然语速的前提下，清晰准确地朗读这段中文测试文本。",
+        "hyp_paraformer": "请 在 保 持 自 然 语 速 的 前 提 下 清 晰 准 确 地 朗 读 这 段 中 文 测 试 文 本",
+        "dur_sec": 10.64,
+        "infer_sec": 3.86,
+        "rtf": 0.363,
+        "cer_paraformer": 0.0
+      }
+    ]
+  },
+  "eval_finetuned": {
+    "s1": "GPT_weights_v2/aishell3_SSB0005_v2_default-e15.ckpt",
+    "s2": "SoVITS_weights_v2/aishell3_SSB0005_v2_default_e8_s128.pth",
+    "avg_rtf": 0.384,
+    "steady_rtf": 0.349,
+    "avg_cer_paraformer": 0.0,
+    "samples": [
+      {
+        "idx": 1,
+        "text": "今天天气不错，我们准备在实验室完成语音合成模型的微调测试。",
+        "hyp_paraformer": "今 天 天 气 不 错 我 们 准 备 在 实 验 室 完 成 语 音 合 成 模 型 的 微 调 测 试",
+        "dur_sec": 9.12,
+        "infer_sec": 4.12,
+        "rtf": 0.452,
+        "cer_paraformer": 0.0
+      },
+      {
+        "idx": 2,
+        "text": "基于少样本学习的个性化语音合成技术能够用极少数据克隆目标音色。",
+        "hyp_paraformer": "基 于 少 样 本 学 习 的 个 性 化 语 音 合 成 技 术 能 够 用 极 少 数 据 克 隆 目 标 音 色",
+        "dur_sec": 9.02,
+        "infer_sec": 3.16,
+        "rtf": 0.351,
+        "cer_paraformer": 0.0
+      },
+      {
+        "idx": 3,
+        "text": "请在保持自然语速的前提下，清晰准确地朗读这段中文测试文本。",
+        "hyp_paraformer": "请 在 保 持 自 然 语 速 的 前 提 下 清 晰 准 确 地 朗 读 这 段 中 文 测 试 文 本",
+        "dur_sec": 9.08,
+        "infer_sec": 3.16,
+        "rtf": 0.348,
+        "cer_paraformer": 0.0
+      }
+    ]
+  }
+}

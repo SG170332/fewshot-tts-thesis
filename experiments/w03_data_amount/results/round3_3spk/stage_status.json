@@ -1,0 +1,300 @@
+{
+  "0_gpu": {
+    "ok": true,
+    "sec": 0.0
+  },
+  "1_env": {
+    "ok": true,
+    "sec": 406.6
+  },
+  "2_data": {
+    "ok": true,
+    "sec": 3.6
+  },
+  "3_preprocess_SSB0609": {
+    "ok": true,
+    "sec": 98.0
+  },
+  "4_SSB0609_s1_1min": {
+    "ok": true,
+    "sec": 31.7
+  },
+  "4_SSB0609_s2_1min_to_ep8": {
+    "ok": true,
+    "sec": 238.8
+  },
+  "4_SSB0609_s1_5min": {
+    "ok": true,
+    "sec": 36.8
+  },
+  "4_SSB0609_s2_5min_to_ep8": {
+    "ok": true,
+    "sec": 352.1
+  },
+  "4_SSB0609_s1_30min": {
+    "ok": true,
+    "sec": 84.8
+  },
+  "4_SSB0609_s2_30min_to_ep8": {
+    "ok": true,
+    "sec": 974.8
+  },
+  "3_preprocess_SSB0149": {
+    "ok": true,
+    "sec": 82.7
+  },
+  "4_SSB0149_s1_1min": {
+    "ok": true,
+    "sec": 30.6
+  },
+  "4_SSB0149_s2_1min_to_ep8": {
+    "ok": true,
+    "sec": 247.1
+  },
+  "4_SSB0149_s1_5min": {
+    "ok": true,
+    "sec": 37.8
+  },
+  "4_SSB0149_s2_5min_to_ep8": {
+    "ok": true,
+    "sec": 358.3
+  },
+  "4_SSB0149_s1_30min": {
+    "ok": true,
+    "sec": 81.7
+  },
+  "4_SSB0149_s2_30min_to_ep8": {
+    "ok": true,
+    "sec": 996.2
+  },
+  "5a_items_SSB0609": {
+    "ok": true,
+    "sec": 0.3
+  },
+  "5a_items_SSB0149": {
+    "ok": true,
+    "sec": 0.1
+  },
+  "5d_load_w3b": {
+    "ok": true,
+    "sec": 3.8
+  },
+  "5b_SSB0609_infer_zs": {
+    "ok": true,
+    "sec": 132.7,
+    "parallel": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5e_SSB0609_hard_zs": {
+    "ok": true,
+    "sec": 758.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0609_hard_30min": {
+    "ok": true,
+    "sec": 810.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0609_hard_5min": {
+    "ok": true,
+    "sec": 832.2,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0149_hard_zs": {
+    "ok": true,
+    "sec": 830.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0149_hard_5min": {
+    "ok": true,
+    "sec": 790.2,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0149_hard_30min": {
+    "ok": true,
+    "sec": 812.2,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0005_hard_zs": {
+    "ok": true,
+    "sec": 838.2,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5e_SSB0005_hard_5min": {
+    "ok": true,
+    "sec": 834.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5c_SSB0609_infer_1min_ep2": {
+    "ok": true,
+    "sec": 316.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0609_infer_1min_ep8": {
+    "ok": true,
+    "sec": 318.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0609_infer_5min_ep2": {
+    "ok": true,
+    "sec": 320.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0609_infer_5min_ep8": {
+    "ok": true,
+    "sec": 316.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5e_SSB0005_hard_30min": {
+    "ok": true,
+    "sec": 752.2,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5c_SSB0609_infer_30min_ep2": {
+    "ok": true,
+    "sec": 304.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0609_infer_30min_ep8": {
+    "ok": true,
+    "sec": 296.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5b_SSB0149_infer_zs": {
+    "ok": true,
+    "sec": 282.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_1min_ep2": {
+    "ok": true,
+    "sec": 286.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_1min_ep8": {
+    "ok": true,
+    "sec": 292.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_5min_ep2": {
+    "ok": true,
+    "sec": 298.1,
+    "parallel": 4,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_5min_ep8": {
+    "ok": true,
+    "sec": 250.1,
+    "parallel": 3,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_30min_ep2": {
+    "ok": true,
+    "sec": 242.1,
+    "parallel": 2,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5c_SSB0149_infer_30min_ep8": {
+    "ok": true,
+    "sec": 230.0,
+    "parallel": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_infer_pool": {
+    "ok": true,
+    "sec": 2975.5
+  },
+  "5f_rtf_serial_SSB0609": {
+    "ok": true,
+    "sec": 137.9
+  },
+  "5f_rtf_serial_SSB0149": {
+    "ok": true,
+    "sec": 136.9
+  },
+  "6_eval_env": {
+    "ok": true,
+    "sec": 46.0
+  },
+  "6a_leaderboard_metrics": {
+    "ok": true,
+    "sec": 1082.8
+  },
+  "6b_taskbook": {
+    "ok": false,
+    "sec": 38.8,
+    "error": "RuntimeError: taskbook eval failed (1)"
+  },
+  "6c_paraformer": {
+    "ok": true,
+    "sec": 1195.3
+  },
+  "6d_score": {
+    "ok": true,
+    "sec": 0.5
+  },
+  "total_min": 161.3
+}
