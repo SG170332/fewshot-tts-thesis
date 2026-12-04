@@ -42,5 +42,5 @@
 ## 公开镜像
 
 `main` 每次推送后，`.github/workflows/mirror.yml` 把当前文件快照同步到公开仓库 `SG170332/fewshot-tts-thesis`：
-不带本仓库的提交历史，提交作者统一为 `thesis-bot`；`tools/mirror/sanitize.py` 去掉 Seed-TTS-eval 测试文本与飞书链接。
+不带本仓库的提交历史，提交作者统一为 `mirror`；`tools/mirror/sanitize.py` 去掉 Seed-TTS-eval 测试文本与飞书链接。
 新增的结果文件若含第三方未授权公开的文本，需在 `sanitize.py` 中补充规则。手动触发：Actions → mirror → Run workflow。
