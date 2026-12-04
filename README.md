@@ -16,8 +16,8 @@
 
 | 周 | 内容 | 产出 |
 |---|---|---|
-| 1 | 语音合成基础与 GPT-SoVITS 架构 | [周报](docs/weekly) |
-| 2 | 环境部署，零样本与 5 分钟微调复现 | `experiments/w02_baseline` |
+| 1 | 语音合成基础与 GPT-SoVITS 架构 | [周报](docs/weekly/w01.md) |
+| 2 | 环境部署，零样本与 5 分钟微调复现 | `experiments/w02_baseline`，[周报](docs/weekly/w02.md) |
 | 3 | 评测协议，3 名说话人的数据量对比 | `experiments/w03_data_amount`，[周报](docs/weekly/w03.md) |
 | 4 | 开题报告 | `docs/proposal/` |
 
