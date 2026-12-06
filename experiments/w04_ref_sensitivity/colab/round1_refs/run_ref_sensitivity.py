@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""第四周：参考音频敏感性分析（Colab GPU 端运行，由 run_ref_colab.sh 调用）。
+"""第四周：参考音频敏感性分析（GPU 端运行；Colab 由 run_ref_colab.sh 调用，Kaggle 由 kaggle_wrapper.py 调用）。
 
-问题：第三周每个说话人只用 1 条参考音频（ref_clips.txt 第 1 条），零样本和 LoRA 共用；
-SIM / SECS 又是拿合成结果与这条参考比。结论（尤其“微调增益受零样本克隆质量限制”与
-“微调降低难句稳定性”）可能混入了这条参考的影响。
-做法：不训练，复用第三周的 LoRA 权重（8 epoch），每人 3 条预留参考各跑一遍：
+问题：第三周每个说话人只用 1 条参考音频，零样本与 LoRA 共用；SIM / SECS 又是拿合成结果与这条参考比。
+结论（尤其“微调增益受零样本克隆质量限制”与“微调降低难句稳定性”）可能混入了这条参考的影响。
+做法：不训练，复用第三周的 LoRA 权重（8 epoch）。参考按主流零样本 TTS 评测的做法选取：
+  同一说话人的另一句话、随机抽取、多条取平均。每人 3 条随机参考 r1~r3（规则见 fewshot_tts.data.refs）：
   - 测试集（30 / 50 / 50 句）：零样本、LoRA 1/5/30 分钟；并为每条参考写一份真人录音清单
   - 难例集 hard30（可关）：零样本、LoRA 5/30 分钟
-  - 参考 r1 与第三周相同，可顺带检验第三周结果能否复现
+  - 另用第三周的参考 r0 跑一遍测试集（可关），检验第三周结果能否复现
 评测：Paraformer CER；任务书口径 Whisper large-v3 CER 与 ECAPA SECS；
-     说话人嵌入：WavLM-Large（seed-tts-eval SIM 模型）与 ECAPA，保存全部音频的嵌入，
-     本地据此计算三种相似度：对参考音频、对同句真人录音、对该说话人其他真人录音的平均嵌入（留一）。
+     说话人嵌入：WavLM-Large（Seed-TTS-eval SIM 模型，主指标）、ERes2NetV2（中文 20 万说话人）、ECAPA-TDNN，
+     保存全部音频的嵌入，本地据此计算对参考音频、对同句真人录音、对说话人平均声纹（留一）三种相似度。
+多 GPU：自动识别 GPU 数量，合成任务按显存分配到各卡；评测时转写与嵌入分卡并行。
 固定：GPT-SoVITS commit 6d51ffc，seed=1234，fp16；合成参数与第三周相同。
 产物（/content/outputs）：results_refs.zip（清单、指标、嵌入、日志、全部合成音频）
 """
@@ -132,42 +133,62 @@ $PY -c 'import torch, peft; print("GSV ENV READY", torch.__version__, peft.__ver
 """)
 
 # ====================================================================== 配置
-CFG = {"hard": True, "infer_parallel": 4}
+CFG = {"hard": True, "week3_ref": True, "infer_parallel": 4}
 if os.path.exists("/content/ref_config.json"):
     CFG.update(json.load(open("/content/ref_config.json")))
 SPEAKERS = ["SSB0005", "SSB0609", "SSB0149"]
 SUBSETS = ["1min", "5min", "30min"]
 HARD_SUBSETS = ["5min", "30min"]
-N_REFS = 3
 EP_MAX = 8            # 第三周正式结果用 8 epoch
 TRAIN = {}            # infer_pool 记录预热显存
 S2G_V4 = "GPT_SoVITS/pretrained_models/gsv-v4-pretrained/s2Gv4.pth"
 S1_V3 = "GPT_SoVITS/pretrained_models/s1v3.ckpt"
+SPEAKERLAB_COMMIT = "065629c"
 
 def D(spk): return DATA_ROOT / spk.lower()
+
+def gpus():
+    o = subprocess.check_output(["nvidia-smi", "--query-gpu=index,memory.free,memory.total", "--format=csv,noheader,nounits"], text=True)
+    return [tuple(int(x) for x in l.split(",")) for l in o.strip().splitlines()]
+
+def find_input(name):
+    """/content 下的输入：优先 name 本身（zip 或文件），否则同名去掉 .zip 的已解压目录（Kaggle 数据集会自动解压 zip）。"""
+    p = WORK / name
+    if p.exists(): return p
+    d = WORK / name[:-4] if name.endswith(".zip") else None
+    if d is not None and d.is_dir(): return d
+    raise FileNotFoundError(str(p))
+
+def unpack(src, dst):
+    dst = Path(dst); dst.mkdir(parents=True, exist_ok=True)
+    if src.is_dir():
+        # 已解压的目录可能多包一层同名文件夹
+        inner = [c for c in src.iterdir()]
+        root = inner[0] if len(inner) == 1 and inner[0].is_dir() and inner[0].name == src.name else src
+        shutil.copytree(root, dst, dirs_exist_ok=True)
+    else:
+        with zipfile.ZipFile(src) as zf: zf.extractall(dst)
 
 # ====================================================================== 2. data
 def s2_data():
     for spk in SPEAKERS:
-        z = f"/content/aishell3_{spk}_subsets.zip"
-        if not os.path.exists(z): raise FileNotFoundError(z)
-        d = D(spk); d.mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(z) as zf: zf.extractall(d)
+        d = D(spk); unpack(find_input(f"aishell3_{spk}_subsets.zip"), d)
         lines = []
         for l in (d / "test.list").read_text("utf-8").splitlines():
             if not l.strip(): continue
             p = l.split("|"); p[0] = str(d / p[0]); assert os.path.exists(p[0]), p[0]; lines.append("|".join(p))
         (d / "test_abs.list").write_text("\n".join(lines) + "\n", "utf-8")
-        refs = [l for l in (d / "ref_clips.txt").read_text("utf-8").splitlines() if l.strip()]
-        assert len(refs) >= N_REFS, (spk, refs)
-        print(spk, "test", len(lines), "refs", [r.split("|")[0] for r in refs[:N_REFS]])
-    if CFG["hard"] and not os.path.exists("/content/hard30.txt"): raise FileNotFoundError("/content/hard30.txt")
+        print(spk, "test", len(lines))
+    unpack(find_input("w4_refs_pack.zip"), DATA_ROOT / "refs")
+    for spk in SPEAKERS:
+        refs = refs_of(spk, with_r0=True); assert len(refs) == 4, (spk, refs)
+        print(spk, "refs", [(r["ref"], os.path.basename(r["prompt_abs"])) for r in refs])
+    if CFG["hard"]: find_input("hard30.txt")
 
 # ====================================================================== 3. weights（第三周产物）
 def s3_weights():
-    for z in ["/content/weights_week3b.zip", "/content/weights_week3c.zip"]:
-        if not os.path.exists(z): raise FileNotFoundError(z)
-        with zipfile.ZipFile(z) as zf: zf.extractall(REPO)
+    for z in ["weights_week3b.zip", "weights_week3c.zip"]:
+        unpack(find_input(z), REPO)
     found = {}
     for spk in SPEAKERS:
         for k in SUBSETS:
@@ -176,13 +197,16 @@ def s3_weights():
             found[f"{spk}_{k}"] = [os.path.basename(s1), os.path.basename(s2)]
     (OUT / "weights_used.json").write_text(json.dumps(found, indent=1), "utf-8"); print(json.dumps(found, indent=1))
 
-# ====================================================================== 4. items：每人 3 条参考
-def refs_of(spk):
-    out = []
-    for j, l in enumerate([l for l in (D(spk) / "ref_clips.txt").read_text("utf-8").splitlines() if l.strip()][:N_REFS], 1):
-        fn, txt = l.split("|", 1)
-        pdir = EVAL / "prompts"; pdir.mkdir(exist_ok=True); shutil.copy2(D(spk) / "ref_clips" / fn, pdir / fn)
-        out.append({"ref": f"r{j}", "prompt_abs": str(pdir / fn), "prompt_rel": f"prompts/{fn}", "prompt_text": txt})
+# ====================================================================== 4. items
+def refs_of(spk, with_r0):
+    """r0：第三周所用参考；r1~r3：随机抽取。来自 w4_refs_pack.zip 的 <说话人>/refs.txt。"""
+    rd = DATA_ROOT / "refs" / spk; out = []
+    for l in (rd / "refs.txt").read_text("utf-8").splitlines():
+        if not l.strip(): continue
+        tag, fn, txt = l.split("|", 2)
+        if tag == "r0" and not with_r0: continue
+        pdir = EVAL / "prompts"; pdir.mkdir(exist_ok=True); shutil.copy2(rd / fn, pdir / fn)
+        out.append({"ref": tag, "prompt_abs": str(pdir / fn), "prompt_rel": f"prompts/{fn}", "prompt_text": txt})
     return out
 
 def test_items(spk, ref):
@@ -204,11 +228,11 @@ def test_items(spk, ref):
 
 def hard_items(spk, ref):
     r = {k: v for k, v in ref.items() if k != "ref"}; items = []
-    for l in Path("/content/hard30.txt").read_text("utf-8").splitlines():
+    for l in Path(find_input("hard30.txt")).read_text("utf-8").splitlines():
         if l.strip(): fid, txt = l.split("|", 1); items.append({"id": fid, "text": txt, **r})
     return {"name": f"{spk.lower()}-hard30-{ref['ref']}", "items": items}
 
-# ====================================================================== 5. 合成（与第三周相同的单句合成与并行调度）
+# ====================================================================== 5. 合成（与第三周相同的单句合成）
 INFER_CODE = r'''
 import glob, json, os, re, sys, time, traceback
 import soundfile as sf
@@ -255,27 +279,24 @@ for ds in job["datasets"]:
 print("INFER DONE", job["model"])
 '''
 
-def run_infer(model, s1, s2, datasets, eval_dir=None):
+
+def run_infer(model, s1, s2, datasets, eval_dir=None, gpu=0):
     job = {"model": model, "s1": s1, "s2": s2, "eval_dir": str(eval_dir or EVAL), "datasets": datasets}
     tag = f"{model}__{datasets[0]['name']}"
     jp = OUT / "jobs" / f"job_{tag}.json"; jp.parent.mkdir(exist_ok=True); jp.write_text(json.dumps(job, ensure_ascii=False), "utf-8")
     (WORK / "infer.py").write_text(INFER_CODE, "utf-8")
-    m = run_monitored(f"INFER-{tag}", [PY, str(WORK / "infer.py"), str(jp)], {"version": "v2" if "v2" in model else "v4"})
+    m = run_monitored(f"INFER-{tag}", [PY, str(WORK / "infer.py"), str(jp)], {"version": "v4", "CUDA_VISIBLE_DEVICES": str(gpu)})
     TRAIN["_warmup_peak_mib"] = m.get("peak_vram_mib", 0); return m
 
-# ---------------------------------------------------------------------- 并行合成调度
-# 每句的合成方式与串行完全相同，只是同时跑几个进程把 A100 用满。
-#  - 先串行跑 1 个任务预热（建好 jieba/G2PW/语言检测等缓存）并测出单进程显存峰值
-#  - 准入控制：已承诺显存 + 新任务 <= 总显存 - 2 GB；实际空闲显存够；可用内存 >= 6 GB；
-#    上一个启动的任务打印 MODEL LOADED（或已过 120 s）后才启动下一个，避免同时加载时显存估计失准
-#  - 失败处理：显存不足（OOM）或其他错误整体重试，最多 3 次；OOM 后并发上限减 1
-#  - 并行时每句耗时会被拉长，所以 RTF 另做一次串行测量（见 rtf_serial）
+# ---------------------------------------------------------------------- 并行合成调度（支持多 GPU）
+# 每句的合成方式与串行完全相同，只是同时跑多个进程。
+#  - 先在 GPU 0 上串行跑 1 个任务预热（建好 jieba/G2PW/语言检测等缓存）并测出单进程显存峰值
+#  - 每张卡的并发上限 = (该卡总显存 - 2 GB) // 单进程显存；全局并发不超过 infer_parallel
+#  - 准入：所选卡的实际空闲显存够；可用内存 >= 6 GB；上一个启动的任务已打印 MODEL LOADED（或已过 120 s）
+#  - 新任务放到当前任务最少的卡上；失败整体重试，最多 3 次；OOM 后该卡并发上限减 1
+#  - 并行时每句耗时会被拉长，本实验不计算 RTF
 PAR_MAX = int(CFG.get("infer_parallel", 4))
-RAM_PER_JOB_MIB, SAFETY_MIB, LOAD_WAIT, JOB_TIMEOUT, MAX_TRIES = 6000, 2048, 120, 2400, 3
-
-def gpu_mem_mib():
-    o = subprocess.check_output(["nvidia-smi", "--query-gpu=memory.free,memory.total", "--format=csv,noheader,nounits"], text=True)
-    f, t = (int(x) for x in o.strip().splitlines()[0].split(",")); return f, t
+RAM_PER_JOB_MIB, SAFETY_MIB, LOAD_WAIT, JOB_TIMEOUT, MAX_TRIES = 6000, 2048, 120, 3600, 3
 
 def ram_avail_mib():
     for l in open("/proc/meminfo"):
@@ -297,29 +318,26 @@ def infer_pool(jobs):
     (WORK / "infer.py").write_text(INFER_CODE, "utf-8")
     (OUT / "jobs").mkdir(exist_ok=True); (OUT / "train_logs").mkdir(exist_ok=True)
     rec = {}
-    # 1) 预热：第一个任务串行跑，测单进程显存峰值
     first, queue = jobs[0], list(jobs[1:])
     t0 = time.time()
     try:
-        m = run_infer(first["model"], first["s1"], first["s2"], first["datasets"])
-        ok = True
+        run_infer(first["model"], first["s1"], first["s2"], first["datasets"], gpu=0); ok = True
     except Exception as e:
-        m, ok = {}, False; print("warm-up failed, 后续改为串行:", e, flush=True)
-    per_job = max(int(TRAIN.get("_warmup_peak_mib", 0) or 0), 3000)
-    rec[first["stage"]] = {"ok": ok, "sec": round(time.time() - t0, 1), "parallel": 1, "tries": 1,
+        ok = False; print("warm-up failed, 后续改为串行:", e, flush=True)
+    rec[first["stage"]] = {"ok": ok, "sec": round(time.time() - t0, 1), "gpu": 0, "tries": 1,
                            "rows": _manifest_rows(first), "items": sum(len(d["items"]) for d in first["datasets"])}
     STATUS[first["stage"]] = rec[first["stage"]]; save_status()
     if not ok: queue.insert(0, first)
-    _, total = gpu_mem_mib()
-    per_job = int(max(per_job, 3000) * 1.15)
-    cap = 1 if not ok else max(1, min(PAR_MAX, (total - SAFETY_MIB) // per_job))
-    print(f"[pool] per_job≈{per_job} MiB, total={total} MiB, cap={cap}, queue={len(queue)}", flush=True)
-    running = {}   # pid -> (proc, job, t_start, logf, logpath)
+    per_job = int(max(int(TRAIN.get("_warmup_peak_mib", 0) or 0), 3000) * 1.15)
+    G = gpus()
+    cap = {g: (1 if not ok else max(1, (total - SAFETY_MIB) // per_job)) for g, _, total in G}
+    if not ok: cap = {G[0][0]: 1}
+    print(f"[pool] per_job≈{per_job} MiB, gpus={G}, cap={cap}, global_max={PAR_MAX}, queue={len(queue)}", flush=True)
+    running = {}   # pid -> (proc, job, t_start, logf, logpath, gpu)
     last_launch = None
     tries = {j["stage"]: (1 if j is first else 0) for j in jobs}
     while queue or running:
-        # 回收
-        for pid, (pr, j, ts, lf, lp) in list(running.items()):
+        for pid, (pr, j, ts, lf, lp, g) in list(running.items()):
             rc = pr.poll()
             if rc is None and time.time() - ts > JOB_TIMEOUT:
                 pr.kill(); pr.wait(); rc = -9; print(f"[pool] timeout {j['stage']}", flush=True)
@@ -329,35 +347,35 @@ def infer_pool(jobs):
             items = sum(len(d["items"]) for d in j["datasets"]); rows = _manifest_rows(j)
             oom = rc == 3 or "out of memory" in log.lower()
             if rc == 0:
-                rec[j["stage"]] = {"ok": True, "sec": round(time.time() - ts, 1), "parallel": len(running) + 1,
-                                   "tries": tries[j["stage"]], "rows": rows, "items": items,
+                rec[j["stage"]] = {"ok": True, "sec": round(time.time() - ts, 1), "gpu": g, "tries": tries[j["stage"]], "rows": rows, "items": items,
                                    **({"warning": f"{items - rows} 句合成失败"} if rows < items else {})}
-                print(f"[pool] done {j['stage']} {rows}/{items} in {rec[j['stage']]['sec']}s", flush=True)
+                print(f"[pool] done {j['stage']} on gpu{g} {rows}/{items} in {rec[j['stage']]['sec']}s", flush=True)
             elif tries[j["stage"]] < MAX_TRIES:
-                if oom: cap = max(1, cap - 1)
+                if oom: cap[g] = max(1, cap[g] - 1)
                 print(f"[pool] retry {j['stage']} (rc={rc}, oom={oom}) → cap={cap}", flush=True)
                 queue.append(j)
             else:
                 rec[j["stage"]] = {"ok": False, "error": f"rc={rc} oom={oom}，见 train_logs/INFER-{_job_tag(j)}.log", "tries": tries[j["stage"]]}
                 print(f"[pool] FAILED {j['stage']}", flush=True)
             if j["stage"] in rec: STATUS[j["stage"]] = rec[j["stage"]]; save_status()
-        # 准入
-        while queue and len(running) < cap:
+        while queue and len(running) < PAR_MAX:
             if last_launch is not None:
                 lp_last, t_last = last_launch
-                loaded = "MODEL LOADED" in Path(lp_last).read_text("utf-8", errors="ignore")
-                if not loaded and time.time() - t_last < LOAD_WAIT: break
-            free, total = gpu_mem_mib()
-            if per_job * (len(running) + 1) > total - SAFETY_MIB or free < per_job * 0.8 or ram_avail_mib() < RAM_PER_JOB_MIB:
-                break
+                if "MODEL LOADED" not in Path(lp_last).read_text("utf-8", errors="ignore") and time.time() - t_last < LOAD_WAIT: break
+            if ram_avail_mib() < RAM_PER_JOB_MIB: break
+            load = {g: sum(1 for v in running.values() if v[5] == g) for g in cap}
+            free = {g: f for g, f, _ in gpus()}
+            cand = [g for g in cap if load[g] < cap[g] and free.get(g, 0) >= per_job * 0.8]
+            if not cand: break
+            g = min(cand, key=lambda x: (load[x], x))
             j = queue.pop(0); tries[j["stage"]] += 1
             tag = _job_tag(j); jp = OUT / "jobs" / f"job_{tag}.json"
             jp.write_text(json.dumps({"model": j["model"], "s1": j["s1"], "s2": j["s2"], "eval_dir": str(EVAL), "datasets": j["datasets"]}, ensure_ascii=False), "utf-8")
             lp = OUT / "train_logs" / f"INFER-{tag}.log"; lf = open(lp, "w", encoding="utf-8")
-            pr = subprocess.Popen([PY, str(WORK / "infer.py"), str(jp)], cwd=str(REPO), env=gsv_env({"version": "v4"}),
+            pr = subprocess.Popen([PY, str(WORK / "infer.py"), str(jp)], cwd=str(REPO), env=gsv_env({"version": "v4", "CUDA_VISIBLE_DEVICES": str(g)}),
                                   stdout=lf, stderr=subprocess.STDOUT)
-            running[pr.pid] = (pr, j, time.time(), lf, str(lp)); last_launch = (str(lp), time.time())
-            print(f"[pool] start {j['stage']} (try {tries[j['stage']]}), running={len(running)}/{cap}, free={free} MiB", flush=True)
+            running[pr.pid] = (pr, j, time.time(), lf, str(lp), g); last_launch = (str(lp), time.time())
+            print(f"[pool] start {j['stage']} on gpu{g} (try {tries[j['stage']]}), running={len(running)}, free={free[g]} MiB", flush=True)
         time.sleep(2)
     (OUT / "infer_schedule.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False), "utf-8")
     bad = [k for k, v in rec.items() if not v.get("ok")]
@@ -454,23 +472,26 @@ for m in sorted(p for p in glob.glob(f"{EVAL}/MODEL_*.jsonl") if not p.endswith(
 json.dump(out, open(f"{EVAL}/paraformer_metrics.json", "w"), ensure_ascii=False, indent=1)
 '''
 
-def s6c_paraformer():
+
+def s6c_paraformer(gpu=0):
     (WORK / "paraformer_eval.py").write_text(PARAFORMER_CODE, "utf-8")
-    run_monitored("EVAL-paraformer", [PY, str(WORK / "paraformer_eval.py"), str(EVAL)])
+    run_monitored("EVAL-paraformer", [PY, str(WORK / "paraformer_eval.py"), str(EVAL)], {"CUDA_VISIBLE_DEVICES": str(gpu)})
 
 def s6_eval_env():
     sh(f"""
 set -e
 pip install -q "transformers==5.25.1" accelerate speechbrain faster-whisper kaldialign regex soundfile librosa huggingface_hub nvidia-cublas-cu12 'nvidia-cudnn-cu12==9.*'
+python -c "import torchaudio" 2>/dev/null || pip install -q torchaudio
 cd /content && ( [ -d open-tts-leaderboard ] || git clone -q https://github.com/huggingface/open-tts-leaderboard.git ) && cd open-tts-leaderboard && git checkout -q {LB_COMMIT}
-python -c "import torch, transformers; print('EVAL ENV', torch.__version__, transformers.__version__, torch.cuda.is_available())"
+cd /content && ( [ -d 3D-Speaker ] || git clone -q https://github.com/modelscope/3D-Speaker.git ) && cd 3D-Speaker && git checkout -q {SPEAKERLAB_COMMIT}
+python -c "import torch, transformers; print('EVAL ENV', torch.__version__, transformers.__version__, torch.cuda.is_available(), torch.cuda.device_count())"
 """)
 
-def cuda12_env():
+def cuda12_env(gpu=0):
     """faster-whisper（CTranslate2）需要 CUDA 12 的 cublas/cudnn；Colab 现为 CUDA 13，补装运行库并加入 LD_LIBRARY_PATH。"""
     libs = subprocess.check_output(["python", "-c", "import os,nvidia.cublas.lib as a,nvidia.cudnn.lib as b;"
                                     "print(os.path.dirname(a.__file__)+':'+os.path.dirname(b.__file__))"], text=True).strip()
-    return dict(os.environ, LD_LIBRARY_PATH=libs + ":" + os.environ.get("LD_LIBRARY_PATH", ""))
+    return dict(os.environ, LD_LIBRARY_PATH=libs + ":" + os.environ.get("LD_LIBRARY_PATH", ""), CUDA_VISIBLE_DEVICES=str(gpu))
 
 def run_py(name, code, args, env=None):
     path = WORK / f"{name}.py"; path.write_text(code, "utf-8")
@@ -481,20 +502,19 @@ def run_py(name, code, args, env=None):
     if p.returncode != 0:
         print("--- STDERR ---\n", p.stderr[-5000:], flush=True); raise RuntimeError(f"{name} failed ({p.returncode})")
 
-def s6b_taskbook():
-    run_py("taskbook_eval", TASKBOOK_CODE, [str(EVAL)], env=cuda12_env())
+def s6b_taskbook(gpu=0):
+    run_py("taskbook_eval", TASKBOOK_CODE, [str(EVAL)], env=cuda12_env(gpu))
 
 EMB_CODE = r'''
-"""对全部清单涉及的音频（合成、参考、真人录音）提取两种说话人嵌入并保存；同时给出各清单的三种平均相似度。"""
+"""对全部清单涉及的音频（合成、参考、真人录音）提取三种说话人嵌入并保存；同时给出各清单的三种平均相似度。"""
 import glob, json, os, sys
-import numpy as np, torch, librosa
-sys.path.insert(0, "/content/open-tts-leaderboard/transformers")
-from score_similarity import (WavLMSeedTtsEmbedder, _resolve_wavlm_seed_tts_checkpoint, WAVLM_SEED_TTS_REPO_ID,
-                              WAVLM_SEED_TTS_FILENAME, WAVLM_SEED_TTS_SHA256, WAVLM_BACKBONE_CONFIG_ID)
-from transformers.audio_utils import load_audio
-from speechbrain.inference.speaker import EncoderClassifier
+import numpy as np, torch
+sys.path.insert(0, "/content")
+from speaker_embedders import load_models
 EVAL = sys.argv[1]
 dev = "cuda" if torch.cuda.is_available() else "cpu"
+ck = "/content/pretrained_eres2netv2.ckpt" if os.path.exists("/content/pretrained_eres2netv2.ckpt") else "/content/models/pretrained_eres2netv2.ckpt"
+M = load_models("/content/open-tts-leaderboard", "/content/3D-Speaker", ck, dev, ecapa_savedir="/content/sb_ecapa")
 mans = sorted(p for p in glob.glob(f"{EVAL}/MODEL_*.jsonl") if not p.endswith("_wavlm_seed_tts.jsonl"))
 rows = {os.path.basename(m): [json.loads(l) for l in open(m, encoding="utf-8") if l.strip()] for m in mans}
 paths = set()
@@ -503,36 +523,29 @@ for rs in rows.values():
         for k in ("audio_filepath", "prompt_audio_filepath", "gt_audio_filepath"):
             if r.get(k): paths.add(r[k])
 paths |= {os.path.relpath(p, EVAL) for p in glob.glob(f"{EVAL}/gt_*/*.wav")}
-paths = sorted(paths); print("clips:", len(paths), flush=True)
-
-ck = _resolve_wavlm_seed_tts_checkpoint(None, WAVLM_SEED_TTS_REPO_ID, WAVLM_SEED_TTS_FILENAME, WAVLM_SEED_TTS_SHA256)
-wavlm = WavLMSeedTtsEmbedder(ck, WAVLM_BACKBONE_CONFIG_ID, dev, torch.float32)   # 与排行榜 SIM 完全相同的模型与预处理
-ecapa = EncoderClassifier.from_hparams("speechbrain/spkrec-ecapa-voxceleb", savedir="/content/sb_ecapa", run_opts={"device": dev})
-E = {"wavlm": [], "ecapa": []}
-for i, p in enumerate(paths):
-    a = os.path.join(EVAL, p)
-    s = load_audio(a, sampling_rate=16000)[: 30 * 16000]
-    E["wavlm"].append(wavlm([s])[0].numpy())
-    w, _ = librosa.load(a, sr=16000)
-    e = ecapa.encode_batch(torch.tensor(w)[None].to(dev)).squeeze().detach().cpu().numpy(); E["ecapa"].append(e / np.linalg.norm(e))
-    if i % 200 == 0: print("emb", i, "/", len(paths), flush=True)
-np.savez_compressed(f"{EVAL}/speaker_embeddings.npz", paths=np.array(paths), wavlm=np.stack(E["wavlm"]), ecapa=np.stack(E["ecapa"]))
+paths = sorted(paths); print("clips:", len(paths), "device:", dev, flush=True)
+emb = {}
+for name, m in M.items():
+    E = []
+    for i, p in enumerate(paths):
+        E.append(m.embed(os.path.join(EVAL, p)))
+        if i % 500 == 0: print(name, i, "/", len(paths), flush=True)
+    emb[name] = np.stack(E)
+np.savez_compressed(f"{EVAL}/speaker_embeddings.npz", paths=np.array(paths), **emb)
 idx = {p: i for i, p in enumerate(paths)}
-emb = {k: np.stack(v) for k, v in E.items()}
 summary = {}
 for name, rs in rows.items():
     spk = name.split("_DATASET_")[1].split("-")[0]
     gts = [p for p in paths if p.startswith(f"gt_{spk}/")]
     out = {}
-    for mk, M in emb.items():
-        G = {os.path.basename(p)[:-4]: M[idx[p]] for p in gts}
+    for mk, X in emb.items():
+        G = {os.path.basename(p)[:-4]: X[idx[p]] for p in gts}
         sp, sg, sl = [], [], []
         for r in rs:
-            v = M[idx[r["audio_filepath"]]]
-            sp.append(float(v @ M[idx[r["prompt_audio_filepath"]]]))
-            if r.get("gt_audio_filepath"): sg.append(float(v @ M[idx[r["gt_audio_filepath"]]]))
-            others = [g for k, g in G.items() if k != r["id"]]
-            c = np.mean(others, 0); c /= np.linalg.norm(c); sl.append(float(v @ c))
+            v = X[idx[r["audio_filepath"]]]
+            sp.append(float(v @ X[idx[r["prompt_audio_filepath"]]]))
+            if r.get("gt_audio_filepath"): sg.append(float(v @ X[idx[r["gt_audio_filepath"]]]))
+            c = np.mean([g for k, g in G.items() if k != r["id"]], 0); c /= np.linalg.norm(c); sl.append(float(v @ c))
         out[mk] = {"sim_prompt": round(float(np.mean(sp)), 4), "sim_centroid_loo": round(float(np.mean(sl)), 4),
                    **({"sim_gt": round(float(np.mean(sg)), 4)} if sg else {})}
     summary[name] = {"n": len(rs), **out}
@@ -541,8 +554,14 @@ json.dump(summary, open(f"{EVAL}/similarity_summary.json", "w"), ensure_ascii=Fa
 print("EMB DONE")
 '''
 
-def s6e_embeddings():
-    run_py("speaker_embeddings", EMB_CODE, [str(EVAL)])
+def s6e_embeddings(gpu=0):
+    find_input("speaker_embedders.py")   # 与 fewshot_tts/speaker.py 相同的文件，随运行包上传到 /content
+    try:
+        find_input("pretrained_eres2netv2.ckpt")
+    except FileNotFoundError:
+        sys.path.insert(0, str(WORK)); from speaker_embedders import ensure_eres2netv2
+        ensure_eres2netv2(str(WORK / "models" / "pretrained_eres2netv2.ckpt"))
+    run_py("speaker_embeddings", EMB_CODE, [str(EVAL)], env=dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu)))
 
 # ====================================================================== 7. package
 def s7_package():
@@ -563,30 +582,38 @@ if __name__ == "__main__":
         stage("2_data", s2_data, critical=True)
         stage("3_weights", s3_weights, critical=True)
         tests, hards = [], []
+        def lora(spk, k): s1, s2 = weights_of(spk, k, EP_MAX); return s1, s2
         for spk in SPEAKERS:
-            for ref in refs_of(spk):
-                T = test_items(spk, ref); r = ref["ref"]
+            for ref in refs_of(spk, with_r0=CFG["week3_ref"]):
+                r = ref["ref"]; T = test_items(spk, ref)
                 tests.append({"stage": f"5_{spk}_{r}_test_zs", "model": "gsv-v4_zeroshot", "s1": S1_V3, "s2": S2G_V4, "datasets": [T]})
                 for k in SUBSETS:
-                    tests.append({"stage": f"5_{spk}_{r}_test_{k}", "model": f"gsv-v4_lora{k}-ep{EP_MAX}", "s1": weights_of(spk, k, EP_MAX)[0],
-                                  "s2": weights_of(spk, k, EP_MAX)[1], "datasets": [T]})
-                if CFG["hard"]:
+                    s1, s2 = lora(spk, k)
+                    tests.append({"stage": f"5_{spk}_{r}_test_{k}", "model": f"gsv-v4_lora{k}-ep{EP_MAX}", "s1": s1, "s2": s2, "datasets": [T]})
+                if CFG["hard"] and r != "r0":
                     H = hard_items(spk, ref)
                     hards.append({"stage": f"5_{spk}_{r}_hard_zs", "model": "gsv-v4_zeroshot", "s1": S1_V3, "s2": S2G_V4, "datasets": [H]})
                     for k in HARD_SUBSETS:
-                        hards.append({"stage": f"5_{spk}_{r}_hard_{k}", "model": f"gsv-v4_lora{k}-ep{EP_MAX}", "s1": weights_of(spk, k, EP_MAX)[0],
-                                      "s2": weights_of(spk, k, EP_MAX)[1], "datasets": [H]})
-        if CFG["hard"]: shutil.copy2("/content/hard30.txt", OUT / "hard30.txt")
+                        s1, s2 = lora(spk, k)
+                        hards.append({"stage": f"5_{spk}_{r}_hard_{k}", "model": f"gsv-v4_lora{k}-ep{EP_MAX}", "s1": s1, "s2": s2, "datasets": [H]})
+        if CFG["hard"]: shutil.copy2(find_input("hard30.txt"), OUT / "hard30.txt")
         # 第一个任务串行预热（短的测试集任务）；之后长的难句任务先跑，尾部留短任务
         JOBS = tests[:1] + hards + tests[1:]
-        print("合成任务数:", len(JOBS), "（测试集", len(tests), "，难例集", len(hards), "）", flush=True)
+        print("合成任务数:", len(JOBS), "（测试集", len(tests), "，难例集", len(hards), "）, 句数",
+              sum(len(j["datasets"][0]["items"]) for j in JOBS), flush=True)
         if os.environ.get("DRY_RUN"):
             (OUT / "jobs_plan.json").write_text(json.dumps(JOBS, ensure_ascii=False, indent=1), "utf-8"); raise SystemExit("DRY_RUN")
         stage("5_infer_pool", infer_pool, JOBS)
         stage("6_eval_env", s6_eval_env)
-        stage("6e_embeddings", s6e_embeddings)
-        # Whisper（系统 Python）与 Paraformer（gsv 环境）互不依赖，同时跑以节省时间
-        ths = [threading.Thread(target=stage, args=(n, f)) for n, f in [("6b_taskbook", s6b_taskbook), ("6c_paraformer", s6c_paraformer)]]
+        n_gpu = len(gpus())
+        if n_gpu >= 2:
+            # GPU 0：嵌入 → Whisper；GPU 1：Paraformer
+            def gpu0():
+                stage("6e_embeddings", s6e_embeddings, 0); stage("6b_taskbook", s6b_taskbook, 0)
+            ths = [threading.Thread(target=gpu0), threading.Thread(target=stage, args=("6c_paraformer", s6c_paraformer, 1))]
+        else:
+            stage("6e_embeddings", s6e_embeddings, 0)
+            ths = [threading.Thread(target=stage, args=(n, f, 0)) for n, f in [("6b_taskbook", s6b_taskbook), ("6c_paraformer", s6c_paraformer)]]
         for t in ths: t.start()
         for t in ths: t.join()
     finally:

@@ -1,0 +1,52 @@
+{
+ "speaker": "SSB0149",
+ "seed": 1234,
+ "k": 3,
+ "duration_range_s": [
+  3.0,
+  10.0
+ ],
+ "pool_size": 18,
+ "refs": [
+  {
+   "tag": "r0",
+   "file": "SSB01490001.wav",
+   "text": "人民币贸易结算量将进一步扩大。",
+   "source": "第三周所用参考，仅用于检验复现",
+   "duration": 5.92,
+   "peak_dbfs": -7.9,
+   "rms_dbfs": -26.4,
+   "snr_est_db": 53.9
+  },
+  {
+   "tag": "r1",
+   "file": "SSB01490417.wav",
+   "text": "北京市通州区新建住宅成交量。",
+   "source": "随机抽取",
+   "duration": 6.09,
+   "peak_dbfs": -8.7,
+   "rms_dbfs": -28.1,
+   "snr_est_db": 56.0
+  },
+  {
+   "tag": "r2",
+   "file": "SSB01490404.wav",
+   "text": "江苏丹阳市一所小学正在铺设塑胶跑道。",
+   "source": "随机抽取",
+   "duration": 5.68,
+   "peak_dbfs": -10.0,
+   "rms_dbfs": -28.6,
+   "snr_est_db": 42.3
+  },
+  {
+   "tag": "r3",
+   "file": "SSB01490003.wav",
+   "text": "隐藏在体育馆深处的水立方。",
+   "source": "随机抽取",
+   "duration": 4.02,
+   "peak_dbfs": -10.9,
+   "rms_dbfs": -29.3,
+   "snr_est_db": 67.4
+  }
+ ]
+}

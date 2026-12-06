@@ -29,7 +29,8 @@
 
 - 随机种子 1234：训练、合成、测试集抽样、bootstrap。
 - CER 为字级 micro 平均，主指标用 Paraformer（SeACo-Paraformer large），任务书口径用 Whisper large-v3。
-- SIM 用 Seed-TTS-eval 的 WavLM-Large 模型；SECS 用 SpeechBrain ECAPA-TDNN。
+- SIM 用 Seed-TTS-eval 的 WavLM-Large 模型（主指标），另报 ERes2NetV2（中文）；SECS 用 SpeechBrain ECAPA-TDNN。见 `fewshot_tts.speaker`。
+- 参考音频：同一说话人的另一句话，随机抽取（seed 1234），每人 3 条分别报告并取平均。见 `fewshot_tts.data.refs`。
 - 多个说话人合并统计；置信区间用句子级 bootstrap 4000 次；与基线比较时用同句、同参考音频的配对差值。
 - 文本归一化用 open-tts-leaderboard commit `2cc0ea1` 的 `cjk_normalizer`。
 

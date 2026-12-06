@@ -1,0 +1,36 @@
+{
+ "n_speakers": 24,
+ "n_utts": 288,
+ "models": {
+  "wavlm": {
+   "eer": 3.09,
+   "eer_same_gender": 4.35,
+   "auc": 0.9964,
+   "same_mean": 0.654,
+   "diff_mean": 0.233,
+   "n_same": 1584,
+   "n_diff": 39744,
+   "n_diff_same_gender": 19008
+  },
+  "eres2netv2": {
+   "eer": 0.25,
+   "eer_same_gender": 0.33,
+   "auc": 1.0,
+   "same_mean": 0.782,
+   "diff_mean": 0.209,
+   "n_same": 1584,
+   "n_diff": 39744,
+   "n_diff_same_gender": 19008
+  },
+  "ecapa": {
+   "eer": 3.79,
+   "eer_same_gender": 5.37,
+   "auc": 0.9941,
+   "same_mean": 0.632,
+   "diff_mean": 0.193,
+   "n_same": 1584,
+   "n_diff": 39744,
+   "n_diff_same_gender": 19008
+  }
+ }
+}

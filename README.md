@@ -25,9 +25,10 @@
 
 ```
 src/fewshot_tts/   可复用代码，pip install -e . 后在任何实验中 import
-  data/              数据划分：AISHELL-3 说话人子集、Seed-TTS-eval 抽样
+  data/              数据划分：AISHELL-3 说话人子集、参考音频随机抽取、Seed-TTS-eval 抽样
   results.py         读取 Colab 评测清单，整理为逐句记录
   stats.py           句子级 bootstrap 置信区间与配对差值
+  speaker.py         说话人嵌入：WavLM-Large、ERes2NetV2、ECAPA-TDNN
   plotting.py        论文插图统一样式
 data/              实际使用的数据划分：句子列表与抽样 ID，不含音频
 experiments/       每个实验一个目录：GPU 端脚本、本地分析、结果

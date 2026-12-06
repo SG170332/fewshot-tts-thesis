@@ -18,6 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 asr = ["funasr>=1.1"]
+speaker = ["torch", "torchaudio", "speechbrain", "transformers==5.25.1", "librosa", "huggingface_hub"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

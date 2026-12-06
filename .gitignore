@@ -8,3 +8,4 @@ __pycache__/
 week3*_outputs_*/
 open-tts-leaderboard/
 *.egg-info/
+sb_ecapa/

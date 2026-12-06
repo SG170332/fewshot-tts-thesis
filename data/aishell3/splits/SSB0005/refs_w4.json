@@ -1,0 +1,52 @@
+{
+ "speaker": "SSB0005",
+ "seed": 1234,
+ "k": 3,
+ "duration_range_s": [
+  3.0,
+  10.0
+ ],
+ "pool_size": 76,
+ "refs": [
+  {
+   "tag": "r0",
+   "file": "SSB00050065.wav",
+   "text": "创业板九十家新上市公司中。",
+   "source": "第三周所用参考，仅用于检验复现",
+   "duration": 5.37,
+   "peak_dbfs": -12.8,
+   "rms_dbfs": -29.0,
+   "snr_est_db": 30.4
+  },
+  {
+   "tag": "r1",
+   "file": "SSB00050434.wav",
+   "text": "增城警方迅速到场处置。",
+   "source": "随机抽取",
+   "duration": 5.58,
+   "peak_dbfs": -11.3,
+   "rms_dbfs": -27.9,
+   "snr_est_db": 31.3
+  },
+  {
+   "tag": "r2",
+   "file": "SSB00050383.wav",
+   "text": "努力培育并做强做大信息技术产业。",
+   "source": "随机抽取",
+   "duration": 6.54,
+   "peak_dbfs": -13.7,
+   "rms_dbfs": -29.2,
+   "snr_est_db": 31.5
+  },
+  {
+   "tag": "r3",
+   "file": "SSB00050067.wav",
+   "text": "给团队一个必须兑现的承诺。",
+   "source": "随机抽取",
+   "duration": 4.41,
+   "peak_dbfs": -12.6,
+   "rms_dbfs": -27.8,
+   "snr_est_db": 31.4
+  }
+ ]
+}

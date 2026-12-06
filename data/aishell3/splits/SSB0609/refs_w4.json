@@ -1,0 +1,52 @@
+{
+ "speaker": "SSB0609",
+ "seed": 1234,
+ "k": 3,
+ "duration_range_s": [
+  3.0,
+  10.0
+ ],
+ "pool_size": 24,
+ "refs": [
+  {
+   "tag": "r0",
+   "file": "SSB06090002.wav",
+   "text": "完成该工作量的需要两名工人。",
+   "source": "第三周所用参考，仅用于检验复现",
+   "duration": 4.88,
+   "peak_dbfs": -12.7,
+   "rms_dbfs": -32.1,
+   "snr_est_db": 41.1
+  },
+  {
+   "tag": "r1",
+   "file": "SSB06090416.wav",
+   "text": "五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。",
+   "source": "随机抽取",
+   "duration": 6.52,
+   "peak_dbfs": -15.9,
+   "rms_dbfs": -33.0,
+   "snr_est_db": 40.4
+  },
+  {
+   "tag": "r2",
+   "file": "SSB06090404.wav",
+   "text": "放一首歌再回首。",
+   "source": "随机抽取",
+   "duration": 3.23,
+   "peak_dbfs": -8.9,
+   "rms_dbfs": -31.9,
+   "snr_est_db": 44.0
+  },
+  {
+   "tag": "r3",
+   "file": "SSB06090006.wav",
+   "text": "目前尚未形成一个成熟的运营模式。",
+   "source": "随机抽取",
+   "duration": 4.74,
+   "peak_dbfs": -16.1,
+   "rms_dbfs": -32.5,
+   "snr_est_db": 41.1
+  }
+ ]
+}
