@@ -63,6 +63,17 @@ ERes2NetV2 在中文数据上的区分能力明显更强；但其训练数据未
 
 共 75 个合成任务、2890 句，不训练，LoRA 权重来自第三周。
 
+## 周报表图与复现命令
+
+| 第四周周报内容 | 本地重算 |
+|---|---|
+| 表 1 测试集、表 2 难例集、表 3 第三周亮点的复核 | `python analysis/summarize_refs.py` → `results/summary_refs.json` |
+| 图 1 配对差值随数据量变化、图 2 零样本差距与微调提升 | `python analysis/plot_refs.py` → `docs/weekly/figures/w04_fig*.png` |
+
+命令在仓库根目录执行时，路径前加 `experiments/w04_ref_sensitivity/`。逐句记录由 `fewshot_tts.refeval` 从 `results/eval/` 读取：
+Paraformer 编辑距离按 GPU 端相同的去标点规则重算，三种相似度由 `speaker_embeddings.npz` 计算。
+`results/eval/taskbook_metrics.json`（Whisper CER、ECAPA SECS）来自单独补跑的 Kaggle 任务 `thesis-w4-taskbook`：主运行的这一步因 CUDA 12 运行库探测失败而跳过。
+
 ## 运行
 
 运行包 `w4_refs_kit.zip` 由 `build_kit.py` 生成，存放在 Drive `MyDrive/GPT-SoVITS-Data/`。另需从 Drive 下载 3 个说话人数据包与 2 个权重包放进运行包目录，见包内 `使用说明.txt`。
@@ -90,7 +101,7 @@ Kaggle 上 `kaggle/kaggle_wrapper.py` 把数据集中的输入链接到 `/conten
 | `speaker_embeddings.npz` | 全部音频的 WavLM、ERes2NetV2、ECAPA 嵌入 |
 | `similarity_summary.json` | 各清单三种口径、三个模型的平均相似度 |
 
-结果回来后，分析脚本放在 `analysis/`。
+非音频部分已入库到 `results/`（`results/eval/` 为清单与指标）；含音频的完整结果在 Kaggle 任务 `sdgc233/thesis-w4-refs` 的输出里。
 
 ## 已知问题
 

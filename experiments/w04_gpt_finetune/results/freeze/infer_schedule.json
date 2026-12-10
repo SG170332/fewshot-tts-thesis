@@ -1,0 +1,338 @@
+{
+  "5_SSB0005_r1_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 137.8,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 988.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 978.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1010.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1002.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1038.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 994.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1036.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1006.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r2_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1030.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r2_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1026.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r3_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1042.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r3_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1046.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r1_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1020.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r1_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1022.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r2_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1004.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r2_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1014.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_test_5min_rerun": {
+    "ok": true,
+    "sec": 246.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 240.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_test_30min_rerun": {
+    "ok": true,
+    "sec": 238.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 234.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 228.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 222.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 226.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r3_hard_5min_frzgpt": {
+    "ok": true,
+    "sec": 1014.7,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r3_hard_30min_frzgpt": {
+    "ok": true,
+    "sec": 1008.7,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 340.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r1_test_5min_rerun": {
+    "ok": true,
+    "sec": 368.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r1_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 348.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r1_test_30min_rerun": {
+    "ok": true,
+    "sec": 360.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r2_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 340.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r2_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 332.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 356.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 362.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 340.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_5min_rerun": {
+    "ok": true,
+    "sec": 374.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 346.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 318.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_30min_rerun": {
+    "ok": true,
+    "sec": 360.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_5min_frzgpt": {
+    "ok": true,
+    "sec": 210.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 312.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_30min_frzgpt": {
+    "ok": true,
+    "sec": 290.0,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  }
+}

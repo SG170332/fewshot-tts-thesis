@@ -1,0 +1,140 @@
+{
+  "0_gpu": {
+    "ok": true,
+    "sec": 0.0
+  },
+  "1_env": {
+    "ok": true,
+    "sec": 569.6
+  },
+  "2_data": {
+    "ok": true,
+    "sec": 349.6
+  },
+  "3_weights": {
+    "ok": true,
+    "sec": 63.2
+  },
+  "4_train": {
+    "ok": true,
+    "sec": 247.0
+  },
+  "5_SSB0609_r1_test_gptlora1e-4": {
+    "ok": true,
+    "sec": 200.7,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r1_hard_gptlora1e-3": {
+    "ok": true,
+    "sec": 884.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_hard_gptlora1e-4": {
+    "ok": true,
+    "sec": 946.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r2_hard_gptlora1e-4": {
+    "ok": true,
+    "sec": 1016.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r2_hard_gptlora1e-3": {
+    "ok": true,
+    "sec": 1038.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_test_gptlora1e-3": {
+    "ok": true,
+    "sec": 414.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r2_test_gptlora1e-4": {
+    "ok": true,
+    "sec": 404.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_hard_gptlora1e-4": {
+    "ok": true,
+    "sec": 904.4,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r3_hard_gptlora1e-3": {
+    "ok": true,
+    "sec": 860.4,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r2_test_gptlora1e-3": {
+    "ok": true,
+    "sec": 374.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_gptlora1e-4": {
+    "ok": true,
+    "sec": 388.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_gptlora1e-3": {
+    "ok": true,
+    "sec": 230.0,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_infer_pool": {
+    "ok": true,
+    "sec": 2237.5
+  },
+  "6_eval_env": {
+    "ok": true,
+    "sec": 38.0
+  },
+  "6e_embeddings": {
+    "ok": true,
+    "sec": 201.2
+  },
+  "6b_taskbook": {
+    "ok": false,
+    "sec": 0.2,
+    "error": "CalledProcessError: Command '['python', '-c', \"import os,nvidia.cublas.lib as a,nvidia.cudnn.lib as b;print(os.path.dirname(a.__file__)+':'+os.path.dirname(b.__file__))\"]' returned non-zero exit status 1."
+  },
+  "6c_paraformer": {
+    "ok": true,
+    "sec": 288.0
+  },
+  "total_min": 63.2
+}

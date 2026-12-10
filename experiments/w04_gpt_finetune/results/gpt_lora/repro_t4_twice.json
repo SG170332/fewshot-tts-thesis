@@ -1,0 +1,1 @@
+{"note": "同一 Kaggle T4、同一配置与种子 1234，全量 GPT（SSB0609，5 分钟）先后两次重训（thesis-w4-gptlora 第 1、2 版）的权重逐个比较", "tensors": 295, "identical_tensors": 295}

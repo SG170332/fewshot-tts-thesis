@@ -12,14 +12,14 @@
 | CER、SECS、RTF | [`w03_data_amount`](experiments/w03_data_amount) | 完成 |
 | 质量随数据量变化的曲线 | [`w03_data_amount`](experiments/w03_data_amount) 图 1 | 完成 |
 | MOS 主观评测，不少于 5 名听者，MOSNet 辅助 | — | 未开始，目前只有 UTMOS 自动预测 |
-| 固定随机种子 | 全部实验 | seed 1234 |
+| 固定随机种子并重复实验，记录显存与训练耗时 | 全部实验 seed 1234；重复实验见 [`w04_gpt_finetune`](experiments/w04_gpt_finetune) | 进行中 |
 
 | 周 | 内容 | 产出 |
 |---|---|---|
 | 1 | 语音合成基础与 GPT-SoVITS 架构 | [周报](docs/weekly/w01.md) |
 | 2 | 环境部署，零样本与 5 分钟微调复现 | `experiments/w02_baseline`，[周报](docs/weekly/w02.md) |
 | 3 | 评测协议，3 名说话人的数据量对比 | `experiments/w03_data_amount`，[周报](docs/weekly/w03.md) |
-| 4 | 参考音频敏感性分析；开题报告 | `experiments/w04_ref_sensitivity`（待运行）、`docs/proposal/` |
+| 4 | 参考音频对照；GPT 微调方式调研、冻结 GPT 对比、GPT LoRA 实现 | `experiments/w04_ref_sensitivity`、`experiments/w04_gpt_finetune`，[周报](docs/weekly/w04.md) |
 
 ## 目录
 

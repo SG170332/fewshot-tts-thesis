@@ -1,0 +1,7 @@
+{
+ "keys": 295,
+ "identical_tensors": 1,
+ "max_abs_diff": 0.19140625,
+ "update_norm_week3": 38.2373,
+ "diff_norm_rerun_vs_week3": 18.8756
+}

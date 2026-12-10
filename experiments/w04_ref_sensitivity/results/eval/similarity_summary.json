@@ -1,0 +1,1487 @@
+{
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0005-test30-r0.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7069,
+   "sim_centroid_loo": 0.7684,
+   "sim_gt": 0.7454
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8292,
+   "sim_centroid_loo": 0.8597,
+   "sim_gt": 0.8083
+  },
+  "ecapa": {
+   "sim_prompt": 0.7773,
+   "sim_centroid_loo": 0.8038,
+   "sim_gt": 0.7782
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0005-test30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6888,
+   "sim_centroid_loo": 0.7808,
+   "sim_gt": 0.7659
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7993,
+   "sim_centroid_loo": 0.8492,
+   "sim_gt": 0.8064
+  },
+  "ecapa": {
+   "sim_prompt": 0.7341,
+   "sim_centroid_loo": 0.8046,
+   "sim_gt": 0.7911
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0005-test30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7198,
+   "sim_centroid_loo": 0.7684,
+   "sim_gt": 0.7553
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.808,
+   "sim_centroid_loo": 0.8386,
+   "sim_gt": 0.7945
+  },
+  "ecapa": {
+   "sim_prompt": 0.7453,
+   "sim_centroid_loo": 0.7759,
+   "sim_gt": 0.7689
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0005-test30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6823,
+   "sim_centroid_loo": 0.7605,
+   "sim_gt": 0.7434
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7991,
+   "sim_centroid_loo": 0.8261,
+   "sim_gt": 0.7828
+  },
+  "ecapa": {
+   "sim_prompt": 0.7574,
+   "sim_centroid_loo": 0.7775,
+   "sim_gt": 0.7593
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0149-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7405,
+   "sim_centroid_loo": 0.7875,
+   "sim_gt": 0.7598
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7913,
+   "sim_centroid_loo": 0.8426,
+   "sim_gt": 0.7803
+  },
+  "ecapa": {
+   "sim_prompt": 0.7372,
+   "sim_centroid_loo": 0.8007,
+   "sim_gt": 0.7749
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0149-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7234,
+   "sim_centroid_loo": 0.7978,
+   "sim_gt": 0.7679
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8148,
+   "sim_centroid_loo": 0.8393,
+   "sim_gt": 0.774
+  },
+  "ecapa": {
+   "sim_prompt": 0.7356,
+   "sim_centroid_loo": 0.808,
+   "sim_gt": 0.7829
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0149-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7266,
+   "sim_centroid_loo": 0.7847,
+   "sim_gt": 0.7673
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7967,
+   "sim_centroid_loo": 0.8108,
+   "sim_gt": 0.7516
+  },
+  "ecapa": {
+   "sim_prompt": 0.7847,
+   "sim_centroid_loo": 0.79,
+   "sim_gt": 0.7561
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0149-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7525,
+   "sim_centroid_loo": 0.796,
+   "sim_gt": 0.7748
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8322,
+   "sim_centroid_loo": 0.8369,
+   "sim_gt": 0.7732
+  },
+  "ecapa": {
+   "sim_prompt": 0.7586,
+   "sim_centroid_loo": 0.7671,
+   "sim_gt": 0.7476
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0609-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6571,
+   "sim_centroid_loo": 0.7285,
+   "sim_gt": 0.7108
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7451,
+   "sim_centroid_loo": 0.7205,
+   "sim_gt": 0.6682
+  },
+  "ecapa": {
+   "sim_prompt": 0.6868,
+   "sim_centroid_loo": 0.7344,
+   "sim_gt": 0.6892
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0609-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6014,
+   "sim_centroid_loo": 0.6773,
+   "sim_gt": 0.6674
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6661,
+   "sim_centroid_loo": 0.6821,
+   "sim_gt": 0.6397
+  },
+  "ecapa": {
+   "sim_prompt": 0.6732,
+   "sim_centroid_loo": 0.6722,
+   "sim_gt": 0.6388
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0609-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.5897,
+   "sim_centroid_loo": 0.6983,
+   "sim_gt": 0.6783
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.591,
+   "sim_centroid_loo": 0.688,
+   "sim_gt": 0.6421
+  },
+  "ecapa": {
+   "sim_prompt": 0.5241,
+   "sim_centroid_loo": 0.6235,
+   "sim_gt": 0.5943
+  }
+ },
+ "MODEL_gsv-v4_lora1min-ep8_DATASET_ssb0609-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6762,
+   "sim_centroid_loo": 0.735,
+   "sim_gt": 0.7092
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6944,
+   "sim_centroid_loo": 0.7179,
+   "sim_gt": 0.6693
+  },
+  "ecapa": {
+   "sim_prompt": 0.6306,
+   "sim_centroid_loo": 0.6806,
+   "sim_gt": 0.6424
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7447,
+   "sim_centroid_loo": 0.8378
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8432,
+   "sim_centroid_loo": 0.8899
+  },
+  "ecapa": {
+   "sim_prompt": 0.8151,
+   "sim_centroid_loo": 0.8975
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8278,
+   "sim_centroid_loo": 0.8447
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8626,
+   "sim_centroid_loo": 0.8869
+  },
+  "ecapa": {
+   "sim_prompt": 0.849,
+   "sim_centroid_loo": 0.8849
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7525,
+   "sim_centroid_loo": 0.8407
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8405,
+   "sim_centroid_loo": 0.8792
+  },
+  "ecapa": {
+   "sim_prompt": 0.8417,
+   "sim_centroid_loo": 0.8867
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-test30-r0.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7077,
+   "sim_centroid_loo": 0.7636,
+   "sim_gt": 0.7546
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7956,
+   "sim_centroid_loo": 0.8341,
+   "sim_gt": 0.7915
+  },
+  "ecapa": {
+   "sim_prompt": 0.7473,
+   "sim_centroid_loo": 0.7919,
+   "sim_gt": 0.7747
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-test30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6802,
+   "sim_centroid_loo": 0.7728,
+   "sim_gt": 0.7702
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7805,
+   "sim_centroid_loo": 0.8352,
+   "sim_gt": 0.7939
+  },
+  "ecapa": {
+   "sim_prompt": 0.7241,
+   "sim_centroid_loo": 0.7926,
+   "sim_gt": 0.7777
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-test30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7417,
+   "sim_centroid_loo": 0.78,
+   "sim_gt": 0.7603
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8002,
+   "sim_centroid_loo": 0.8256,
+   "sim_gt": 0.7905
+  },
+  "ecapa": {
+   "sim_prompt": 0.7228,
+   "sim_centroid_loo": 0.7454,
+   "sim_gt": 0.7426
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0005-test30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6975,
+   "sim_centroid_loo": 0.7676,
+   "sim_gt": 0.7621
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7872,
+   "sim_centroid_loo": 0.8155,
+   "sim_gt": 0.777
+  },
+  "ecapa": {
+   "sim_prompt": 0.725,
+   "sim_centroid_loo": 0.7455,
+   "sim_gt": 0.74
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7485,
+   "sim_centroid_loo": 0.8694
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8583,
+   "sim_centroid_loo": 0.889
+  },
+  "ecapa": {
+   "sim_prompt": 0.7991,
+   "sim_centroid_loo": 0.8838
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8146,
+   "sim_centroid_loo": 0.8541
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8638,
+   "sim_centroid_loo": 0.8778
+  },
+  "ecapa": {
+   "sim_prompt": 0.8491,
+   "sim_centroid_loo": 0.8758
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8248,
+   "sim_centroid_loo": 0.8816
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8723,
+   "sim_centroid_loo": 0.8837
+  },
+  "ecapa": {
+   "sim_prompt": 0.8331,
+   "sim_centroid_loo": 0.8721
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7692,
+   "sim_centroid_loo": 0.8135,
+   "sim_gt": 0.7979
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7881,
+   "sim_centroid_loo": 0.8437,
+   "sim_gt": 0.7848
+  },
+  "ecapa": {
+   "sim_prompt": 0.7439,
+   "sim_centroid_loo": 0.8058,
+   "sim_gt": 0.7851
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7211,
+   "sim_centroid_loo": 0.8079,
+   "sim_gt": 0.7946
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8083,
+   "sim_centroid_loo": 0.8332,
+   "sim_gt": 0.7819
+  },
+  "ecapa": {
+   "sim_prompt": 0.7289,
+   "sim_centroid_loo": 0.7877,
+   "sim_gt": 0.7683
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7391,
+   "sim_centroid_loo": 0.7954,
+   "sim_gt": 0.7774
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8131,
+   "sim_centroid_loo": 0.8209,
+   "sim_gt": 0.7651
+  },
+  "ecapa": {
+   "sim_prompt": 0.7727,
+   "sim_centroid_loo": 0.7775,
+   "sim_gt": 0.7558
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0149-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7667,
+   "sim_centroid_loo": 0.8163,
+   "sim_gt": 0.7895
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.824,
+   "sim_centroid_loo": 0.8363,
+   "sim_gt": 0.7842
+  },
+  "ecapa": {
+   "sim_prompt": 0.7564,
+   "sim_centroid_loo": 0.764,
+   "sim_gt": 0.7437
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.604,
+   "sim_centroid_loo": 0.6728
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7142,
+   "sim_centroid_loo": 0.7161
+  },
+  "ecapa": {
+   "sim_prompt": 0.7004,
+   "sim_centroid_loo": 0.6923
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6891,
+   "sim_centroid_loo": 0.761
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7097,
+   "sim_centroid_loo": 0.781
+  },
+  "ecapa": {
+   "sim_prompt": 0.68,
+   "sim_centroid_loo": 0.7621
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7286,
+   "sim_centroid_loo": 0.7954
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7874,
+   "sim_centroid_loo": 0.8253
+  },
+  "ecapa": {
+   "sim_prompt": 0.7151,
+   "sim_centroid_loo": 0.8186
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6348,
+   "sim_centroid_loo": 0.7358,
+   "sim_gt": 0.7237
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8035,
+   "sim_centroid_loo": 0.7861,
+   "sim_gt": 0.7347
+  },
+  "ecapa": {
+   "sim_prompt": 0.6873,
+   "sim_centroid_loo": 0.7381,
+   "sim_gt": 0.706
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.5918,
+   "sim_centroid_loo": 0.6594,
+   "sim_gt": 0.6545
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7182,
+   "sim_centroid_loo": 0.7163,
+   "sim_gt": 0.6754
+  },
+  "ecapa": {
+   "sim_prompt": 0.6694,
+   "sim_centroid_loo": 0.6674,
+   "sim_gt": 0.6457
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6203,
+   "sim_centroid_loo": 0.7011,
+   "sim_gt": 0.6948
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6665,
+   "sim_centroid_loo": 0.7462,
+   "sim_gt": 0.7074
+  },
+  "ecapa": {
+   "sim_prompt": 0.5599,
+   "sim_centroid_loo": 0.6159,
+   "sim_gt": 0.5988
+  }
+ },
+ "MODEL_gsv-v4_lora30min-ep8_DATASET_ssb0609-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6746,
+   "sim_centroid_loo": 0.7405,
+   "sim_gt": 0.7169
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7667,
+   "sim_centroid_loo": 0.7919,
+   "sim_gt": 0.7417
+  },
+  "ecapa": {
+   "sim_prompt": 0.6249,
+   "sim_centroid_loo": 0.68,
+   "sim_gt": 0.6489
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7479,
+   "sim_centroid_loo": 0.8379
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8302,
+   "sim_centroid_loo": 0.8847
+  },
+  "ecapa": {
+   "sim_prompt": 0.8143,
+   "sim_centroid_loo": 0.8981
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8134,
+   "sim_centroid_loo": 0.839
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8328,
+   "sim_centroid_loo": 0.8535
+  },
+  "ecapa": {
+   "sim_prompt": 0.8455,
+   "sim_centroid_loo": 0.8825
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7423,
+   "sim_centroid_loo": 0.8343
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8254,
+   "sim_centroid_loo": 0.8717
+  },
+  "ecapa": {
+   "sim_prompt": 0.8319,
+   "sim_centroid_loo": 0.8857
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-test30-r0.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7259,
+   "sim_centroid_loo": 0.7776,
+   "sim_gt": 0.7688
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7911,
+   "sim_centroid_loo": 0.833,
+   "sim_gt": 0.7903
+  },
+  "ecapa": {
+   "sim_prompt": 0.7493,
+   "sim_centroid_loo": 0.7886,
+   "sim_gt": 0.7764
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-test30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6863,
+   "sim_centroid_loo": 0.7751,
+   "sim_gt": 0.7534
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.763,
+   "sim_centroid_loo": 0.8181,
+   "sim_gt": 0.7716
+  },
+  "ecapa": {
+   "sim_prompt": 0.7229,
+   "sim_centroid_loo": 0.8003,
+   "sim_gt": 0.7923
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-test30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7359,
+   "sim_centroid_loo": 0.7654,
+   "sim_gt": 0.7543
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7796,
+   "sim_centroid_loo": 0.8011,
+   "sim_gt": 0.7521
+  },
+  "ecapa": {
+   "sim_prompt": 0.7382,
+   "sim_centroid_loo": 0.7628,
+   "sim_gt": 0.7529
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0005-test30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6846,
+   "sim_centroid_loo": 0.7563,
+   "sim_gt": 0.7517
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7769,
+   "sim_centroid_loo": 0.8104,
+   "sim_gt": 0.7613
+  },
+  "ecapa": {
+   "sim_prompt": 0.7344,
+   "sim_centroid_loo": 0.7596,
+   "sim_gt": 0.7507
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7577,
+   "sim_centroid_loo": 0.8672
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8599,
+   "sim_centroid_loo": 0.8864
+  },
+  "ecapa": {
+   "sim_prompt": 0.8071,
+   "sim_centroid_loo": 0.8828
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8082,
+   "sim_centroid_loo": 0.8456
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.857,
+   "sim_centroid_loo": 0.8748
+  },
+  "ecapa": {
+   "sim_prompt": 0.8528,
+   "sim_centroid_loo": 0.8764
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8219,
+   "sim_centroid_loo": 0.8751
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8726,
+   "sim_centroid_loo": 0.8812
+  },
+  "ecapa": {
+   "sim_prompt": 0.8262,
+   "sim_centroid_loo": 0.8622
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7707,
+   "sim_centroid_loo": 0.8186,
+   "sim_gt": 0.7942
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.794,
+   "sim_centroid_loo": 0.8519,
+   "sim_gt": 0.7949
+  },
+  "ecapa": {
+   "sim_prompt": 0.7475,
+   "sim_centroid_loo": 0.8148,
+   "sim_gt": 0.795
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7281,
+   "sim_centroid_loo": 0.7982,
+   "sim_gt": 0.7793
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8082,
+   "sim_centroid_loo": 0.8328,
+   "sim_gt": 0.7768
+  },
+  "ecapa": {
+   "sim_prompt": 0.7363,
+   "sim_centroid_loo": 0.7915,
+   "sim_gt": 0.7694
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.743,
+   "sim_centroid_loo": 0.7924,
+   "sim_gt": 0.7685
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8132,
+   "sim_centroid_loo": 0.822,
+   "sim_gt": 0.7605
+  },
+  "ecapa": {
+   "sim_prompt": 0.7899,
+   "sim_centroid_loo": 0.794,
+   "sim_gt": 0.7666
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0149-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7632,
+   "sim_centroid_loo": 0.8077,
+   "sim_gt": 0.7837
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8299,
+   "sim_centroid_loo": 0.8343,
+   "sim_gt": 0.7789
+  },
+  "ecapa": {
+   "sim_prompt": 0.7532,
+   "sim_centroid_loo": 0.7558,
+   "sim_gt": 0.7452
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7068,
+   "sim_centroid_loo": 0.7728
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8019,
+   "sim_centroid_loo": 0.8081
+  },
+  "ecapa": {
+   "sim_prompt": 0.8013,
+   "sim_centroid_loo": 0.7957
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6597,
+   "sim_centroid_loo": 0.7376
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6769,
+   "sim_centroid_loo": 0.7602
+  },
+  "ecapa": {
+   "sim_prompt": 0.6615,
+   "sim_centroid_loo": 0.7504
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7235,
+   "sim_centroid_loo": 0.7927
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7963,
+   "sim_centroid_loo": 0.8249
+  },
+  "ecapa": {
+   "sim_prompt": 0.7342,
+   "sim_centroid_loo": 0.8174
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6588,
+   "sim_centroid_loo": 0.7449,
+   "sim_gt": 0.7316
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7941,
+   "sim_centroid_loo": 0.7931,
+   "sim_gt": 0.7398
+  },
+  "ecapa": {
+   "sim_prompt": 0.6929,
+   "sim_centroid_loo": 0.7517,
+   "sim_gt": 0.7123
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6414,
+   "sim_centroid_loo": 0.7291,
+   "sim_gt": 0.7172
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7803,
+   "sim_centroid_loo": 0.7796,
+   "sim_gt": 0.7297
+  },
+  "ecapa": {
+   "sim_prompt": 0.7108,
+   "sim_centroid_loo": 0.7154,
+   "sim_gt": 0.6791
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.5996,
+   "sim_centroid_loo": 0.6749,
+   "sim_gt": 0.6646
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6382,
+   "sim_centroid_loo": 0.7243,
+   "sim_gt": 0.6838
+  },
+  "ecapa": {
+   "sim_prompt": 0.5444,
+   "sim_centroid_loo": 0.6073,
+   "sim_gt": 0.5877
+  }
+ },
+ "MODEL_gsv-v4_lora5min-ep8_DATASET_ssb0609-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6739,
+   "sim_centroid_loo": 0.7352,
+   "sim_gt": 0.7115
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7772,
+   "sim_centroid_loo": 0.7904,
+   "sim_gt": 0.7426
+  },
+  "ecapa": {
+   "sim_prompt": 0.6553,
+   "sim_centroid_loo": 0.7011,
+   "sim_gt": 0.6525
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7369,
+   "sim_centroid_loo": 0.8195
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8115,
+   "sim_centroid_loo": 0.8341
+  },
+  "ecapa": {
+   "sim_prompt": 0.8091,
+   "sim_centroid_loo": 0.8729
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7996,
+   "sim_centroid_loo": 0.8138
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8254,
+   "sim_centroid_loo": 0.8403
+  },
+  "ecapa": {
+   "sim_prompt": 0.8268,
+   "sim_centroid_loo": 0.8555
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7374,
+   "sim_centroid_loo": 0.8201
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8106,
+   "sim_centroid_loo": 0.8168
+  },
+  "ecapa": {
+   "sim_prompt": 0.8378,
+   "sim_centroid_loo": 0.8625
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30-r0.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7106,
+   "sim_centroid_loo": 0.7527,
+   "sim_gt": 0.7218
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7847,
+   "sim_centroid_loo": 0.7945,
+   "sim_gt": 0.7367
+  },
+  "ecapa": {
+   "sim_prompt": 0.7471,
+   "sim_centroid_loo": 0.7803,
+   "sim_gt": 0.7425
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6558,
+   "sim_centroid_loo": 0.7352,
+   "sim_gt": 0.7121
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7367,
+   "sim_centroid_loo": 0.7703,
+   "sim_gt": 0.724
+  },
+  "ecapa": {
+   "sim_prompt": 0.6952,
+   "sim_centroid_loo": 0.7503,
+   "sim_gt": 0.7304
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7082,
+   "sim_centroid_loo": 0.7385,
+   "sim_gt": 0.7133
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7598,
+   "sim_centroid_loo": 0.7702,
+   "sim_gt": 0.7228
+  },
+  "ecapa": {
+   "sim_prompt": 0.7193,
+   "sim_centroid_loo": 0.7338,
+   "sim_gt": 0.7123
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0005-test30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6635,
+   "sim_centroid_loo": 0.7311,
+   "sim_gt": 0.7099
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7518,
+   "sim_centroid_loo": 0.7409,
+   "sim_gt": 0.6856
+  },
+  "ecapa": {
+   "sim_prompt": 0.7333,
+   "sim_centroid_loo": 0.7325,
+   "sim_gt": 0.7025
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7507,
+   "sim_centroid_loo": 0.8504
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8296,
+   "sim_centroid_loo": 0.8431
+  },
+  "ecapa": {
+   "sim_prompt": 0.7794,
+   "sim_centroid_loo": 0.8643
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.8008,
+   "sim_centroid_loo": 0.8341
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8421,
+   "sim_centroid_loo": 0.8178
+  },
+  "ecapa": {
+   "sim_prompt": 0.8409,
+   "sim_centroid_loo": 0.8386
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7971,
+   "sim_centroid_loo": 0.8388
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8299,
+   "sim_centroid_loo": 0.8247
+  },
+  "ecapa": {
+   "sim_prompt": 0.8222,
+   "sim_centroid_loo": 0.8333
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7248,
+   "sim_centroid_loo": 0.7613,
+   "sim_gt": 0.7263
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7656,
+   "sim_centroid_loo": 0.7772,
+   "sim_gt": 0.7131
+  },
+  "ecapa": {
+   "sim_prompt": 0.7185,
+   "sim_centroid_loo": 0.7754,
+   "sim_gt": 0.7391
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6971,
+   "sim_centroid_loo": 0.7731,
+   "sim_gt": 0.7321
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7668,
+   "sim_centroid_loo": 0.7744,
+   "sim_gt": 0.7121
+  },
+  "ecapa": {
+   "sim_prompt": 0.691,
+   "sim_centroid_loo": 0.7501,
+   "sim_gt": 0.7125
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7126,
+   "sim_centroid_loo": 0.7606,
+   "sim_gt": 0.7223
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7799,
+   "sim_centroid_loo": 0.7418,
+   "sim_gt": 0.686
+  },
+  "ecapa": {
+   "sim_prompt": 0.7619,
+   "sim_centroid_loo": 0.7418,
+   "sim_gt": 0.7052
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0149-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7056,
+   "sim_centroid_loo": 0.7435,
+   "sim_gt": 0.7001
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7814,
+   "sim_centroid_loo": 0.7698,
+   "sim_gt": 0.704
+  },
+  "ecapa": {
+   "sim_prompt": 0.7207,
+   "sim_centroid_loo": 0.6997,
+   "sim_gt": 0.6656
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-hard30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7091,
+   "sim_centroid_loo": 0.7604
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7931,
+   "sim_centroid_loo": 0.7618
+  },
+  "ecapa": {
+   "sim_prompt": 0.8097,
+   "sim_centroid_loo": 0.7751
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-hard30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.6784,
+   "sim_centroid_loo": 0.6746
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7372,
+   "sim_centroid_loo": 0.6897
+  },
+  "ecapa": {
+   "sim_prompt": 0.7005,
+   "sim_centroid_loo": 0.6636
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-hard30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7198,
+   "sim_centroid_loo": 0.7794
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.804,
+   "sim_centroid_loo": 0.7901
+  },
+  "ecapa": {
+   "sim_prompt": 0.7479,
+   "sim_centroid_loo": 0.7755
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6106,
+   "sim_centroid_loo": 0.6875,
+   "sim_gt": 0.6673
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7697,
+   "sim_centroid_loo": 0.7333,
+   "sim_gt": 0.6717
+  },
+  "ecapa": {
+   "sim_prompt": 0.664,
+   "sim_centroid_loo": 0.7066,
+   "sim_gt": 0.6498
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6175,
+   "sim_centroid_loo": 0.6645,
+   "sim_gt": 0.6424
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7506,
+   "sim_centroid_loo": 0.712,
+   "sim_gt": 0.6566
+  },
+  "ecapa": {
+   "sim_prompt": 0.6908,
+   "sim_centroid_loo": 0.6656,
+   "sim_gt": 0.6232
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.597,
+   "sim_centroid_loo": 0.604,
+   "sim_gt": 0.5866
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6659,
+   "sim_centroid_loo": 0.629,
+   "sim_gt": 0.5857
+  },
+  "ecapa": {
+   "sim_prompt": 0.5327,
+   "sim_centroid_loo": 0.481,
+   "sim_gt": 0.4614
+  }
+ },
+ "MODEL_gsv-v4_zeroshot_DATASET_ssb0609-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6513,
+   "sim_centroid_loo": 0.7078,
+   "sim_gt": 0.6742
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.776,
+   "sim_centroid_loo": 0.7484,
+   "sim_gt": 0.6879
+  },
+  "ecapa": {
+   "sim_prompt": 0.6399,
+   "sim_centroid_loo": 0.6408,
+   "sim_gt": 0.5919
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30-r0.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7505,
+   "sim_centroid_loo": 0.8233,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8386,
+   "sim_centroid_loo": 0.8819,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.758,
+   "sim_centroid_loo": 0.839,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30-r1.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7229,
+   "sim_centroid_loo": 0.8233,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8033,
+   "sim_centroid_loo": 0.8819,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7316,
+   "sim_centroid_loo": 0.839,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30-r2.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7785,
+   "sim_centroid_loo": 0.8233,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8487,
+   "sim_centroid_loo": 0.8819,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7853,
+   "sim_centroid_loo": 0.839,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0005-test30-r3.jsonl": {
+  "n": 30,
+  "wavlm": {
+   "sim_prompt": 0.7418,
+   "sim_centroid_loo": 0.8233,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8183,
+   "sim_centroid_loo": 0.8819,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7647,
+   "sim_centroid_loo": 0.839,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0149-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7869,
+   "sim_centroid_loo": 0.8483,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7914,
+   "sim_centroid_loo": 0.8779,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7561,
+   "sim_centroid_loo": 0.8345,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0149-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7266,
+   "sim_centroid_loo": 0.8483,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8167,
+   "sim_centroid_loo": 0.8779,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.736,
+   "sim_centroid_loo": 0.8345,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0149-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7696,
+   "sim_centroid_loo": 0.8483,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7975,
+   "sim_centroid_loo": 0.8779,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7688,
+   "sim_centroid_loo": 0.8345,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0149-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7722,
+   "sim_centroid_loo": 0.8483,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7993,
+   "sim_centroid_loo": 0.8779,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.7297,
+   "sim_centroid_loo": 0.8345,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0609-test50-r0.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6952,
+   "sim_centroid_loo": 0.8209,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.8047,
+   "sim_centroid_loo": 0.8744,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.693,
+   "sim_centroid_loo": 0.7916,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0609-test50-r1.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.6927,
+   "sim_centroid_loo": 0.8209,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7934,
+   "sim_centroid_loo": 0.8744,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.6864,
+   "sim_centroid_loo": 0.7916,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0609-test50-r2.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.581,
+   "sim_centroid_loo": 0.8209,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.6319,
+   "sim_centroid_loo": 0.8744,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.4886,
+   "sim_centroid_loo": 0.7916,
+   "sim_gt": 1.0
+  }
+ },
+ "MODEL_real-recording_DATASET_ssb0609-test50-r3.jsonl": {
+  "n": 50,
+  "wavlm": {
+   "sim_prompt": 0.7021,
+   "sim_centroid_loo": 0.8209,
+   "sim_gt": 1.0
+  },
+  "eres2netv2": {
+   "sim_prompt": 0.7673,
+   "sim_centroid_loo": 0.8744,
+   "sim_gt": 1.0
+  },
+  "ecapa": {
+   "sim_prompt": 0.6111,
+   "sim_centroid_loo": 0.7916,
+   "sim_gt": 1.0
+  }
+ }
+}

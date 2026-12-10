@@ -1,0 +1,38 @@
+{
+ "SSB0005_1min": [
+  "w3b_ssb0005_1min-e15.ckpt",
+  "w3b_ssb0005_1min_ep8_e8_s728_l32.pth"
+ ],
+ "SSB0005_5min": [
+  "w3b_ssb0005_5min-e15.ckpt",
+  "w3b_ssb0005_5min_ep8_e8_s944_l32.pth"
+ ],
+ "SSB0005_30min": [
+  "w3b_ssb0005_30min-e15.ckpt",
+  "w3b_ssb0005_30min_ep8_e8_s2768_l32.pth"
+ ],
+ "SSB0609_1min": [
+  "w3c_ssb0609_1min-e15.ckpt",
+  "w3c_ssb0609_1min_e8_s720_l32.pth"
+ ],
+ "SSB0609_5min": [
+  "w3c_ssb0609_5min-e15.ckpt",
+  "w3c_ssb0609_5min_e8_s1040_l32.pth"
+ ],
+ "SSB0609_30min": [
+  "w3c_ssb0609_30min-e15.ckpt",
+  "w3c_ssb0609_30min_e8_s2992_l32.pth"
+ ],
+ "SSB0149_1min": [
+  "w3c_ssb0149_1min-e15.ckpt",
+  "w3c_ssb0149_1min_e8_s768_l32.pth"
+ ],
+ "SSB0149_5min": [
+  "w3c_ssb0149_5min-e15.ckpt",
+  "w3c_ssb0149_5min_e8_s1056_l32.pth"
+ ],
+ "SSB0149_30min": [
+  "w3c_ssb0149_30min-e15.ckpt",
+  "w3c_ssb0149_30min_e8_s2936_l32.pth"
+ ]
+}
