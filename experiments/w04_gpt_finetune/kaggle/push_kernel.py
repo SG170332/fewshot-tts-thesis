@@ -17,6 +17,10 @@ ap.add_argument("--log", default=None); ap.add_argument("--zip", default=None)
 ap.add_argument("--interval", type=int, default=300); ap.add_argument("--max-resubmit", type=int, default=30)
 ap.add_argument("--watch-only", action="store_true")
 ap.add_argument("--extra", action="append", default=[], help="一并写到 /content 的源文件，可重复")
+ap.add_argument("--raw", action="store_true", help="不套 kaggle_wrapper.py，直接以运行脚本为 kernel（脚本中的 \"__MAIN_SRC__\" 换成 --main-src 的源码）")
+ap.add_argument("--main-src", default=None)
+ap.add_argument("--kernel-source", action="append", default=[], help="挂载其他 kernel 的输出，如 用户名/thesis-w4-frzgpt")
+ap.add_argument("--no-dataset", action="store_true")
 a = ap.parse_args()
 
 user = a.dataset.split("/")[0]; slug = f"{user}/{a.kernel}"
@@ -30,17 +34,24 @@ def kaggle(*args, check=True):
     return (p.stdout + p.stderr).strip()
 
 def build():
+    if a.raw:
+        src = script.read_text("utf-8")
+        if a.main_src: src = src.replace('"__MAIN_SRC__"', json.dumps(Path(a.main_src).read_text("utf-8"), ensure_ascii=False))
+        return write(src)
     src = (HERE / "kaggle_wrapper.py").read_text("utf-8")
     src = (src.replace('"__RUN_NAME__"', json.dumps(script.name))
               .replace('"__RUN_SRC__"', json.dumps(script.read_text("utf-8"), ensure_ascii=False))
               .replace('"__EXTRA__"', json.dumps({Path(f).name: Path(f).read_text("utf-8") for f in a.extra}, ensure_ascii=False))
               .replace('"__LOG__"', json.dumps(log)).replace('"__ZIP__"', json.dumps(zp)))
+    return write(src)
+
+def write(src):
     d = HERE / "_kaggle_kernel" / a.kernel; d.mkdir(parents=True, exist_ok=True)
     (d / "kernel.py").write_text(src, "utf-8")
     (d / "kernel-metadata.json").write_text(json.dumps({
         "id": slug, "title": a.kernel, "code_file": "kernel.py", "language": "python", "kernel_type": "script",
         "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
-        "dataset_sources": [a.dataset], "competition_sources": [], "kernel_sources": []}, indent=1), "utf-8")
+        "dataset_sources": [] if a.no_dataset else [a.dataset], "competition_sources": [], "kernel_sources": a.kernel_source}, indent=1), "utf-8")
     return d
 
 def status():

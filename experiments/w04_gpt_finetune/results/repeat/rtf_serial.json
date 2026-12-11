@@ -1,0 +1,22 @@
+{
+  "gsv-v4_zeroshot": {
+    "n": 20,
+    "rtf_total": 0.9234,
+    "rtf_mean": 0.991
+  },
+  "gsv-v4_lora5min-ep8": {
+    "n": 20,
+    "rtf_total": 0.8668,
+    "rtf_mean": 0.8987
+  },
+  "gsv-v4_lora5min-ep8-frzgpt": {
+    "n": 20,
+    "rtf_total": 0.9617,
+    "rtf_mean": 1.0324
+  },
+  "gsv-v4_lora5min-ep8-gptlora-lr1e-4": {
+    "n": 20,
+    "rtf_total": 0.8979,
+    "rtf_mean": 0.9582
+  }
+}

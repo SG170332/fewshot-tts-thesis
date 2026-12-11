@@ -7,7 +7,12 @@
 2. **GPT LoRA**（round2）：给 GPT 部分实现 LoRA，在 1 名说话人、1 档数据上跑通：能训练、合并后能推理、与第三周流程衔接无误。
    同时用第三周配置、同一随机种子重训一次全量 GPT，与第三周的权重比较，检验固定种子能否复现（任务书基础要求 (4)），并记录训练耗时与显存。
 
-三种处理方式（全量 / 冻结 / LoRA）在 3 人 × 1/5/30 分钟上的完整对比放在第五周。
+3. **补齐实验**（round3，`kaggle/round3_repeat/run_repeat.py`）：
+   - 固定种子重复实验：同一 Kaggle T4、seed 1234，GPT 全量、GPT LoRA（3 人 × 5 分钟）与 SoVITS LoRA（SSB0609 × 5 分钟）各训两次，逐张量比较权重；全量 GPT 另与第三周 A100 权重比较；记录耗时与显存。
+   - 冻结 GPT 补 1 分钟档；GPT LoRA（lr 1e-4）扩到 3 名说话人；串行 RTF（SSB0609、参考 r1、测试集前 20 句）。
+4. **Whisper 补算**（round4，`kaggle/round4_taskbook/run_taskbook.py`）：任务书口径（Whisper large-v3 CER、ECAPA SECS），挂载前几次任务的输出重算。
+
+三种处理方式（全量 / 冻结 / LoRA）在 3 人 × 1/5/30 分钟上、统一在 T4 上训练的完整对比放在第五周。
 
 ## 设置
 
@@ -39,6 +44,8 @@ LoRA 的 B 矩阵初始为 0，用它几乎不更新）；单卡 DDP（数据模
 |---|---|---|
 | 表 5、表 6 冻结 GPT 对比 | `kaggle/round1_freeze_gpt`，结果 `results/freeze/` | `python analysis/summarize_freeze.py` |
 | 表 7 GPT LoRA 跑通、固定种子重训 | `kaggle/round2_gpt_lora`，结果 `results/gpt_lora/` | `python analysis/summarize_gpt_lora.py` |
+| 周报表 2 的 1 分钟行、表 4（3 人）、固定种子重复实验、RTF | `kaggle/round3_repeat`，结果 `results/repeat/` | `python analysis/summarize_repeat.py` |
+| Whisper CER（任务书口径） | `kaggle/round4_taskbook`，结果在各 `results/*/eval/taskbook_metrics.json` | 同上各脚本（`load` 自动读取） |
 
 命令在仓库根目录执行时，路径前加 `experiments/w04_gpt_finetune/`。全量 GPT 与零样本的结果取自 `experiments/w04_ref_sensitivity/results/`。
 
@@ -52,15 +59,19 @@ Kaggle 脚本任务只能上传一个代码文件，`push_kernel.py` 把运行�
 |---|---|---|
 | 冻结 GPT | `python push_kernel.py round1_freeze_gpt/run_freeze_gpt.py thesis-w4-frzgpt --log run_frzgpt.log --zip results_frzgpt.zip` | 约 2.5 h |
 | GPT LoRA | `python push_kernel.py round2_gpt_lora/run_gpt_lora.py thesis-w4-gptlora --log run_gptlora.log --zip results_gptlora.zip --extra round2_gpt_lora/s1_train_lora.py --extra round2_gpt_lora/gpt_lora.py` | 约 1.5 h |
+| 补齐实验 | `python push_kernel.py round3_repeat/run_repeat.py thesis-w4-repeat --log run_repeat.log --zip results_repeat.zip --extra round3_repeat/s1_train_lora.py --extra round3_repeat/gpt_lora.py` | 约 2 h |
+| Whisper 补算 | `python push_kernel.py round4_taskbook/run_taskbook.py thesis-w4-taskbook2 --raw --main-src round1_freeze_gpt/run_freeze_gpt.py --kernel-source <用户名>/thesis-w4-repeat --no-dataset`（`RUNS` 与 `--kernel-source` 按要补算的任务改） | 约 45 min |
 
 结果：`kaggle kernels output <用户名>/<kernel 名> -p <目录>`，得到 `outputs/results_*.zip`（含合成音频）。
 
 ## 大文件位置
 
-合成音频与 GPT 权重在 Kaggle 任务的输出里（`sdgc233/thesis-w4-frzgpt`、`sdgc233/thesis-w4-gptlora`）；非音频结果已入库，并同步到 Drive `MyDrive/GPT-SoVITS-Outputs/w04/`。
+合成音频与 GPT 权重在 Kaggle 任务的输出里（`sdgc233/thesis-w4-frzgpt`、`sdgc233/thesis-w4-gptlora`、`sdgc233/thesis-w4-repeat`）；非音频结果已入库，并同步到 Drive `MyDrive/GPT-SoVITS-Outputs/w04/`。
 
 ## 已知问题
 
-- 任务书口径的 Whisper CER 与 ECAPA SECS 这一步（`6b_taskbook`）在 Kaggle 上因 CUDA 12 运行库探测失败而跳过，与参考音频实验相同；
-  ECAPA 相似度由说话人嵌入一步给出，主指标 Paraformer CER 不受影响。Whisper CER 之后统一补算。
-- 并行合成拉长了每句耗时，不计算 RTF。
+- 任务书口径的 Whisper 评测（`6b_taskbook`）在 Kaggle 上先后因 CUDA 12 运行库路径（`nvidia.cublas.lib` 是命名空间包，没有 `__file__`）
+  和评测环境缺 `zhconv` 失败，均已修正，并由 round4 补算。
+- 固定种子在同一种 GPU 上也不能完全复现：GPT 部分 SSB0609、SSB0149 两次权重逐位相同，SSB0005 有微小差异；SoVITS LoRA 两次权重不同。
+  原因待查（可能是 CUDA 非确定性算子），对合成结果的影响未测。
+- round1、round2 并行合成拉长了每句耗时，不计算 RTF；RTF 由 round3 串行单独测量。

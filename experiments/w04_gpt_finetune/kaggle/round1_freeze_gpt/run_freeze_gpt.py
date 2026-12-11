@@ -477,7 +477,7 @@ def s6c_paraformer(gpu=0):
 def s6_eval_env():
     sh(f"""
 set -e
-pip install -q "transformers==5.25.1" accelerate speechbrain faster-whisper kaldialign regex soundfile librosa huggingface_hub nvidia-cublas-cu12 'nvidia-cudnn-cu12==9.*'
+pip install -q "transformers==5.25.1" accelerate speechbrain faster-whisper kaldialign regex zhconv soundfile librosa huggingface_hub nvidia-cublas-cu12 'nvidia-cudnn-cu12==9.*'
 python -c "import torchaudio" 2>/dev/null || pip install -q torchaudio
 cd /content && ( [ -d open-tts-leaderboard ] || git clone -q https://github.com/huggingface/open-tts-leaderboard.git ) && cd open-tts-leaderboard && git checkout -q {LB_COMMIT}
 cd /content && ( [ -d 3D-Speaker ] || git clone -q https://github.com/modelscope/3D-Speaker.git ) && cd 3D-Speaker && git checkout -q {SPEAKERLAB_COMMIT}

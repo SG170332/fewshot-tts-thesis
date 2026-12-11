@@ -1,0 +1,7 @@
+{
+ "a": "w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt",
+ "b": "w4r_ssb0149_5min_gptlora_lr1e-4_b-e15.ckpt",
+ "tensors": 295,
+ "identical_tensors": 295,
+ "max_abs_diff": 0.0
+}

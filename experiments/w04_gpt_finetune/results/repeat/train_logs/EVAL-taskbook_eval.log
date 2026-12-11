@@ -1,0 +1,26 @@
+ASR backend: faster-whisper large-v3 cuda fp16
+
+--- STDERR ---
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Could not parse CUDA device string 'cuda': not enough values to unpack (expected 2, got 1). Falling back to device 0.
+Traceback (most recent call last):
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 104, in _to_simplified
+    from zhconv import convert
+ModuleNotFoundError: No module named 'zhconv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/taskbook_eval.py", line 36, in <module>
+    hyp = "".join(s.text for s in segs); ref, h = norm(r["text"]), norm(hyp)
+                                                  ~~~~^^^^^^^^^^^
+  File "/content/taskbook_eval.py", line 25, in norm
+    def norm(s): return list(cjk_normalizer(s, language="zh").replace(" ", ""))
+                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 167, in cjk_normalizer
+    text = _to_simplified(text)
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 106, in _to_simplified
+    raise ImportError(
+    ...<3 lines>...
+    ) from e
+ImportError: Scoring Chinese requires `zhconv` to fold traditional characters to simplified before alignment (matching seed-tts-eval's run_wer.py). Install it with `pip install zhconv`.

@@ -1,0 +1,403 @@
+Loading Text2Semantic weights from GPT_SoVITS/pretrained_models/s1v3.ckpt
+Removing weight norm...
+loading vocoder <All keys matched successfully>
+Loading VITS weights from GPT_SoVITS/pretrained_models/gsv-v4-pretrained/s2Gv4.pth. <All keys matched successfully>
+Loading BERT weights from GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large
+Loading CNHuBERT weights from GPT_SoVITS/pretrained_models/chinese-hubert-base
+MODEL LOADED
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+给我开启空调温度到二十。
+Actual Input Target Text (after sentence segmentation):
+['给我开启空调温度到二十。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['给我开启空调温度到二十.']
+############ Predict Semantic Token ############
+[INFO] Loading Text2Semantic Weights from GPT_SoVITS/pretrained_models/s1v3.ckpt
+with torch_static_cuda_graph Backend                                            
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+4.062	0.062	1.914	2.968
+gsv-v4_zeroshot ssb0609-rtf20-r1 0 9.31 s 3.08 s audio
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+五男孩儿去玩水一人溺亡小伙伴儿将其物品扔掉隐瞒。
+Actual Input Target Text (after sentence segmentation):
+['五男孩儿去玩水一人溺亡小伙伴儿将其物品扔掉隐瞒。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['五男孩儿去玩水一人溺亡小伙伴儿将其物品扔掉隐瞒.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 95
+0.000	0.031	0.914	5.021
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+新京报这些数字并不能真实反映三公消费。
+Actual Input Target Text (after sentence segmentation):
+['新京报这些数字并不能真实反映三公消费。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['新京报这些数字并不能真实反映三公消费.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 318
+0.000	0.027	0.834	3.255
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+昆凌晒菜单把宝宝养大大娱乐频道。
+Actual Input Target Text (after sentence segmentation):
+['昆凌晒菜单把宝宝养大大娱乐频道。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['昆凌晒菜单把宝宝养大大娱乐频道.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 82
+0.000	0.029	0.806	3.303
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+京华时报记者卫张宁昨日下午两点左右。
+Actual Input Target Text (after sentence segmentation):
+['京华时报记者卫张宁昨日下午两点左右。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['京华时报记者卫张宁昨日下午两点左右.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 24
+0.000	0.030	0.781	3.278
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+因为此前公布的一些数据。
+Actual Input Target Text (after sentence segmentation):
+['因为此前公布的一些数据。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['因为此前公布的一些数据.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.024	0.498	1.657
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+帮我打开空调温度到二十四。
+Actual Input Target Text (after sentence segmentation):
+['帮我打开空调温度到二十四。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['帮我打开空调温度到二十四.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.508	1.682
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+在展馆内展示了大量的工业用途机器人。
+Actual Input Target Text (after sentence segmentation):
+['在展馆内展示了大量的工业用途机器人。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在展馆内展示了大量的工业用途机器人.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 166
+0.000	0.028	0.791	3.275
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+那么你既有的竞争优势。
+Actual Input Target Text (after sentence segmentation):
+['那么你既有的竞争优势。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['那么你既有的竞争优势.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.381	1.689
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+还我情真。
+Actual Input Target Text (after sentence segmentation):
+['还我情真。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['还我情真.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.024	0.211	1.689
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+五年被淹七次一楼居民怒告楼上六家赔钱。
+Actual Input Target Text (after sentence segmentation):
+['五年被淹七次一楼居民怒告楼上六家赔钱。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['五年被淹七次一楼居民怒告楼上六家赔钱.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.030	0.707	1.689
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+在之前发布的第一张剧照中。
+Actual Input Target Text (after sentence segmentation):
+['在之前发布的第一张剧照中。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在之前发布的第一张剧照中.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.476	1.673
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+北京的冰球比赛曾经非常火爆。
+Actual Input Target Text (after sentence segmentation):
+['北京的冰球比赛曾经非常火爆。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['北京的冰球比赛曾经非常火爆.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.027	0.598	1.700
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+帮我调到空调温度到二十。
+Actual Input Target Text (after sentence segmentation):
+['帮我调到空调温度到二十。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['帮我调到空调温度到二十.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.028	0.451	1.682
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+比如乒乓球机器人可以发出各种角度刁钻的球。
+Actual Input Target Text (after sentence segmentation):
+['比如乒乓球机器人可以发出各种角度刁钻的球。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['比如乒乓球机器人可以发出各种角度刁钻的球.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.031	0.775	1.722
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+被称为房地产行业的互联网。
+Actual Input Target Text (after sentence segmentation):
+['被称为房地产行业的互联网。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['被称为房地产行业的互联网.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 262
+0.000	0.027	0.873	3.328
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+在天猫开辟双十一购房专区。
+Actual Input Target Text (after sentence segmentation):
+['在天猫开辟双十一购房专区。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在天猫开辟双十一购房专区.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.521	1.697
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+他们项目锁定的主要客户群就是有海外置业需求的华人。
+Actual Input Target Text (after sentence segmentation):
+['他们项目锁定的主要客户群就是有海外置业需求的华人。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['他们项目锁定的主要客户群就是有海外置业需求的华人.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 98
+0.000	0.028	0.975	3.358
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+而非为了盗窃。
+Actual Input Target Text (after sentence segmentation):
+['而非为了盗窃。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['而非为了盗窃.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.319	1.721
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 五毛一盒儿的烟中小学生抽着玩儿中华骆驼都有。
+############ Segment Text ############
+Actual Input Target Text:
+一名内地男子四月三日涉嫌企图闯入李嘉诚的豪宅。
+Actual Input Target Text (after sentence segmentation):
+['一名内地男子四月三日涉嫌企图闯入李嘉诚的豪宅。']
+############ Extract Text BERT Features ############
+############ 推理 ############
+Processed text from the frontend (per sentence): ['一名内地男子四月三日涉嫌企图闯入李嘉诚的豪宅.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 15
+0.000	0.034	0.838	3.301
+INFER DONE gsv-v4_zeroshot
+
+--- STDERR ---
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 16.71it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 32.96it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 38.27it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 35.26it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 33.78it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 42.74it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 40.50it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 37.41it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 39.58it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 42.55it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 34.18it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 41.84it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 38.72it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 36.63it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 33.73it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 37.83it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 38.85it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 36.42it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 39.32it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00, 30.42it/s]

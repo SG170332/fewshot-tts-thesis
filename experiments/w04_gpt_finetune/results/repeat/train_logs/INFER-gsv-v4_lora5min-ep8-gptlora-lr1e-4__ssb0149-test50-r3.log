@@ -1,0 +1,876 @@
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading Text2Semantic weights from /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt
+Removing weight norm...
+loading vocoder <All keys matched successfully>
+Loading VITS pretrained weights from /content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e8_s1056_l32.pth. <All keys matched successfully>
+Loading LoRA weights from /content/GPT-SoVITS/SoVITS_weights_v4/w3c_ssb0149_5min_e8_s1056_l32.pth. _IncompatibleKeys(missing_keys=['enc_p.ssl_proj.weight', 'enc_p.ssl_proj.bias', 'enc_p.encoder_ssl.attn_layers.0.emb_rel_k', 'enc_p.encoder_ssl.attn_layers.0.emb_rel_v', 'enc_p.encoder_ssl.attn_layers.0.conv_q.weight', 'enc_p.encoder_ssl.attn_layers.0.conv_q.bias', 'enc_p.encoder_ssl.attn_layers.0.conv_k.weight', 'enc_p.encoder_ssl.attn_layers.0.conv_k.bias', 'enc_p.encoder_ssl.attn_layers.0.conv_v.weight', 'enc_p.encoder_ssl.attn_layers.0.conv_v.bias', 'enc_p.encoder_ssl.attn_layers.0.conv_o.weight', 'enc_p.encoder_ssl.attn_layers.0.conv_o.bias', 'enc_p.encoder_ssl.attn_layers.1.emb_rel_k', 'enc_p.encoder_ssl.attn_layers.1.emb_rel_v', 'enc_p.encoder_ssl.attn_layers.1.conv_q.weight', 'enc_p.encoder_ssl.attn_layers.1.conv_q.bias', 'enc_p.encoder_ssl.attn_layers.1.conv_k.weight', 'enc_p.encoder_ssl.attn_layers.1.conv_k.bias', 'enc_p.encoder_ssl.attn_layers.1.conv_v.weight', 'enc_p.encoder_ssl.attn_layers.1.conv_v.bias', 'enc_p.encoder_ssl.attn_layers.1.conv_o.weight', 'enc_p.encoder_ssl.attn_layers.1.conv_o.bias', 'enc_p.encoder_ssl.attn_layers.2.emb_rel_k', 'enc_p.encoder_ssl.attn_layers.2.emb_rel_v', 'enc_p.encoder_ssl.attn_layers.2.conv_q.weight', 'enc_p.encoder_ssl.attn_layers.2.conv_q.bias', 'enc_p.encoder_ssl.attn_layers.2.conv_k.weight', 'enc_p.encoder_ssl.attn_layers.2.conv_k.bias', 'enc_p.encoder_ssl.attn_layers.2.conv_v.weight', 'enc_p.encoder_ssl.attn_layers.2.conv_v.bias', 'enc_p.encoder_ssl.attn_layers.2.conv_o.weight', 'enc_p.encoder_ssl.attn_layers.2.conv_o.bias', 'enc_p.encoder_ssl.norm_layers_1.0.gamma', 'enc_p.encoder_ssl.norm_layers_1.0.beta', 'enc_p.encoder_ssl.norm_layers_1.1.gamma', 'enc_p.encoder_ssl.norm_layers_1.1.beta', 'enc_p.encoder_ssl.norm_layers_1.2.gamma', 'enc_p.encoder_ssl.norm_layers_1.2.beta', 'enc_p.encoder_ssl.ffn_layers.0.conv_1.weight', 'enc_p.encoder_ssl.ffn_layers.0.conv_1.bias', 'enc_p.encoder_ssl.ffn_layers.0.conv_2.weight', 'enc_p.encoder_ssl.ffn_layers.0.conv_2.bias', 'enc_p.encoder_ssl.ffn_layers.1.conv_1.weight', 'enc_p.encoder_ssl.ffn_layers.1.conv_1.bias', 'enc_p.encoder_ssl.ffn_layers.1.conv_2.weight', 'enc_p.encoder_ssl.ffn_layers.1.conv_2.bias', 'enc_p.encoder_ssl.ffn_layers.2.conv_1.weight', 'enc_p.encoder_ssl.ffn_layers.2.conv_1.bias', 'enc_p.encoder_ssl.ffn_layers.2.conv_2.weight', 'enc_p.encoder_ssl.ffn_layers.2.conv_2.bias', 'enc_p.encoder_ssl.norm_layers_2.0.gamma', 'enc_p.encoder_ssl.norm_layers_2.0.beta', 'enc_p.encoder_ssl.norm_layers_2.1.gamma', 'enc_p.encoder_ssl.norm_layers_2.1.beta', 'enc_p.encoder_ssl.norm_layers_2.2.gamma', 'enc_p.encoder_ssl.norm_layers_2.2.beta', 'enc_p.encoder_text.attn_layers.0.emb_rel_k', 'enc_p.encoder_text.attn_layers.0.emb_rel_v', 'enc_p.encoder_text.attn_layers.0.conv_q.weight', 'enc_p.encoder_text.attn_layers.0.conv_q.bias', 'enc_p.encoder_text.attn_layers.0.conv_k.weight', 'enc_p.encoder_text.attn_layers.0.conv_k.bias', 'enc_p.encoder_text.attn_layers.0.conv_v.weight', 'enc_p.encoder_text.attn_layers.0.conv_v.bias', 'enc_p.encoder_text.attn_layers.0.conv_o.weight', 'enc_p.encoder_text.attn_layers.0.conv_o.bias', 'enc_p.encoder_text.attn_layers.1.emb_rel_k', 'enc_p.encoder_text.attn_layers.1.emb_rel_v', 'enc_p.encoder_text.attn_layers.1.conv_q.weight', 'enc_p.encoder_text.attn_layers.1.conv_q.bias', 'enc_p.encoder_text.attn_layers.1.conv_k.weight', 'enc_p.encoder_text.attn_layers.1.conv_k.bias', 'enc_p.encoder_text.attn_layers.1.conv_v.weight', 'enc_p.encoder_text.attn_layers.1.conv_v.bias', 'enc_p.encoder_text.attn_layers.1.conv_o.weight', 'enc_p.encoder_text.attn_layers.1.conv_o.bias', 'enc_p.encoder_text.attn_layers.2.emb_rel_k', 'enc_p.encoder_text.attn_layers.2.emb_rel_v', 'enc_p.encoder_text.attn_layers.2.conv_q.weight', 'enc_p.encoder_text.attn_layers.2.conv_q.bias', 'enc_p.encoder_text.attn_layers.2.conv_k.weight', 'enc_p.encoder_text.attn_layers.2.conv_k.bias', 'enc_p.encoder_text.attn_layers.2.conv_v.weight', 'enc_p.encoder_text.attn_layers.2.conv_v.bias', 'enc_p.encoder_text.attn_layers.2.conv_o.weight', 'enc_p.encoder_text.attn_layers.2.conv_o.bias', 'enc_p.encoder_text.attn_layers.3.emb_rel_k', 'enc_p.encoder_text.attn_layers.3.emb_rel_v', 'enc_p.encoder_text.attn_layers.3.conv_q.weight', 'enc_p.encoder_text.attn_layers.3.conv_q.bias', 'enc_p.encoder_text.attn_layers.3.conv_k.weight', 'enc_p.encoder_text.attn_layers.3.conv_k.bias', 'enc_p.encoder_text.attn_layers.3.conv_v.weight', 'enc_p.encoder_text.attn_layers.3.conv_v.bias', 'enc_p.encoder_text.attn_layers.3.conv_o.weight', 'enc_p.encoder_text.attn_layers.3.conv_o.bias', 'enc_p.encoder_text.attn_layers.4.emb_rel_k', 'enc_p.encoder_text.attn_layers.4.emb_rel_v', 'enc_p.encoder_text.attn_layers.4.conv_q.weight', 'enc_p.encoder_text.attn_layers.4.conv_q.bias', 'enc_p.encoder_text.attn_layers.4.conv_k.weight', 'enc_p.encoder_text.attn_layers.4.conv_k.bias', 'enc_p.encoder_text.attn_layers.4.conv_v.weight', 'enc_p.encoder_text.attn_layers.4.conv_v.bias', 'enc_p.encoder_text.attn_layers.4.conv_o.weight', 'enc_p.encoder_text.attn_layers.4.conv_o.bias', 'enc_p.encoder_text.attn_layers.5.emb_rel_k', 'enc_p.encoder_text.attn_layers.5.emb_rel_v', 'enc_p.encoder_text.attn_layers.5.conv_q.weight', 'enc_p.encoder_text.attn_layers.5.conv_q.bias', 'enc_p.encoder_text.attn_layers.5.conv_k.weight', 'enc_p.encoder_text.attn_layers.5.conv_k.bias', 'enc_p.encoder_text.attn_layers.5.conv_v.weight', 'enc_p.encoder_text.attn_layers.5.conv_v.bias', 'enc_p.encoder_text.attn_layers.5.conv_o.weight', 'enc_p.encoder_text.attn_layers.5.conv_o.bias', 'enc_p.encoder_text.norm_layers_1.0.gamma', 'enc_p.encoder_text.norm_layers_1.0.beta', 'enc_p.encoder_text.norm_layers_1.1.gamma', 'enc_p.encoder_text.norm_layers_1.1.beta', 'enc_p.encoder_text.norm_layers_1.2.gamma', 'enc_p.encoder_text.norm_layers_1.2.beta', 'enc_p.encoder_text.norm_layers_1.3.gamma', 'enc_p.encoder_text.norm_layers_1.3.beta', 'enc_p.encoder_text.norm_layers_1.4.gamma', 'enc_p.encoder_text.norm_layers_1.4.beta', 'enc_p.encoder_text.norm_layers_1.5.gamma', 'enc_p.encoder_text.norm_layers_1.5.beta', 'enc_p.encoder_text.ffn_layers.0.conv_1.weight', 'enc_p.encoder_text.ffn_layers.0.conv_1.bias', 'enc_p.encoder_text.ffn_layers.0.conv_2.weight', 'enc_p.encoder_text.ffn_layers.0.conv_2.bias', 'enc_p.encoder_text.ffn_layers.1.conv_1.weight', 'enc_p.encoder_text.ffn_layers.1.conv_1.bias', 'enc_p.encoder_text.ffn_layers.1.conv_2.weight', 'enc_p.encoder_text.ffn_layers.1.conv_2.bias', 'enc_p.encoder_text.ffn_layers.2.conv_1.weight', 'enc_p.encoder_text.ffn_layers.2.conv_1.bias', 'enc_p.encoder_text.ffn_layers.2.conv_2.weight', 'enc_p.encoder_text.ffn_layers.2.conv_2.bias', 'enc_p.encoder_text.ffn_layers.3.conv_1.weight', 'enc_p.encoder_text.ffn_layers.3.conv_1.bias', 'enc_p.encoder_text.ffn_layers.3.conv_2.weight', 'enc_p.encoder_text.ffn_layers.3.conv_2.bias', 'enc_p.encoder_text.ffn_layers.4.conv_1.weight', 'enc_p.encoder_text.ffn_layers.4.conv_1.bias', 'enc_p.encoder_text.ffn_layers.4.conv_2.weight', 'enc_p.encoder_text.ffn_layers.4.conv_2.bias', 'enc_p.encoder_text.ffn_layers.5.conv_1.weight', 'enc_p.encoder_text.ffn_layers.5.conv_1.bias', 'enc_p.encoder_text.ffn_layers.5.conv_2.weight', 'enc_p.encoder_text.ffn_layers.5.conv_2.bias', 'enc_p.encoder_text.norm_layers_2.0.gamma', 'enc_p.encoder_text.norm_layers_2.0.beta', 'enc_p.encoder_text.norm_layers_2.1.gamma', 'enc_p.encoder_text.norm_layers_2.1.beta', 'enc_p.encoder_text.norm_layers_2.2.gamma', 'enc_p.encoder_text.norm_layers_2.2.beta', 'enc_p.encoder_text.norm_layers_2.3.gamma', 'enc_p.encoder_text.norm_layers_2.3.beta', 'enc_p.encoder_text.norm_layers_2.4.gamma', 'enc_p.encoder_text.norm_layers_2.4.beta', 'enc_p.encoder_text.norm_layers_2.5.gamma', 'enc_p.encoder_text.norm_layers_2.5.beta', 'enc_p.text_embedding.weight', 'enc_p.mrte.cross_attention.conv_q.weight', 'enc_p.mrte.cross_attention.conv_q.bias', 'enc_p.mrte.cross_attention.conv_k.weight', 'enc_p.mrte.cross_attention.conv_k.bias', 'enc_p.mrte.cross_attention.conv_v.weight', 'enc_p.mrte.cross_attention.conv_v.bias', 'enc_p.mrte.cross_attention.conv_o.weight', 'enc_p.mrte.cross_attention.conv_o.bias', 'enc_p.mrte.c_pre.weight', 'enc_p.mrte.c_pre.bias', 'enc_p.mrte.text_pre.weight', 'enc_p.mrte.text_pre.bias', 'enc_p.mrte.c_post.weight', 'enc_p.mrte.c_post.bias', 'enc_p.encoder2.attn_layers.0.emb_rel_k', 'enc_p.encoder2.attn_layers.0.emb_rel_v', 'enc_p.encoder2.attn_layers.0.conv_q.weight', 'enc_p.encoder2.attn_layers.0.conv_q.bias', 'enc_p.encoder2.attn_layers.0.conv_k.weight', 'enc_p.encoder2.attn_layers.0.conv_k.bias', 'enc_p.encoder2.attn_layers.0.conv_v.weight', 'enc_p.encoder2.attn_layers.0.conv_v.bias', 'enc_p.encoder2.attn_layers.0.conv_o.weight', 'enc_p.encoder2.attn_layers.0.conv_o.bias', 'enc_p.encoder2.attn_layers.1.emb_rel_k', 'enc_p.encoder2.attn_layers.1.emb_rel_v', 'enc_p.encoder2.attn_layers.1.conv_q.weight', 'enc_p.encoder2.attn_layers.1.conv_q.bias', 'enc_p.encoder2.attn_layers.1.conv_k.weight', 'enc_p.encoder2.attn_layers.1.conv_k.bias', 'enc_p.encoder2.attn_layers.1.conv_v.weight', 'enc_p.encoder2.attn_layers.1.conv_v.bias', 'enc_p.encoder2.attn_layers.1.conv_o.weight', 'enc_p.encoder2.attn_layers.1.conv_o.bias', 'enc_p.encoder2.attn_layers.2.emb_rel_k', 'enc_p.encoder2.attn_layers.2.emb_rel_v', 'enc_p.encoder2.attn_layers.2.conv_q.weight', 'enc_p.encoder2.attn_layers.2.conv_q.bias', 'enc_p.encoder2.attn_layers.2.conv_k.weight', 'enc_p.encoder2.attn_layers.2.conv_k.bias', 'enc_p.encoder2.attn_layers.2.conv_v.weight', 'enc_p.encoder2.attn_layers.2.conv_v.bias', 'enc_p.encoder2.attn_layers.2.conv_o.weight', 'enc_p.encoder2.attn_layers.2.conv_o.bias', 'enc_p.encoder2.norm_layers_1.0.gamma', 'enc_p.encoder2.norm_layers_1.0.beta', 'enc_p.encoder2.norm_layers_1.1.gamma', 'enc_p.encoder2.norm_layers_1.1.beta', 'enc_p.encoder2.norm_layers_1.2.gamma', 'enc_p.encoder2.norm_layers_1.2.beta', 'enc_p.encoder2.ffn_layers.0.conv_1.weight', 'enc_p.encoder2.ffn_layers.0.conv_1.bias', 'enc_p.encoder2.ffn_layers.0.conv_2.weight', 'enc_p.encoder2.ffn_layers.0.conv_2.bias', 'enc_p.encoder2.ffn_layers.1.conv_1.weight', 'enc_p.encoder2.ffn_layers.1.conv_1.bias', 'enc_p.encoder2.ffn_layers.1.conv_2.weight', 'enc_p.encoder2.ffn_layers.1.conv_2.bias', 'enc_p.encoder2.ffn_layers.2.conv_1.weight', 'enc_p.encoder2.ffn_layers.2.conv_1.bias', 'enc_p.encoder2.ffn_layers.2.conv_2.weight', 'enc_p.encoder2.ffn_layers.2.conv_2.bias', 'enc_p.encoder2.norm_layers_2.0.gamma', 'enc_p.encoder2.norm_layers_2.0.beta', 'enc_p.encoder2.norm_layers_2.1.gamma', 'enc_p.encoder2.norm_layers_2.1.beta', 'enc_p.encoder2.norm_layers_2.2.gamma', 'enc_p.encoder2.norm_layers_2.2.beta', 'enc_p.proj.weight', 'enc_p.proj.bias', 'ssl_proj.weight', 'ssl_proj.bias', 'cfm.base_model.model.estimator.time_embed.time_mlp.0.weight', 'cfm.base_model.model.estimator.time_embed.time_mlp.0.bias', 'cfm.base_model.model.estimator.time_embed.time_mlp.2.weight', 'cfm.base_model.model.estimator.time_embed.time_mlp.2.bias', 'cfm.base_model.model.estimator.d_embed.time_mlp.0.weight', 'cfm.base_model.model.estimator.d_embed.time_mlp.0.bias', 'cfm.base_model.model.estimator.d_embed.time_mlp.2.weight', 'cfm.base_model.model.estimator.d_embed.time_mlp.2.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.dwconv.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.dwconv.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.norm.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.norm.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.pwconv1.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.pwconv1.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.grn.gamma', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.grn.beta', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.pwconv2.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.0.pwconv2.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.dwconv.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.dwconv.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.norm.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.norm.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.pwconv1.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.pwconv1.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.grn.gamma', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.grn.beta', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.pwconv2.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.1.pwconv2.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.dwconv.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.dwconv.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.norm.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.norm.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.pwconv1.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.pwconv1.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.grn.gamma', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.grn.beta', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.pwconv2.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.2.pwconv2.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.dwconv.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.dwconv.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.norm.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.norm.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.pwconv1.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.pwconv1.bias', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.grn.gamma', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.grn.beta', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.pwconv2.weight', 'cfm.base_model.model.estimator.text_embed.text_blocks.3.pwconv2.bias', 'cfm.base_model.model.estimator.input_embed.proj.weight', 'cfm.base_model.model.estimator.input_embed.proj.bias', 'cfm.base_model.model.estimator.input_embed.conv_pos_embed.conv1d.0.weight', 'cfm.base_model.model.estimator.input_embed.conv_pos_embed.conv1d.0.bias', 'cfm.base_model.model.estimator.input_embed.conv_pos_embed.conv1d.2.weight', 'cfm.base_model.model.estimator.input_embed.conv_pos_embed.conv1d.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.0.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.0.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.1.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.1.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.2.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.2.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.3.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.3.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.4.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.4.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.5.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.5.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.6.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.6.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.7.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.7.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.8.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.8.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.9.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.9.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.10.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.10.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.11.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.11.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.12.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.12.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.13.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.13.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.14.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.14.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.15.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.15.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.16.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.16.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.17.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.17.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.18.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.18.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.19.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.19.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.20.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.20.ff.ff.2.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.attn_norm.linear.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.attn_norm.linear.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_q.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_q.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_k.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_k.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_v.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_v.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_out.0.base_layer.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.attn.to_out.0.base_layer.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.ff.ff.0.0.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.ff.ff.0.0.bias', 'cfm.base_model.model.estimator.transformer_blocks.21.ff.ff.2.weight', 'cfm.base_model.model.estimator.transformer_blocks.21.ff.ff.2.bias', 'cfm.base_model.model.estimator.norm_out.linear.weight', 'cfm.base_model.model.estimator.norm_out.linear.bias', 'cfm.base_model.model.estimator.proj_out.weight', 'cfm.base_model.model.estimator.proj_out.bias'], unexpected_keys=[])
+Loading BERT weights from GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large
+Loading CNHuBERT weights from GPT_SoVITS/pretrained_models/chinese-hubert-base
+MODEL LOADED
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+配置实感摄像头的平板也将在二零一五年上市。
+Actual Input Target Text (after sentence segmentation):
+['配置实感摄像头的平板也将在二零一五年上市。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 16.13it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['配置实感摄像头的平板也将在二零一五年上市.']
+############ Predict Semantic Token ############
+[INFO] Loading Text2Semantic Weights from                                       
+/content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt   
+with torch_static_cuda_graph Backend                                            
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 262
+6.871	0.068	7.004	9.518
+gsv-v4_lora5min-ep8-gptlora-lr1e-4 ssb0149-test50-r3 0 23.9 s 6.15 s audio
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+还需要具备配置实感技术的电脑或平板。
+Actual Input Target Text (after sentence segmentation):
+['还需要具备配置实感技术的电脑或平板。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 15.92it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['还需要具备配置实感技术的电脑或平板.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 320
+0.000	0.072	3.180	6.258
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+只带来了一部九层妖塔。
+Actual Input Target Text (after sentence segmentation):
+['只带来了一部九层妖塔。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 23.16it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['只带来了一部九层妖塔.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.045	2.646	6.265
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+但短短半年就在群雄割据的搏击市场站稳脚跟。
+Actual Input Target Text (after sentence segmentation):
+['但短短半年就在群雄割据的搏击市场站稳脚跟。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 18.75it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['但短短半年就在群雄割据的搏击市场站稳脚跟.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 164
+0.000	0.055	3.811	5.554
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+放首歌来听听。
+Actual Input Target Text (after sentence segmentation):
+['放首歌来听听。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 17.40it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['放首歌来听听.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.068	0.759	3.096
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+郑源的歌儿。
+Actual Input Target Text (after sentence segmentation):
+['郑源的歌儿。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 20.27it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['郑源的歌儿.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.059	1.002	2.355
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+密因涉嫌以其他危险方法危害公共安全犯罪。
+Actual Input Target Text (after sentence segmentation):
+['密因涉嫌以其他危险方法危害公共安全犯罪。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 19.28it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['密因涉嫌以其他危险方法危害公共安全犯罪.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.055	3.390	2.323
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+不怕不怕。
+Actual Input Target Text (after sentence segmentation):
+['不怕不怕。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 31.71it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['不怕不怕.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.033	1.356	3.090
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+。樱花。
+Actual Input Target Text (after sentence segmentation):
+['樱花。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 17.13it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['.樱花.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.060	0.532	3.899
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+九十八点一一。
+Actual Input Target Text (after sentence segmentation):
+['九十八点一一。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 27.77it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['九十八点一一.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.037	0.606	2.352
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+这并不意味着游侠能走这条路。
+Actual Input Target Text (after sentence segmentation):
+['这并不意味着游侠能走这条路。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 15.78it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['这并不意味着游侠能走这条路.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.074	2.386	2.416
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+这个拳赛大联盟以自己独特的本质吸引了众多赛事。
+Actual Input Target Text (after sentence segmentation):
+['这个拳赛大联盟以自己独特的本质吸引了众多赛事。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 16.38it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['这个拳赛大联盟以自己独特的本质吸引了众多赛事.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 1
+0.000	0.070	3.592	5.983
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+该业务于二零零九年从内地四城市开始。
+Actual Input Target Text (after sentence segmentation):
+['该业务于二零零九年从内地四城市开始。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 20.62it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['该业务于二零零九年从内地四城市开始.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.049	1.803	3.626
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+刘德华的冰雨。
+Actual Input Target Text (after sentence segmentation):
+['刘德华的冰雨。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 22.91it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['刘德华的冰雨.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.045	0.402	2.205
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+让英特尔的整体收入能够相对稳定。
+Actual Input Target Text (after sentence segmentation):
+['让英特尔的整体收入能够相对稳定。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 21.63it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['让英特尔的整体收入能够相对稳定.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.056	2.873	2.368
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+打开农林卫视。
+Actual Input Target Text (after sentence segmentation):
+['打开农林卫视。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 22.92it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['打开农林卫视.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.054	2.268	2.220
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+来一首在树上唱歌。
+Actual Input Target Text (after sentence segmentation):
+['来一首在树上唱歌。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 22.69it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['来一首在树上唱歌.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.046	2.445	2.401
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+九十点九。
+Actual Input Target Text (after sentence segmentation):
+['九十点九。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 21.90it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['九十点九.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.055	2.259	2.171
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+江苏一肛肠科医生在诊室侵犯女患者被拘留。
+Actual Input Target Text (after sentence segmentation):
+['江苏一肛肠科医生在诊室侵犯女患者被拘留。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 22.17it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['江苏一肛肠科医生在诊室侵犯女患者被拘留.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 131
+0.000	0.047	3.761	6.283
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+而拳赛之都的目光更加长远。
+Actual Input Target Text (after sentence segmentation):
+['而拳赛之都的目光更加长远。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 25.76it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['而拳赛之都的目光更加长远.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.040	2.701	2.332
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+在门诊诊室侵犯女患者。
+Actual Input Target Text (after sentence segmentation):
+['在门诊诊室侵犯女患者。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 18.97it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在门诊诊室侵犯女患者.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.063	2.640	3.376
+gsv-v4_lora5min-ep8-gptlora-lr1e-4 ssb0149-test50-r3 20 6.69 s 3.36 s audio
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+二一四路虹桥北站。
+Actual Input Target Text (after sentence segmentation):
+['二一四路虹桥北站。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 16.47it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['二一四路虹桥北站.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.071	0.822	2.358
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+但是这个市长竞争非常激烈。
+Actual Input Target Text (after sentence segmentation):
+['但是这个市长竞争非常激烈。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 34.06it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['但是这个市长竞争非常激烈.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.030	2.655	1.917
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+媚丽多娜路易芬妮减肥美容会馆。
+Actual Input Target Text (after sentence segmentation):
+['媚丽多娜路易芬妮减肥美容会馆。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 39.00it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['媚丽多娜路易芬妮减肥美容会馆.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.785	1.923
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+据假装是极客了解。
+Actual Input Target Text (after sentence segmentation):
+['据假装是极客了解。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 36.88it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['据假装是极客了解.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.028	0.500	1.899
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+分别在同来自德国荷兰两大搏击强国的劲敌的对决中。
+Actual Input Target Text (after sentence segmentation):
+['分别在同来自德国荷兰两大搏击强国的劲敌的对决中。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 34.08it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['分别在同来自德国荷兰两大搏击强国的劲敌的对决中.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 229
+0.000	0.030	1.116	3.722
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+当彭博新闻社记者提出在提高市场流动性时。
+Actual Input Target Text (after sentence segmentation):
+['当彭博新闻社记者提出在提高市场流动性时。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 34.60it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['当彭博新闻社记者提出在提高市场流动性时.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 217
+0.000	0.030	0.968	3.685
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+这些赛事质量参差不齐。
+Actual Input Target Text (after sentence segmentation):
+['这些赛事质量参差不齐。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 41.11it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['这些赛事质量参差不齐.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.538	1.900
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+九十二点三四四。
+Actual Input Target Text (after sentence segmentation):
+['九十二点三四四。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 37.91it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['九十二点三四四.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.027	0.407	1.948
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+可能会对市场形成一个新的拉动。
+Actual Input Target Text (after sentence segmentation):
+['可能会对市场形成一个新的拉动。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 32.62it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['可能会对市场形成一个新的拉动.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.032	0.654	1.919
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+赵又廷说很享受目前的状态。
+Actual Input Target Text (after sentence segmentation):
+['赵又廷说很享受目前的状态。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 41.66it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['赵又廷说很享受目前的状态.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.635	1.908
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+但这让一度平淡的通州楼市再度火热起来。
+Actual Input Target Text (after sentence segmentation):
+['但这让一度平淡的通州楼市再度火热起来。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 33.69it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['但这让一度平淡的通州楼市再度火热起来.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.030	0.837	1.912
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+公用电话。
+Actual Input Target Text (after sentence segmentation):
+['公用电话。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 45.00it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['公用电话.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.023	0.259	1.828
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+江苏一民办学校两副校长被免职因子女报考他校。
+Actual Input Target Text (after sentence segmentation):
+['江苏一民办学校两副校长被免职因子女报考他校。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 31.14it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['江苏一民办学校两副校长被免职因子女报考他校.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 230
+0.000	0.033	1.109	3.717
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+亚豪地产提供的新房数据显示。
+Actual Input Target Text (after sentence segmentation):
+['亚豪地产提供的新房数据显示。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 41.51it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['亚豪地产提供的新房数据显示.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.653	1.831
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+香港一家媒体报道称权威渠道向本报证实。
+Actual Input Target Text (after sentence segmentation):
+['香港一家媒体报道称权威渠道向本报证实。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 33.49it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['香港一家媒体报道称权威渠道向本报证实.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+seg_idx: 61
+0.000	0.031	1.072	3.751
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+在鼓励金融业务多元化的同时。
+Actual Input Target Text (after sentence segmentation):
+['在鼓励金融业务多元化的同时。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 41.65it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在鼓励金融业务多元化的同时.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.025	0.617	1.837
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+让尚武精神发扬光大。
+Actual Input Target Text (after sentence segmentation):
+['让尚武精神发扬光大。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 39.26it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['让尚武精神发扬光大.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.490	1.902
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+通常认为是那种短期的投机性的资本流动。
+Actual Input Target Text (after sentence segmentation):
+['通常认为是那种短期的投机性的资本流动。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 33.59it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['通常认为是那种短期的投机性的资本流动.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.030	0.918	1.848
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+明星竟穿珍稀皮草参加慈善活动。
+Actual Input Target Text (after sentence segmentation):
+['明星竟穿珍稀皮草参加慈善活动。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 35.06it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['明星竟穿珍稀皮草参加慈善活动.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.029	0.709	1.914
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+将会在各大在线商城有售。
+Actual Input Target Text (after sentence segmentation):
+['将会在各大在线商城有售。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 38.37it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['将会在各大在线商城有售.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.027	0.579	1.862
+gsv-v4_lora5min-ep8-gptlora-lr1e-4 ssb0149-test50-r3 40 2.84 s 3.68 s audio
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+除了在智能硬件领域的合作外。
+Actual Input Target Text (after sentence segmentation):
+['除了在智能硬件领域的合作外。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 36.24it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['除了在智能硬件领域的合作外.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.028	0.687	1.905
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+给我点一首张宇的给你们。
+Actual Input Target Text (after sentence segmentation):
+['给我点一首张宇的给你们。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 35.42it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['给我点一首张宇的给你们.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.029	0.585	1.912
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+拳赛之都组委会的强大显而易见。
+Actual Input Target Text (after sentence segmentation):
+['拳赛之都组委会的强大显而易见。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 33.44it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['拳赛之都组委会的强大显而易见.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.031	0.660	1.854
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+掀起了现场高分贝的欢呼巨浪。
+Actual Input Target Text (after sentence segmentation):
+['掀起了现场高分贝的欢呼巨浪。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 36.00it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['掀起了现场高分贝的欢呼巨浪.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.028	0.604	1.903
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+在去年百货业普遍困难的情况下。
+Actual Input Target Text (after sentence segmentation):
+['在去年百货业普遍困难的情况下。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 39.82it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['在去年百货业普遍困难的情况下.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.768	1.903
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+一生最爱的人。
+Actual Input Target Text (after sentence segmentation):
+['一生最爱的人。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 37.60it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['一生最爱的人.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.027	0.355	1.894
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+只有有了一个基本的生态法则。
+Actual Input Target Text (after sentence segmentation):
+['只有有了一个基本的生态法则。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 38.67it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['只有有了一个基本的生态法则.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.027	0.620	1.834
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+九十点五。
+Actual Input Target Text (after sentence segmentation):
+['九十点五。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 43.26it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['九十点五.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.024	0.257	1.833
+Set seed to 1234
+Parallel Inference Mode Enabled
+When parallel inference mode is enabled, SoVITS V3/4 models do not support bucket processing; bucket processing has been automatically disabled.
+Actual Input Reference Text: 隐藏在体育馆深处的水立方。
+############ Segment Text ############
+Actual Input Target Text:
+避免登记错误引起行政诉讼。
+Actual Input Target Text (after sentence segmentation):
+['避免登记错误引起行政诉讼。']
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 39.06it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['避免登记错误引起行政诉讼.']
+############ Predict Semantic Token ############
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.026	0.793	1.903
+INFER DONE gsv-v4_lora5min-ep8-gptlora-lr1e-4

@@ -1,0 +1,285 @@
+CONFIG: {'hard': True, 'week3_ref': False, 'infer_parallel': 4}
+
+########## STAGE 0_gpu ##########
+GPU: Tesla T4, 15360 MiB, 580.178.04
+Tesla T4, 15360 MiB, 580.178.04
+
+########## STAGE 1_env ##########
+
+$ 
+set -e
+cd /content
+if [ ! -f /content/micromamba ]; then curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba --strip-components=1; fi
+export MAMBA_ROOT_PREFIX=/content/mamba
+if [ ! -d /content/mamba/envs/gsv ]; then /content/micromamba create -y -n gsv -c conda-
+
+########## STAGE 2_data ##########
+SSB0005 test 30
+SSB0609 test 50
+SSB0149 test 50
+SSB0005 refs [('r0', 'SSB00050065.wav'), ('r1', 'SSB00050434.wav'), ('r2', 'SSB00050383.wav'), ('r3', 'SSB00050067.wav')]
+SSB0609 refs [('r0', 'SSB06090002.wav'), ('r1', 'SSB06090416.wav'), ('r2', 'SSB06090404.wav'), ('r3', 'SSB06090006.wav')]
+SSB0149 refs [('r0', 'SSB01490001.wav'), ('r1', 'SSB01490417.wav'), ('r2', 'SSB01490404.wav'), ('r3', 'SSB01490003.wav')]
+
+########## STAGE 3_weights ##########
+{
+ "SSB0005_1min": [
+  "w3b_ssb0005_1min-e15.ckpt",
+  "w3b_ssb0005_1min_ep8_e8_s728_l32.pth"
+ ],
+ "SSB0005_5min": [
+  "w3b_ssb0005_5min-e15.ckpt",
+  "w3b_ssb0005_5min_ep8_e8_s944_l32.pth"
+ ],
+ "SSB0005_30min": [
+  "w3b_ssb0005_30min-e15.ckpt",
+  "w3b_ssb0005_30min_ep8_e8_s2768_l32.pth"
+ ],
+ "SSB0609_1min": [
+  "w3c_ssb0609_1min-e15.ckpt",
+  "w3c_ssb0609_1min_e8_s720_l32.pth"
+ ],
+ "SSB0609_5min": [
+  "w3c_ssb0609_5min-e15.ckpt",
+  "w3c_ssb0609_5min_e8_s1040_l32.pth"
+ ],
+ "SSB0609_30min": [
+  "w3c_ssb0609_30min-e15.ckpt",
+  "w3c_ssb0609_30min_e8_s2992_l32.pth"
+ ],
+ "SSB0149_1min": [
+  "w3c_ssb0149_1min-e15.ckpt",
+  "w3c_ssb0149_1min_e8_s768_l32.pth"
+ ],
+ "SSB0149_5min": [
+  "w3c_ssb0149_5min-e15.ckpt",
+  "w3c_ssb0149_5min_e8_s1056_l32.pth"
+ ],
+ "SSB0149_30min": [
+  "w3c_ssb0149_30min-e15.ckpt",
+  "w3c_ssb0149_30min_e8_s2936_l32.pth"
+ ]
+}
+
+########## STAGE 4_repeat ##########
+
+===== [SSB0005-1A-get-text] START =====
+===== [SSB0005-1A-get-text] EXIT=0 | TIME=29.43s | PEAK_VRAM=1951 MiB =====
+
+===== [SSB0005-1B-get-hubert] START =====
+===== [SSB0005-1B-get-hubert] EXIT=0 | TIME=72.1s | PEAK_VRAM=933 MiB =====
+
+===== [SSB0005-1C-get-semantic] START =====
+===== [SSB0005-1C-get-semantic] EXIT=0 | TIME=12.72s | PEAK_VRAM=905 MiB =====
+
+===== [SSB0609-1A-get-text] START =====
+===== [SSB0609-1A-get-text] EXIT=0 | TIME=23.81s | PEAK_VRAM=1831 MiB =====
+
+===== [SSB0609-1B-get-hubert] START =====
+===== [SSB0609-1B-get-hubert] EXIT=0 | TIME=56.69s | PEAK_VRAM=799 MiB =====
+
+===== [SSB0609-1C-get-semantic] START =====
+===== [SSB0609-1C-get-semantic] EXIT=0 | TIME=12.53s | PEAK_VRAM=905 MiB =====
+
+===== [SSB0149-1A-get-text] START =====
+===== [SSB0149-1A-get-text] EXIT=0 | TIME=23.31s | PEAK_VRAM=1823 MiB =====
+
+===== [SSB0149-1B-get-hubert] START =====
+===== [SSB0149-1B-get-hubert] EXIT=0 | TIME=55.68s | PEAK_VRAM=863 MiB =====
+
+===== [SSB0149-1C-get-semantic] START =====
+===== [SSB0149-1C-get-semantic] EXIT=0 | TIME=12.72s | PEAK_VRAM=905 MiB =====
+
+===== [SSB0005-S1-full-5min_a] START =====
+===== [SSB0005-S1-full-5min_a] EXIT=0 | TIME=47.66s | PEAK_VRAM=5793 MiB =====
+
+===== [SSB0005-S1-full-5min_b] START =====
+===== [SSB0005-S1-full-5min_b] EXIT=0 | TIME=46.99s | PEAK_VRAM=5801 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0005_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0005_5min_full_b-e15.ckpt /content/outputs/repeat/SSB0005_gpt_full_5min_T4a_vs_T4b.json
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0005_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w3b_ssb0005_5min-e15.ckpt /content/outputs/repeat/SSB0005_gpt_full_5min_T4a_vs_week3A100.json
+
+===== [SSB0005-S1-LoRA-5min-lr1e-4_a] START =====
+===== [SSB0005-S1-LoRA-5min-lr1e-4_a] EXIT=0 | TIME=42.87s | PEAK_VRAM=3149 MiB =====
+
+===== [SSB0005-S1-LoRA-5min-lr1e-4_b] START =====
+===== [SSB0005-S1-LoRA-5min-lr1e-4_b] EXIT=0 | TIME=42.76s | PEAK_VRAM=3149 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0005_5min_gptlora_lr1e-4_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0005_5min_gptlora_lr1e-4_b-e15.ckpt /content/outputs/repeat/SSB0005_gpt_lora_5min_T4a_vs_T4b.json
+
+===== [SSB0609-S1-full-5min_a] START =====
+===== [SSB0609-S1-full-5min_a] EXIT=0 | TIME=47.78s | PEAK_VRAM=5829 MiB =====
+
+===== [SSB0609-S1-full-5min_b] START =====
+===== [SSB0609-S1-full-5min_b] EXIT=0 | TIME=48.39s | PEAK_VRAM=5831 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0609_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0609_5min_full_b-e15.ckpt /content/outputs/repeat/SSB0609_gpt_full_5min_T4a_vs_T4b.json
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0609_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0609_5min-e15.ckpt /content/outputs/repeat/SSB0609_gpt_full_5min_T4a_vs_week3A100.json
+
+===== [SSB0609-S1-LoRA-5min-lr1e-4_a] START =====
+===== [SSB0609-S1-LoRA-5min-lr1e-4_a] EXIT=0 | TIME=44.37s | PEAK_VRAM=3387 MiB =====
+
+===== [SSB0609-S1-LoRA-5min-lr1e-4_b] START =====
+===== [SSB0609-S1-LoRA-5min-lr1e-4_b] EXIT=0 | TIME=44.38s | PEAK_VRAM=3385 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0609_5min_gptlora_lr1e-4_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0609_5min_gptlora_lr1e-4_b-e15.ckpt /content/outputs/repeat/SSB0609_gpt_lora_5min_T4a_vs_T4b.json
+
+===== [SSB0149-S1-full-5min_a] START =====
+===== [SSB0149-S1-full-5min_a] EXIT=0 | TIME=47.79s | PEAK_VRAM=5925 MiB =====
+
+===== [SSB0149-S1-full-5min_b] START =====
+===== [SSB0149-S1-full-5min_b] EXIT=0 | TIME=51.33s | PEAK_VRAM=5925 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_full_b-e15.ckpt /content/outputs/repeat/SSB0149_gpt_full_5min_T4a_vs_T4b.json
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_full_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w3c_ssb0149_5min-e15.ckpt /content/outputs/repeat/SSB0149_gpt_full_5min_T4a_vs_week3A100.json
+
+===== [SSB0149-S1-LoRA-5min-lr1e-4_a] START =====
+===== [SSB0149-S1-LoRA-5min-lr1e-4_a] EXIT=0 | TIME=46.9s | PEAK_VRAM=3461 MiB =====
+
+===== [SSB0149-S1-LoRA-5min-lr1e-4_b] START =====
+===== [SSB0149-S1-LoRA-5min-lr1e-4_b] EXIT=0 | TIME=47.51s | PEAK_VRAM=3461 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_b-e15.ckpt /content/outputs/repeat/SSB0149_gpt_lora_5min_T4a_vs_T4b.json
+
+===== [SSB0609-S2-LoRA-5min_a] START =====
+===== [SSB0609-S2-LoRA-5min_a] EXIT=0 | TIME=337.21s | PEAK_VRAM=5285 MiB =====
+
+===== [SSB0609-S2-LoRA-5min_b] START =====
+===== [SSB0609-S2-LoRA-5min_b] EXIT=0 | TIME=340.17s | PEAK_VRAM=5365 MiB =====
+
+$ cd /content/GPT-SoVITS && /content/mamba/envs/gsv/bin/python /content/cmp.py /content/GPT-SoVITS/SoVITS_weights_v4/w4r_ssb0609_5min_s2_a_e8_s1040_l32.pth /content/GPT-SoVITS/SoVITS_weights_v4/w4r_ssb0609_5min_s2_b_e8_s1040_l32.pth /content/outputs/repeat/SSB0609_sovits_lora_5min_T4a_vs_T4b.json
+合成任务数: 21 （测试集 15 ，难例集 6 ）, 句数 810
+
+########## STAGE 5_infer_pool ##########
+
+===== [INFER-gsv-v4_lora1min-ep8-frzgpt__ssb0005-test30-r1] START =====
+===== [INFER-gsv-v4_lora1min-ep8-frzgpt__ssb0005-test30-r1] EXIT=0 | TIME=135.08s | PEAK_VRAM=3499 MiB =====
+[pool] per_job≈4023 MiB, gpus=[(0, 14912, 15360), (1, 14912, 15360)], cap={0: 3, 1: 3}, global_max=4, queue=20
+[pool] start 5_SSB0005_r1_hard_gptlora on gpu0 (try 1), running=1, free=14912 MiB
+[pool] start 5_SSB0005_r2_hard_gptlora on gpu1 (try 1), running=2, free=14912 MiB
+[pool] start 5_SSB0005_r3_hard_gptlora on gpu0 (try 1), running=3, free=11497 MiB
+[pool] start 5_SSB0149_r1_hard_gptlora on gpu1 (try 1), running=4, free=11497 MiB
+[pool] done 5_SSB0005_r1_hard_gptlora on gpu0 30/30 in 962.2s
+[pool] start 5_SSB0149_r2_hard_gptlora on gpu0 (try 1), running=4, free=11395 MiB
+[pool] done 5_SSB0005_r2_hard_gptlora on gpu1 30/30 in 976.3s
+[pool] start 5_SSB0149_r3_hard_gptlora on gpu1 (try 1), running=4, free=11441 MiB
+[pool] done 5_SSB0005_r3_hard_gptlora on gpu0 30/30 in 1000.3s
+[pool] start 5_SSB0005_r1_test_gptlora on gpu0 (try 1), running=4, free=11461 MiB
+[pool] done 5_SSB0149_r1_hard_gptlora on gpu1 30/30 in 1024.3s
+[pool] start 5_SSB0005_r2_test_1min_frzgpt on gpu1 (try 1), running=4, free=11489 MiB
+[pool] done 5_SSB0005_r1_test_gptlora on gpu0 30/30 in 260.1s
+[pool] start 5_SSB0005_r2_test_gptlora on gpu0 (try 1), running=4, free=11395 MiB
+[pool] done 5_SSB0005_r2_test_1min_frzgpt on gpu1 30/30 in 258.1s
+[pool] start 5_SSB0005_r3_test_1min_frzgpt on gpu1 (try 1), running=4, free=11415 MiB
+[pool] done 5_SSB0005_r2_test_gptlora on gpu0 30/30 in 262.1s
+[pool] start 5_SSB0005_r3_test_gptlora on gpu0 (try 1), running=4, free=11367 MiB
+[pool] done 5_SSB0005_r3_test_1min_frzgpt on gpu1 30/30 in 258.1s
+[pool] start 5_SSB0609_r1_test_1min_frzgpt on gpu1 (try 1), running=4, free=11411 MiB
+[pool] done 5_SSB0149_r2_hard_gptlora on gpu0 30/30 in 850.5s
+[pool] start 5_SSB0609_r2_test_1min_frzgpt on gpu0 (try 1), running=4, free=11363 MiB
+[pool] done 5_SSB0005_r3_test_gptlora on gpu0 30/30 in 268.1s
+[pool] start 5_SSB0609_r3_test_1min_frzgpt on gpu0 (try 1), running=4, free=12527 MiB
+[pool] done 5_SSB0149_r3_hard_gptlora on gpu1 30/30 in 866.5s
+[pool] start 5_SSB0149_r1_test_1min_frzgpt on gpu1 (try 1), running=4, free=11323 MiB
+[pool] done 5_SSB0609_r1_test_1min_frzgpt on gpu1 50/50 in 368.2s
+[pool] start 5_SSB0149_r1_test_gptlora on gpu1 (try 1), running=4, free=11371 MiB
+[pool] done 5_SSB0609_r2_test_1min_frzgpt on gpu0 50/50 in 326.2s
+[pool] start 5_SSB0149_r2_test_1min_frzgpt on gpu0 (try 1), running=4, free=11455 MiB
+[pool] done 5_SSB0609_r3_test_1min_frzgpt on gpu0 50/50 in 332.2s
+[pool] start 5_SSB0149_r2_test_gptlora on gpu0 (try 1), running=4, free=12523 MiB
+[pool] done 5_SSB0149_r1_test_1min_frzgpt on gpu1 50/50 in 336.2s
+[pool] start 5_SSB0149_r3_test_1min_frzgpt on gpu1 (try 1), running=4, free=11491 MiB
+[pool] done 5_SSB0149_r1_test_gptlora on gpu1 50/50 in 354.2s
+[pool] start 5_SSB0149_r3_test_gptlora on gpu1 (try 1), running=4, free=11365 MiB
+[pool] done 5_SSB0149_r2_test_1min_frzgpt on gpu0 50/50 in 312.2s
+[pool] done 5_SSB0149_r2_test_gptlora on gpu0 50/50 in 332.1s
+[pool] done 5_SSB0149_r3_test_1min_frzgpt on gpu1 50/50 in 304.1s
+[pool] done 5_SSB0149_r3_test_gptlora on gpu1 50/50 in 274.0s
+
+########## STAGE 5f_rtf_serial ##########
+
+===== [INFER-gsv-v4_zeroshot__ssb0609-rtf20-r1] START =====
+===== [INFER-gsv-v4_zeroshot__ssb0609-rtf20-r1] EXIT=0 | TIME=91.78s | PEAK_VRAM=3557 MiB =====
+
+===== [INFER-gsv-v4_lora5min-ep8__ssb0609-rtf20-r1] START =====
+===== [INFER-gsv-v4_lora5min-ep8__ssb0609-rtf20-r1] EXIT=0 | TIME=97.64s | PEAK_VRAM=3999 MiB =====
+
+===== [INFER-gsv-v4_lora5min-ep8-frzgpt__ssb0609-rtf20-r1] START =====
+===== [INFER-gsv-v4_lora5min-ep8-frzgpt__ssb0609-rtf20-r1] EXIT=0 | TIME=96.53s | PEAK_VRAM=3565 MiB =====
+
+===== [INFER-gsv-v4_lora5min-ep8-gptlora-lr1e-4__ssb0609-rtf20-r1] START =====
+===== [INFER-gsv-v4_lora5min-ep8-gptlora-lr1e-4__ssb0609-rtf20-r1] EXIT=0 | TIME=102.04s | PEAK_VRAM=3665 MiB =====
+RTF {'gsv-v4_zeroshot': {'n': 20, 'rtf_total': 0.9234, 'rtf_mean': 0.991}, 'gsv-v4_lora5min-ep8': {'n': 20, 'rtf_total': 0.8668, 'rtf_mean': 0.8987}, 'gsv-v4_lora5min-ep8-frzgpt': {'n': 20, 'rtf_total': 0.9617, 'rtf_mean': 1.0324}, 'gsv-v4_lora5min-ep8-gptlora-lr1e-4': {'n': 20, 'rtf_total': 0.8979, 'rtf_mean': 0.9582}}
+
+########## STAGE 6_eval_env ##########
+
+$ 
+set -e
+pip install -q "transformers==5.25.1" accelerate speechbrain faster-whisper kaldialign regex soundfile librosa huggingface_hub nvidia-cublas-cu12 'nvidia-cudnn-cu12==9.*'
+python -c "import torchaudio" 2>/dev/null || pip install -q torchaudio
+cd /content && ( [ -d open-tts-leaderboard ] || gi
+
+########## STAGE 6e_embeddings ##########
+
+########## STAGE 6c_paraformer ##########
+
+===== [EVAL-paraformer] START =====
+sim_gt": 0.7629}, "ecapa": {"sim_prompt": 0.7896, "sim_centroid_loo": 0.7936, "sim_gt": 0.7632}}
+MODEL_gsv-v4_lora5min-ep8-gptlora-lr1e-4_DATASET_ssb0149-test50-r3.jsonl {"wavlm": {"sim_prompt": 0.7642, "sim_centroid_loo": 0.8114, "sim_gt": 0.7847}, "eres2netv2": {"sim_prompt": 0.8254, "sim_centroid_loo": 0.8287, "sim_gt": 0.7734}, "ecapa": {"sim_prompt": 0.7535, "sim_centroid_loo": 0.7545, "sim_gt": 0.7339}}
+MODEL_real-recording_DATASET_ssb0005-test30-r1.jsonl {"wavlm": {"sim_prompt": 0.7229, "sim_centroid_loo": 0.8233, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.8033, "sim_centroid_loo": 0.8819, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.7316, "sim_centroid_loo": 0.839, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0005-test30-r2.jsonl {"wavlm": {"sim_prompt": 0.7785, "sim_centroid_loo": 0.8233, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.8487, "sim_centroid_loo": 0.8819, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.7853, "sim_centroid_loo": 0.839, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0005-test30-r3.jsonl {"wavlm": {"sim_prompt": 0.7418, "sim_centroid_loo": 0.8233, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.8183, "sim_centroid_loo": 0.8819, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.7647, "sim_centroid_loo": 0.839, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0149-test50-r1.jsonl {"wavlm": {"sim_prompt": 0.7266, "sim_centroid_loo": 0.8483, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.8167, "sim_centroid_loo": 0.8779, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.736, "sim_centroid_loo": 0.8345, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0149-test50-r2.jsonl {"wavlm": {"sim_prompt": 0.7696, "sim_centroid_loo": 0.8483, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.7975, "sim_centroid_loo": 0.8779, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.7688, "sim_centroid_loo": 0.8345, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0149-test50-r3.jsonl {"wavlm": {"sim_prompt": 0.7722, "sim_centroid_loo": 0.8483, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.7993, "sim_centroid_loo": 0.8779, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.7297, "sim_centroid_loo": 0.8345, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0609-test50-r1.jsonl {"wavlm": {"sim_prompt": 0.6927, "sim_centroid_loo": 0.8209, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.7934, "sim_centroid_loo": 0.8744, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.6864, "sim_centroid_loo": 0.7916, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0609-test50-r2.jsonl {"wavlm": {"sim_prompt": 0.581, "sim_centroid_loo": 0.8209, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.6319, "sim_centroid_loo": 0.8744, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.4886, "sim_centroid_loo": 0.7916, "sim_gt": 1.0}}
+MODEL_real-recording_DATASET_ssb0609-test50-r3.jsonl {"wavlm": {"sim_prompt": 0.7021, "sim_centroid_loo": 0.8209, "sim_gt": 1.0}, "eres2netv2": {"sim_prompt": 0.7673, "sim_centroid_loo": 0.8744, "sim_gt": 1.0}, "ecapa": {"sim_prompt": 0.6111, "sim_centroid_loo": 0.7916, "sim_gt": 1.0}}
+EMB DONE
+
+
+########## STAGE 6b_taskbook ##########
+[cuda12] pip_libs=True: GPU OK Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ASR backend: faster-whisper large-v3 cuda fp16
+
+--- STDERR ---
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Could not parse CUDA device string 'cuda': not enough values to unpack (expected 2, got 1). Falling back to device 0.
+Traceback (most recent call last):
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 104, in _to_simplified
+    from zhconv import convert
+ModuleNotFoundError: No module named 'zhconv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/taskbook_eval.py", line 36, in <module>
+    hyp = "".join(s.text for s in segs); ref, h = norm(r["text"]), norm(hyp)
+                                                  ~~~~^^^^^^^^^^^
+  File "/content/taskbook_eval.py", line 25, in norm
+    def norm(s): return list(cjk_normalizer(s, language="zh").replace(" ", ""))
+                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 167, in cjk_normalizer
+    text = _to_simplified(text)
+  File "/content/open-tts-leaderboard/normalizer/eval_utils.py", line 106, in _to_simplified
+    raise ImportError(
+    ...<3 lines>...
+    ) from e
+ImportError: Scoring Chinese requires `zhconv` to fold traditional characters to simplified before alignment (matching seed-tts-eval's run_wer.py). Install it with `pip install zhconv`.
+
+Traceback (most recent call last):
+  File "/content/run_repeat.py", line 43, in stage
+    r = fn(*a, **k); STATUS[name] = {"ok": True, "sec": round(time.time() - t0, 1)}; save_status(); return r
+  File "/content/run_repeat.py", line 657, in s6b_taskbook
+    run_py("taskbook_eval", TASKBOOK_CODE, [str(EVAL)], env=cuda12_env(gpu))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/run_repeat.py", line 654, in run_py
+    print("--- STDERR ---\n", p.stderr[-5000:], flush=True); raise RuntimeError(f"{name} failed ({p.returncode})")
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: taskbook_eval failed (1)
+===== [EVAL-paraformer] EXIT=0 | TIME=2047.24s | PEAK_VRAM=4633 MiB =====
+
+########## STAGE 7_package ##########

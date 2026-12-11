@@ -1,0 +1,72 @@
+{
+ "SSB0005_gpt_full_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0005_5min_full_a-e15.ckpt",
+  "b": "w4r_ssb0005_5min_full_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 2,
+  "max_abs_diff": 0.033203125
+ },
+ "SSB0005_gpt_full_5min_T4a_vs_week3A100": {
+  "a": "w4r_ssb0005_5min_full_a-e15.ckpt",
+  "b": "w3b_ssb0005_5min-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 2,
+  "max_abs_diff": 0.17578125
+ },
+ "SSB0005_gpt_lora_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0005_5min_gptlora_lr1e-4_a-e15.ckpt",
+  "b": "w4r_ssb0005_5min_gptlora_lr1e-4_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 199,
+  "max_abs_diff": 0.000244140625
+ },
+ "SSB0609_gpt_full_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0609_5min_full_a-e15.ckpt",
+  "b": "w4r_ssb0609_5min_full_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 295,
+  "max_abs_diff": 0.0
+ },
+ "SSB0609_gpt_full_5min_T4a_vs_week3A100": {
+  "a": "w4r_ssb0609_5min_full_a-e15.ckpt",
+  "b": "w3c_ssb0609_5min-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 1,
+  "max_abs_diff": 0.19140625
+ },
+ "SSB0609_gpt_lora_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0609_5min_gptlora_lr1e-4_a-e15.ckpt",
+  "b": "w4r_ssb0609_5min_gptlora_lr1e-4_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 295,
+  "max_abs_diff": 0.0
+ },
+ "SSB0149_gpt_full_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0149_5min_full_a-e15.ckpt",
+  "b": "w4r_ssb0149_5min_full_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 295,
+  "max_abs_diff": 0.0
+ },
+ "SSB0149_gpt_full_5min_T4a_vs_week3A100": {
+  "a": "w4r_ssb0149_5min_full_a-e15.ckpt",
+  "b": "w3c_ssb0149_5min-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 2,
+  "max_abs_diff": 0.22090530395507812
+ },
+ "SSB0149_gpt_lora_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt",
+  "b": "w4r_ssb0149_5min_gptlora_lr1e-4_b-e15.ckpt",
+  "tensors": 295,
+  "identical_tensors": 295,
+  "max_abs_diff": 0.0
+ },
+ "SSB0609_sovits_lora_5min_T4a_vs_T4b": {
+  "a": "w4r_ssb0609_5min_s2_a_e8_s1040_l32.pth",
+  "b": "w4r_ssb0609_5min_s2_b_e8_s1040_l32.pth",
+  "tensors": 258,
+  "identical_tensors": 25,
+  "max_abs_diff": 0.0552215576171875
+ }
+}

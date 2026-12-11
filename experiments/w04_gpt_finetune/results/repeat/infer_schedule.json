@@ -1,0 +1,170 @@
+{
+  "5_SSB0005_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 135.7,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_hard_gptlora": {
+    "ok": true,
+    "sec": 962.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_hard_gptlora": {
+    "ok": true,
+    "sec": 976.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_hard_gptlora": {
+    "ok": true,
+    "sec": 1000.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r1_hard_gptlora": {
+    "ok": true,
+    "sec": 1024.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_test_gptlora": {
+    "ok": true,
+    "sec": 260.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 258.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_gptlora": {
+    "ok": true,
+    "sec": 262.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 258.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r2_hard_gptlora": {
+    "ok": true,
+    "sec": 850.5,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_gptlora": {
+    "ok": true,
+    "sec": 268.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r3_hard_gptlora": {
+    "ok": true,
+    "sec": 866.5,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 368.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 326.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 332.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 336.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_gptlora": {
+    "ok": true,
+    "sec": 354.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 312.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_gptlora": {
+    "ok": true,
+    "sec": 332.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 304.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_gptlora": {
+    "ok": true,
+    "sec": 274.0,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  }
+}

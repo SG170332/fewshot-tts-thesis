@@ -1,0 +1,64 @@
+<All keys matched successfully>
+LoRA: {'lora_params': 1572864, 'base_params': 77606402, 'ratio': 0.02027} rank 8 alpha 16.0 lr 0.0001 targets attn,ffn
+semantic_data_len: 66
+phoneme_data_len: 66
+          item_name                                     semantic_audio
+0   SSB01490002.wav  520 72 271 280 280 280 486 280 486 105 53 170 ...
+1   SSB01490004.wav  54 271 105 105 280 280 536 280 280 280 53 72 9...
+2   SSB01490006.wav  520 234 53 271 53 520 520 280 280 105 105 72 5...
+3   SSB01490007.wav  520 280 280 280 486 280 280 280 486 280 105 27...
+4   SSB01490008.wav  520 105 105 105 280 280 486 486 486 486 280 10...
+..              ...                                                ...
+61  SSB01490074.wav  520 505 53 105 280 280 486 486 486 486 105 53 ...
+62  SSB01490075.wav  520 280 280 486 486 486 486 486 486 280 105 23...
+63  SSB01490076.wav  520 170 875 234 234 53 53 105 280 280 520 105 ...
+64  SSB01490077.wav  520 53 280 486 486 486 486 486 105 271 72 1 18...
+65  SSB01490078.wav  520 280 486 486 486 486 486 486 486 280 53 234...
+
+[66 rows x 2 columns]
+dataset.__len__(): 132
+┏━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name  ┃ Type                 ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model │ Text2SemanticDecoder │ 79.2 M │ train │     0 │
+└───┴───────┴──────────────────────┴────────┴───────┴───────┘
+Trainable params: 1.6 M                                                         
+Non-trainable params: 77.6 M                                                    
+Total params: 79.2 M                                                            
+Total estimated model params size (MB): 316.717                                 
+Modules in train mode: 545                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+Epoch 14/14 ━━━━━━━━━━━━━━━━━ 17/17 0:00:02 • 0:00:00 7.32it/s total_loss_step: 
+                                                               968.070 lr_step: 
+                                                               0.000            
+                                                               top_3_acc_step:  
+                                                               0.432            
+                                                               total_loss_epoch:
+                                                               2998.912         
+                                                               lr_epoch: 0.000  
+                                                               top_3_acc_epoch: 
+                                                               0.426            
+SAVED /content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt {"lora_params": 1572864, "base_params": 77606402, "ratio": 0.02027, "rank": 8, "alpha": 16.0, "lr": 0.0001, "warmup": 2, "targets": "attn,ffn", "epochs": 15, "updates": 60, "elapsed_sec": 37.94, "peak_alloc_mib": 2601, "weights": "/content/GPT-SoVITS/GPT_weights_v4/w4r_ssb0149_5min_gptlora_lr1e-4_a-e15.ckpt"}
+
+--- STDERR ---
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Seed set to 1234
+Using 16bit Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Initializing distributed: GLOBAL_RANK: 0, MEMBER: 1/1
+----------------------------------------------------------------------------------------------------
+distributed_backend=nccl
+All distributed processes registered. Starting with 1 processes
+----------------------------------------------------------------------------------------------------
+
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/content/mamba/envs/gsv/lib/python3.10/site-packages/pytorch_lightning/utilities/model_summary/model_summary.py:242: Precision 16-mixed is not supported by the model summary.  Estimated model size in MB will not be accurate. Using 32 bits instead.
+/content/mamba/envs/gsv/lib/python3.10/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/content/GPT-SoVITS/GPT_SoVITS/AR/models/t2s_lightning_module.py:57: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+`Trainer.fit` stopped: `max_epochs=15` reached.

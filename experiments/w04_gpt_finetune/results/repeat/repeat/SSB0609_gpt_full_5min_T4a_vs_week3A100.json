@@ -1,0 +1,7 @@
+{
+ "a": "w4r_ssb0609_5min_full_a-e15.ckpt",
+ "b": "w3c_ssb0609_5min-e15.ckpt",
+ "tensors": 295,
+ "identical_tensors": 1,
+ "max_abs_diff": 0.19140625
+}

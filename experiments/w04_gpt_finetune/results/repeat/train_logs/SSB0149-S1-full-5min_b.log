@@ -1,0 +1,64 @@
+<All keys matched successfully>
+ckpt_path: None
+semantic_data_len: 66
+phoneme_data_len: 66
+          item_name                                     semantic_audio
+0   SSB01490002.wav  520 72 271 280 280 280 486 280 486 105 53 170 ...
+1   SSB01490004.wav  54 271 105 105 280 280 536 280 280 280 53 72 9...
+2   SSB01490006.wav  520 234 53 271 53 520 520 280 280 105 105 72 5...
+3   SSB01490007.wav  520 280 280 280 486 280 280 280 486 280 105 27...
+4   SSB01490008.wav  520 105 105 105 280 280 486 486 486 486 280 10...
+..              ...                                                ...
+61  SSB01490074.wav  520 505 53 105 280 280 486 486 486 486 105 53 ...
+62  SSB01490075.wav  520 280 280 486 486 486 486 486 486 280 105 23...
+63  SSB01490076.wav  520 170 875 234 234 53 53 105 280 280 520 105 ...
+64  SSB01490077.wav  520 53 280 486 486 486 486 486 105 271 72 1 18...
+65  SSB01490078.wav  520 280 486 486 486 486 486 486 486 280 53 234...
+
+[66 rows x 2 columns]
+dataset.__len__(): 132
+┏━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name  ┃ Type                 ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model │ Text2SemanticDecoder │ 77.6 M │ train │     0 │
+└───┴───────┴──────────────────────┴────────┴───────┴───────┘
+Trainable params: 77.6 M                                                        
+Non-trainable params: 0                                                         
+Total params: 77.6 M                                                            
+Total estimated model params size (MB): 310.426                                 
+Modules in train mode: 257                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+Epoch 14/14 ━━━━━━━━━━━━━━━━━ 17/17 0:00:02 • 0:00:00 7.66it/s v_num: 0.000     
+                                                               total_loss_step: 
+                                                               519.878 lr_step: 
+                                                               0.002            
+                                                               top_3_acc_step:  
+                                                               0.779            
+                                                               total_loss_epoch:
+                                                               1659.634         
+                                                               lr_epoch: 0.002  
+                                                               top_3_acc_epoch: 
+                                                               0.757            
+
+--- STDERR ---
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Seed set to 1234
+Using 16bit Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Initializing distributed: GLOBAL_RANK: 0, MEMBER: 1/1
+----------------------------------------------------------------------------------------------------
+distributed_backend=nccl
+All distributed processes registered. Starting with 1 processes
+----------------------------------------------------------------------------------------------------
+
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/content/mamba/envs/gsv/lib/python3.10/site-packages/pytorch_lightning/utilities/model_summary/model_summary.py:242: Precision 16-mixed is not supported by the model summary.  Estimated model size in MB will not be accurate. Using 32 bits instead.
+/content/mamba/envs/gsv/lib/python3.10/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/content/mamba/envs/gsv/lib/python3.10/site-packages/pytorch_lightning/loops/fit_loop.py:321: The number of training batches (17) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+/content/mamba/envs/gsv/lib/python3.10/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+`Trainer.fit` stopped: `max_epochs=15` reached.

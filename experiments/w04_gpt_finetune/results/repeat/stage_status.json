@@ -1,0 +1,220 @@
+{
+  "0_gpu": {
+    "ok": true,
+    "sec": 0.0
+  },
+  "1_env": {
+    "ok": true,
+    "sec": 547.1
+  },
+  "2_data": {
+    "ok": true,
+    "sec": 75.7
+  },
+  "3_weights": {
+    "ok": true,
+    "sec": 20.8
+  },
+  "4_repeat": {
+    "ok": true,
+    "sec": 1580.8
+  },
+  "5_SSB0005_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 135.7,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_hard_gptlora": {
+    "ok": true,
+    "sec": 962.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_hard_gptlora": {
+    "ok": true,
+    "sec": 976.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_hard_gptlora": {
+    "ok": true,
+    "sec": 1000.3,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r1_hard_gptlora": {
+    "ok": true,
+    "sec": 1024.3,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r1_test_gptlora": {
+    "ok": true,
+    "sec": 260.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 258.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r2_test_gptlora": {
+    "ok": true,
+    "sec": 262.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 258.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r2_hard_gptlora": {
+    "ok": true,
+    "sec": 850.5,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0005_r3_test_gptlora": {
+    "ok": true,
+    "sec": 268.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0149_r3_hard_gptlora": {
+    "ok": true,
+    "sec": 866.5,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 30,
+    "items": 30
+  },
+  "5_SSB0609_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 368.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 326.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0609_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 332.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 336.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r1_test_gptlora": {
+    "ok": true,
+    "sec": 354.2,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 312.2,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r2_test_gptlora": {
+    "ok": true,
+    "sec": 332.1,
+    "gpu": 0,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_1min_frzgpt": {
+    "ok": true,
+    "sec": 304.1,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_SSB0149_r3_test_gptlora": {
+    "ok": true,
+    "sec": 274.0,
+    "gpu": 1,
+    "tries": 1,
+    "rows": 50,
+    "items": 50
+  },
+  "5_infer_pool": {
+    "ok": true,
+    "sec": 2733.0
+  },
+  "5f_rtf_serial": {
+    "ok": true,
+    "sec": 391.0
+  },
+  "6_eval_env": {
+    "ok": true,
+    "sec": 48.7
+  },
+  "6e_embeddings": {
+    "ok": true,
+    "sec": 258.5
+  },
+  "6b_taskbook": {
+    "ok": false,
+    "sec": 36.5,
+    "error": "RuntimeError: taskbook_eval failed (1)"
+  },
+  "6c_paraformer": {
+    "ok": true,
+    "sec": 2047.8
+  },
+  "total_min": 124.1,
+  "7_package": {
+    "ok": true,
+    "sec": 30.1
+  }
+}

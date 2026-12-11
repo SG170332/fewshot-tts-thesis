@@ -1,0 +1,7 @@
+{
+ "a": "w4r_ssb0609_5min_s2_a_e8_s1040_l32.pth",
+ "b": "w4r_ssb0609_5min_s2_b_e8_s1040_l32.pth",
+ "tensors": 258,
+ "identical_tensors": 25,
+ "max_abs_diff": 0.0552215576171875
+}
